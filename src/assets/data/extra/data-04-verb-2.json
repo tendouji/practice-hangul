@@ -1,0 +1,3290 @@
+[
+  {
+    "word": "하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to do",
+    "comment": null
+  },
+  {
+    "word": "좋아하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to like",
+    "comment": null
+  },
+  {
+    "word": "사랑하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "love",
+    "comment": null
+  },
+  {
+    "word": "싫어하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to hate, to not like it",
+    "comment": "action verb (2nd or 3rd person)\n\nlevel of dislike is unclear and can be used playfully"
+  },
+  {
+    "word": "미워하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to hate, loathe, dislike",
+    "comment": "only people/animals\n*childish feel to it*\n\n\"Do you still hate him?\"\n아직도 그 사람이 미워요?\n\"No matter what he does, it is hard to hate him.\"\n그가 무슨 짓을 해도 미워할 수가 없다\n\"I don't know whether to hate or pity him.\"\n그를 미워해야 할지 동정해야 할지 모르겠다"
+  },
+  {
+    "word": "질색하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to detest, hate, be disgusted (by), turned off (by), sick of",
+    "comment": "\"She hates insects.\"\n그녀는 벌레라면 질색을 한다\n\"I really hate mathematics class.\"\n수학 시간은 정말 질색이다\n\"Most men hate shopping.\"\n대부분의 남자들이 쇼핑이라면 질색을 한다\n\"She hates having her picture taken.\"\n그녀는 사진 찍는 거라면 질색을 한다"
+  },
+  {
+    "word": "원망하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to resent, reproach, blame (and be angry at someone for it)",
+    "comment": "\"I have no one to blame but myself.\"\n모두 제 잘못인데 누굴 원망하겠어요?\n\"I don't blame you.\"\n저는 당신을 원망하지 않습니다\n\"I have no resentment against you.\"\n저는 당신을 원망하지 않습니다"
+  },
+  {
+    "word": "지독하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be viscious, spiteful; awful, terrible, severe, overpowering; persistent",
+    "comment": "\"He was severely tortured by the enemy.\"\n그는 적에게 지독한 고문을 당했다\n\"He studied relentlessly and eventually passed the bar exam.\"\n그는 지독하게 공부하더니 결국 사법 고시에 합격했다\n\"What awful weather!\"\n지독한 날씨군!\n\"It smells so bad.\"\n냄새가 지독하다"
+  },
+  {
+    "word": "부당하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be unfair, unjust, wrong",
+    "comment": "\"make an unreasonable demand\"\n부당한 요구를 하다\n\"receive an undeserved punishment\"\n부당한 차별을 하다\n\"She said her suspension from school was unfair.\"\n그녀는 자신이 부당하게 정학을 당했다고 말했다\n\"unfair discrimination\"\n부당한 차별"
+  },
+  {
+    "word": "치사하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be mean, shameful, cheap (underhanded sense); to cause/lead to death; compliment, appreciate (someone)",
+    "comment": "\"I don't want to win by cheating.\"\n나는 치사한 방법으로 이기고 싶지 않다\n\"Are you a dirty car salesman?\"\n너는 치사한 자동차 판매자니?\n\"More cheap tricks? You're sinking to a new low.\"\n치사한 꼼수는 안 부릴께\n\"You've stooped to searching through my desk?\"\n너는 내책상을 뒤질정도로 치사하게 굴었잖니?"
+  },
+  {
+    "word": "구박하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to ill-treat, mistreat, abuse, be hard on",
+    "comment": "\"On top of being old and sick, I am abused by my children.\"\n늙고 병든 것도 서러운데 자식들에게 구박까지 당하고 있다\n\"Don't be so hard on me.\"\n너무 구박하지 마세요\n\"be abused\"\n구박을 받다"
+  },
+  {
+    "word": "서늘하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be (slightly) chilly, cool",
+    "comment": "\"It's cool in the mornings and evenings.\"\n아침저녁으로 공기가 서늘하다\n\"The wind became cool as night approached.\"\n날이 어두워지자 바람이 서늘해졌다"
+  },
+  {
+    "word": "쌀쌀하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be chilly, cold; unfriendly, distant",
+    "comment": "\"It's chilly today.\"\n오늘은 날씨가 쌀쌀하다\n\"There's quite a chill in the air this morning.\"\n오늘 아침은 공기가 꽤 쌀쌀하다"
+  },
+  {
+    "word": "따뜻하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be warm, kind (more common/tangible)",
+    "comment": "\"It's normally much warmer than this in July.\"\n7월에는 보통 이것보다 훨씬 더 따뜻하다\n\"It is warmer here in the room.\"\n여기 방안에 있으니 더 따뜻하다\n\"It's comparatively warm this winter.\"\n이번 겨울은 비교적 따뜻하다"
+  },
+  {
+    "word": "따스하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be warm, kind (less common/sentimental feeling)",
+    "comment": "\"Admittedly, probably in a warmer climate and maybe with a nicer view.\"\n물론, 보다 따스한 기후와 훌륭한 풍광을 즐길 수 있긴 하겠죠\n\"The warm spring sunshine flooded the room.\"\n따스한 봄 햇살이 방안을 가득 채웠다\n\"Unfortunately he does not know what it is to have a happy home.\"\n그는 불행하게도 가정의 따스함을 모른다"
+  },
+  {
+    "word": "착하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be kind, nice (personality)",
+    "comment": null
+  },
+  {
+    "word": "친절하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be kind, considerate, friendly (behavior)",
+    "comment": null
+  },
+  {
+    "word": "다정하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be friendly, sweet, (more personal situations) affectionate, intimate",
+    "comment": "\"She greeted us with a kind smile.\"\n그녀는 다정한 미소로 우리를 반겨 주었다\n\"My parents are stern but sweet.\"\n우리 부모님은 엄격하지만 다정하다"
+  },
+  {
+    "word": "명랑하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be cheerful (personality is pleasant/full of life), merry, bright",
+    "comment": "\"He is always cheerful, rain or shine.\"\n어떤 일이 있어도 그는 항상 명랑하다\n\"He is poor but cheerful.\"\n그는 가난하지만 명랑하다\n\"Santa Claus is a jolly old man.\"\n산타클로스는 명랑한 노인이다"
+  },
+  {
+    "word": "친하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be close, friendly, intimate with",
+    "comment": null
+  },
+  {
+    "word": "칭찬하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to praise, compliment",
+    "comment": "\"I'll take that as a compliment.\"\n그 말은 칭찬으로 알겠습니다\n\"He is very sparing with words of praise.\"\n그는 칭찬에 인색하다\n\"He's always complimenting you.\"\n그는 항상 네 칭찬을 한다"
+  },
+  {
+    "word": "영원하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be eternal, last forever",
+    "comment": null
+  },
+  {
+    "word": "완벽하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be perfect, flawless, immaculate",
+    "comment": "\"Everything is perfect.\"\n모든 것이 완벽하다\n\"Her performance was perfect.\"\n그녀의 연주는 완벽했다\n\"aim for perfection\"\n완벽을 기하다"
+  },
+  {
+    "word": "완전하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be perfect, complete, flawless",
+    "comment": "\"a complete sentence\"\n완전한 문장\n\"be absolutely perfect\"\n완전무결하다\n\"Complete restoration of this file might be difficult.\"\n이 파일을 완전복구하기는 어려울 것 같다"
+  },
+  {
+    "word": "말짱하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be perfectly okay, faultless, clean",
+    "comment": null
+  },
+  {
+    "word": "멀쩡하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be perfectly okay, intact, unscathed",
+    "comment": null
+  },
+  {
+    "word": "깨끗하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be clean; innocent",
+    "comment": "clean clothes\n\ninnocent child\n\nclean reputation"
+  },
+  {
+    "word": "순수하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be pure, genuine, innocent (mind/abstract)",
+    "comment": "\"change the Japanese transcriptions into pure Korean equivalents\"\n일본식 표기를 순수한 한글로 바꾸다\n\"She looks very innocent.\"\n그녀는 매우 순수해 보인다\n\"His motives were pure.\"\n그의 동기는 순수했다\n\"This product was developed entirely with domestic technology.\"\n이 제품은 순수 국내 기술로 개발되었다"
+  },
+  {
+    "word": "청순하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be innocent, pure, clean (appearance)",
+    "comment": "\"The actress has an innocent beauty.\"\n그 신인 여배우는 청순미가 있다\n\"Men find her appealing because of her image of purity and innocence.\"\n그녀는 청순한 이미지로 남성들에게 어필하고 있다"
+  },
+  {
+    "word": "희미하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be dim, faint, vague",
+    "comment": "\"He had a faint smile on his lips.\"\n그는 입가에 희미한 미소를 지었다\n\"Without her glasses she was only able to see the vague outline of a person.\"\n안경이 없어서 그녀는 사람의 희미한 윤곽만 볼 수 있었다\n\"Her voice was so weak that it was almost inaudible.\"\n그녀의 목소리는 희미해서 거의 들리지 않았다\n\"Don't read in such dim light.\"\n그렇게 희미한 불빛 아래서 책을 읽지 마라\n\"I have a vague memory of it.\"\n나는 그 일을 희미하게 기억하고 있다"
+  },
+  {
+    "word": "가물가물하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be blurry, blurred, faint memory",
+    "comment": "\"He looks familiar but I can't quire place him.\"\n그를 어디서 본 듯한데 기억이 가물가물하다\n\"I can't remember the last time I bought a CD.\"\n 난 내가 마지막으로 CD를 샀던때가 언제였는지 기억이 가물가물하다"
+  },
+  {
+    "word": "불완전하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be incomplete, imperfect",
+    "comment": "\"incomplete information\"\n불완전한 정보\n\"Nobody's perfect.\"\n인간은 누구나 불완전하다"
+  },
+  {
+    "word": "솔직하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be frank, honest (more common for opinions etc), straightforward, open, candid",
+    "comment": "\"be honest about one's feelings\"\n자신의 감정에 솔직하다\n\"He is an honest (straightforward) person.\"\n그는 솔직한 사람이다\n\"Please give me an honest answer.\"\n솔직한 답변 부탁드립니다"
+  },
+  {
+    "word": "건조하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be dry (general), to dry; formal; construct, build (formal word)",
+    "comment": "\"This plant grows well in arid regions.\"\n이 식물은 건조한 지역에서 잘 자란다\n\"Your skin becomes dry if you shower often.\"\n샤워를 자주하면 피부가 건조해진다\n\"Because it's dry today, the laundry will be dried in no time.\"\n오늘은 날씨가 건조해서 빨래가 빨리 마를 것이다\n\"The washing machine can be used as a drier as well.\"\n그 세탁기는 건조도 된다"
+  },
+  {
+    "word": "곤란하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be difficult, tough; embarrassing, awkward (because of the situation one is in)",
+    "comment": "can be used to politely refuse someone's confession. it can be difficult to answer in certain situations\n\n\"This book is too difficult for me to understand.\"\n이 책은 어찌나 어려운지 내게는 이해하기 곤란하다\n\"He doesn't have much money because he lost his wallet.\"\n그는 지갑을 잃어 버려서 현금사정이 곤란하다\n\"Successful treatment is difficult in those cases.\"\n그러한 병에 대한 치료의 성공은 곤란하다"
+  },
+  {
+    "word": "간단하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be simple, easy (brief)",
+    "comment": "\"That was easy\"\n간단하게\n\"Is that simple?\"\n저게 간단해?"
+  },
+  {
+    "word": "단순하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be simple, not complicated, straightforward; naive",
+    "comment": "\"It's not simply a question of money.\"\n이것은 단순한 돈 문제가 아니다\n\"The job was not as simple as he thought.\"\n그 일은 그가 생각했던 것처럼 단순한 일이 아니었다\n\"He is a simple person.\"\n그는 단순한 사람이다"
+  },
+  {
+    "word": "소박하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be simple (and honest), unsophisticated; mistreat",
+    "comment": "\"He lives simply.\"\n그는 소박하게 산다\n\"He has the simple dream of creating a happy family.\"\n그는 단란한 가정을 이루겠다는 소박한 꿈을 가지고 있다\n\"Her simplicity is appealing to me.\"\n나는 그녀의 소박함에 마음이 끌렸다"
+  },
+  {
+    "word": "겸손하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be modest, humble",
+    "comment": "\"You're too modest.\"\n지나치게 겸손하시네요"
+  },
+  {
+    "word": "통하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to go through, flow through; be circulated; lead (to); be understood, acceptable",
+    "comment": "\"My room has poor ventilation.\"\n내 방은 공기가 잘 통하지 않는다\n\"This door lead to the balcony.\"\n이 문은 발코니로 통한다\n\"I think he and I are on the same wavelength.\"\n그와 나는 잘 통하는 것 같다\n\"This sentence doesn't make sense.\"\n이 문장은 뜻이 통하지 않는다\n\"That kind of excuse is just not acceptable.\"\n그런 핑계는 내게 통하지 않는다"
+  },
+  {
+    "word": "통과하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to pass (through), get through; pass (be approved), overcome (sino)",
+    "comment": "\"pass through the city\"\n시내를 통과하다\n\"go through a barbed wire fence\"\n철조망을 통과하다\n\"pass an examination\n시험을 통과하다\n\"go through customs\"\n세관을 통과하다\n\"The bill passed the National Assembly.\"\n그 법안은 국회를 통과했다"
+  },
+  {
+    "word": "성취하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to achieve, accomplish (your goal and get something as a result)(sino)",
+    "comment": "\"achieve one's goal\"\n목표한 바를 성취하다\n\"He is highly motivated.\"\n그는 성취동기가 높다\n\"What does the band hope to accomplish?\"\n이 밴드가 성취하고 싶은 것은 무엇인가?"
+  },
+  {
+    "word": "편하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be nice, relaxed, easy, simple; convenient (both physical and psychological)(meaning can include both 편리하다/편안하다)",
+    "comment": "\"This is a nice house to live in.\"\n이 집은 살기(에) 편한 집이에요\n\"He makes other people feel at ease.\"\n그는 다른 사람을 편하게 해 준다\n\"Computers have made our work much easier.\"\n컴퓨터는 우리가 훨씬 편하게 일할 수 있도록 해 주었다"
+  },
+  {
+    "word": "편리하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be convenient, handy, easy to use",
+    "comment": "\"This product is convenient to use.\"\n이 제품은 사용이 편리하다\n\"This place is convenient to go to and from (near highway).\"\n그곳은 교통이 편리하다"
+  },
+  {
+    "word": "편안하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be (feel) comfortable, relaxed, easy; calm",
+    "comment": "\"The baby fell asleep peacefully.\"\n아기는 편안한 얼굴로 잠이 들었다\n\"This is a comfortable house.\"\n이 집은 편안한 집이에요"
+  },
+  {
+    "word": "불편하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be inconvenient; uncomfortable, discomfort, uneasy, awkward",
+    "comment": "\"He is awkward at handling chopsticks.\"\n그 젓가락질이 불편하다\n\"This tie is too tight and I feel discomfort in my neck.\"\n이 넥타이는 너무 꽉 조여서 내 목이 좀 불편하다\n\"Wearing a tight skirt is not comfortable.\"\n꼭 끼는 스커트를 입으면 불편하다\n\"Its user names are awkward, nine-digit numbers.\"\n사용자 이름이 9자리 숫자로 되어 있어 불편하다"
+  },
+  {
+    "word": "답답하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to feel suffocated, be stuffy, stifling, cramped; feel frustrated, worried",
+    "comment": "\"This room feels very stuffy.\"\n이 방은 너무 답답하다\n\"It's terribly boring to spend all my time at home.\"\n집 안에만 있으니까 너무 답답하다\n\"feel heavy with worries.\"\n걱정으로 가슴이 답답하다"
+  },
+  {
+    "word": "창피하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be ashamed, embarrassed, humiliated",
+    "comment": "\"He feels no shame.\"\n그는 창피한 줄도 모르는 사람이다\n\"I was so embarrassed.\"\n정말 창피했다\n\"He embarrassed me in front of everyone.\"\n그는 사람들 앞에서 내게 창피를 주었다\n\"Aren't you ashamed after doing something like that?\"\n그런 짓을 하고 창피하지도 않습니까?"
+  },
+  {
+    "word": "뻔뻔하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be shameless, brazen",
+    "comment": "\"She shamelessly took advantage of us.\"\n그녀는 뻔뻔하게도 우리들을 이용해 먹었다\n\"He just pretended not to know it. He really has a nerve.\"\n그는 그걸 모른척 했다. 그는 정말 뻔뻔하다\n\"You have a lot of nerve.\"\n 너 참 뻔뻔하다"
+  },
+  {
+    "word": "행복하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be happy, happiness (continuous state of happiness/deeper meaning than 즐겁다)",
+    "comment": "expressing the emotion of happiness\n\n\"I just want to be happy\"\n그냥 행복하고싶은데..."
+  },
+  {
+    "word": "기뻐하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be pleased, happy, glad (talking about other people/past self as an observer)",
+    "comment": "\"Your parents must be very happy.\"\n부모님이 무척 기뻐하시겠어요\n\"I thought you would be pleased.\"\n나는 네가 기뻐할 줄 알았다\n\"I still can picture the children's delighted faces.\"\n아이들이 기뻐하던 모습이 눈에 선하다"
+  },
+  {
+    "word": "자랑하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be proud (of), boast (about), brag",
+    "comment": "\"boast of one's success.\"\n자신의 성공을 자랑하다\n"
+  },
+  {
+    "word": "감동하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be impressed, moved, touched (emotionally)",
+    "comment": "\"I was deeply moved by the news.\"\n나는 그 소식을 듣고 크게 감동했다\n\"She was moved to tears by what he said.\"\n그녀는 그의 이야기에 감동의 눈물을 흘렸다\n\"I am extremely impressed by this book.\"\n이 책에서 큰 감동을 받았다"
+  },
+  {
+    "word": "우울하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be gloomy, cheerless, depressed, frustrated (due to something)",
+    "comment": "\"Rainy weather always depresses me.\"\n비가 오는 날이면 나는 언제나 우울해진다\n\"You look down.\"\n너, 우울해 보인다\n\"Don't let it get you down.\"\n그것 때문에 우울해하지 마라"
+  },
+  {
+    "word": "울적하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be depressed, gloomy, cheerless, down and lonely",
+    "comment": "\"This wet weather is gloomy.\"\n비 많은 날은 아주 울적하다.\n\"It's one of the most depressing things...eating alone.\"\n가장 울적한 일 중 하나가 혼자 식사하는 거죠\n\"I've been down in the dumps for the past few days.\"\n지난 며칠째 나는 쭉 울적해 있다"
+  },
+  {
+    "word": "슬퍼하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to feel sad and express those emotions (talking about other people/past self as an observer)",
+    "comment": "\"People grieved for him after he died.\"\n사람들은 그의 죽음을 슬퍼했다\n*most examples are about death*"
+  },
+  {
+    "word": "비참하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be miserable, wretched, tragic (unbearably sad)",
+    "comment": "\"I feel so miserable.\"\n정말 비참한 기분이다\n\"He is in wretched physical condition.\"\n 그의 신체 상태는 비참하다\n\"lead a miserable life\"\n비참한 생활을 하다"
+  },
+  {
+    "word": "아파하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to suffer, be hurting, to be in pain",
+    "comment": null
+  },
+  {
+    "word": "억울하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to suffer unfairness, feel victimized (when you did nothing wrong)",
+    "comment": null
+  },
+  {
+    "word": "걱정하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to worry, care for, be concerned (about) (outward)",
+    "comment": "More versatile and outward worries and concerns that cause you to actively fret. Something is causing you to get worked up.\n*Can be used in the context of having others not worry about you as well as being found in several idioms.*\n\n\"Thank you for your concern.\"\n걱정해 줘서 고마워요\n\"Don't worry about it.\"\n걱정 마라\n\"I'm sorry to have troubled you.\"\n걱정을 끼쳐서 죄송합니다\n\"I am worrying that he has not shown up yet.\"\n그가 아직 나타나지 않아 걱정이 된다"
+  },
+  {
+    "word": "불안하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be anxious/scared, uneasy, nervous; insecure, unstable, uncertain (only negative context)",
+    "comment": "\"I feel nervous about my interview tomorrow.\"\n나는 내일 있을 면접 때문에 좀 불안하다\n\"feel anxiety\"\n불안을 느끼다\n\"The political situation in that country is very unstable.\"\n그 나라의 정치 상황은 매우 불안하다"
+  },
+  {
+    "word": "긴장하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be nervous, be tense, strained (while also being very alert/paying attention)",
+    "comment": "\"Don't be nervous.\"\n긴장 풀어라\n\"My hands shake when I am nervous.\"\n나는 긴장을 하면 손이 떨린다\n\"Music makes me relax.\"\n음악을 들으면 긴장이 풀린다\n\"He doesn't look at all on edge.\"\n그는 긴장하는 기색이 전혀 없다"
+  },
+  {
+    "word": "어색하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be awkward",
+    "comment": "\"There was an awkward silence between them.\"\n그들 사이에 어색한 침묵이 흘렀다\n\"I started this job not long ago and still feel like a fish out of water.\"\n이 일을 시작한 지 얼마 안 돼서 아직은 많이 어색하다\n\"He smiled awkwardly.\"\n그는 어색한 미소를 지었다\n\"This sentence seems to be a little awkward.\"\n이 문장은 약간 어색해 보인다"
+  },
+  {
+    "word": "속상하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be upset, distressed, annoyed; be upsetting, distressing",
+    "comment": "\"What are you so distressed about?\"\n뭐가 그렇게 속상합니까?\n\"She was annoyed by his indifference.\"\n그녀는 그의 무관심한 태도에 속상해했다\n\"I'm upset because my kid did badly on the exam.\"\n우리 애가 시험을 망쳐서 속상하다"
+  },
+  {
+    "word": "무서워하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to fear, be afraid (of something)",
+    "comment": "might be written?\n\n\"to be terrified of spiders\"\n거미를 무서워하다\n\"I am afraid of dogs when they bark.\"\n나는 강아지가 짓을 때 무서워한다\n\"You have nothing to fear.\"\n무서워할 것 없다\n\"She has iron nerves and feats almost nothing.\"\n그녀는 대담하고 거의 아무것도 무서워하지 않는다"
+  },
+  {
+    "word": "두려워하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be afraid (of), scared of (?talking about someone?); nervous, reluctant",
+    "comment": "\"She didn't appear afraid at all.\"\n그녀는 두려워하는 기색이 전혀 없었다\n\"Don't be afraid of failing. Just do your best.\"\n실패를 두려워하지 말고 최선을 다해라\n\"be afraid of the dark.\"\n어둠을 두려워하다\n\"Fear what people will say.\"\n뭇입을 두려워하다"
+  },
+  {
+    "word": "진정하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be calm down, relax; true (sounds like the more old fashioned true), real, geunine, sincere; file a petition, request",
+    "comment": "\"a true friend\"\n진정한 친구\n\"Please stay calm.\"\n제발 진정해요"
+  },
+  {
+    "word": "호흡하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to breathe, (respirate); be in tune with (formal/less common)",
+    "comment": "sino\n\n\"catch one's breath\"\n호흡을 가다듬다\n\"The patient's respiration is normal.\"\n환자의 호흡은 정상입니다\n\"Controlled breathing is important for the marathon.\"\n마라톤은 호흡 조절이 중요하다\n\"The team lost because of lack of coordination between the players.\"\n그 팀은 선수들끼리 호흡이 맞지 않아 경기에 졌다"
+  },
+  {
+    "word": "고생하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to suffer, have a hard time, have trouble",
+    "comment": "\"I had a really hard time finding the house.\"\n그 집 찾느라고 정말 고생했다\n\"All his life, he has never faced any difficulties.\"\n그는 고생을 모르고 살았다\n\"Thank you for your hard work.\"\n고생 많으셨어요\n\"I've been suffering from back pain.\"\n나는 허리 통증으로 고생하고 있다\n\"You must be exhausted after such a long journey.\"\n먼 길 오시느라고 고생 많으셨어요\n\"You must have gone through a lot of distress these days.\"\n요즘 마음고생 많이 하셨죠?"
+  },
+  {
+    "word": "노력하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to make an effort, to try hard",
+    "comment": null
+  },
+  {
+    "word": "수고하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to go through the trouble, work hard, make an effort",
+    "comment": "lit. \"to make it hard for oneself\"\n수고히십니다 \"You're working hard\" (saying hello to someone who is working)\n수고하세요\"Please work hard\"\n수고하셨어요 \"You worked hard\"\n\n\"I'm sorry to trouble you with this.\"\n수고를 끼치게 되어 죄송합니다"
+  },
+  {
+    "word": "부지런하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be hardworking, diligent",
+    "comment": "think of it as the verb form of 열심히\n\n\"He is very hardworking.\"\n그는 정말 부지런하다\n\"Why are you so busy? It's so early in the morning.\"\n아침부터 왜 그렇게 부지런을 떨어요?"
+  },
+  {
+    "word": "각오하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be determined, be prepared",
+    "comment": "\"He resolved to win before the match began.\"\n그는 경기 시작 전에 필승의 각오를 다졌다\n\"We had expected such difficulties from the beginning.\"\n이런 고생은 처음부터 각오했던 것이다\n\"You'd better be ready for heavy traffic at this time.\"\n이 시간이면 교통 체증을 각오하는 것이 좋을 거다"
+  },
+  {
+    "word": "부족하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to lack, be lacking, not good enough, deficient, insufficient, inadequate (formal)",
+    "comment": "sino (more formal)\n\n\"There is a shortage of professional technicians in the IT industry.\"\n정보통신 분야의 전문 인력이 부족하다\n\"I could not finish up the report because of lack of data.\"\n자료가 부족해서 아직 보고서를 완성하지 못했다\n\"He doesn't have enough confidence, no matter what he takes on.\"\n그는 매사에 자신감이 부족하다"
+  },
+  {
+    "word": "불쌍하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be pitiful, pathetic, poor",
+    "comment": "\"feel pity for\"\n불쌍하게 여기다\n\"He took pity on the stray puppy and took it home.\"\n그는 길 잃은 강아지가 불쌍해서 집으로 데려갔다\n\"It's a pity that you haven't had a girlfriend to this day.\"\n여태껏 여자 친구 하나 없는 당신도 참 불쌍하네요"
+  },
+  {
+    "word": "한심하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be pathetic, pitiful (fall far short of expectation)",
+    "comment": "\"I am ashamed of myself.\"\n나도 나 자신이 한심하다\n\"It's so pathetic that a thirty-year old person is idling away without doing anything.\"\n나이 서른 먹은 놈이 일도 안 하고 빈둥거리다니 한심하기 짝이 없군"
+  },
+  {
+    "word": "제거하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to eliminate, remove (bad situation)",
+    "comment": "\"remove obstacles\"\n장애물을 제거하다\n\"open the window to get rid of odor\"\n악취를 제거하기 위해 창문을 열다\n\"Machines can discover radon in homes and help remove it.\"\n기계는 집안에서 라돈을 찾아 제거하는 것을 도울 수 있다\n\"The clean up will cost a lot of money.\"\n그 제거 작업은 많은 돈이 들었다"
+  },
+  {
+    "word": "삭제하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to delete, erase, cancel (computer files/documents)",
+    "comment": "\"cross two words out\"\n두 자를 삭제하다\n\"strike (a person's name) off the list\"\n명부에서 삭제하다\n\"Use caution when deleting files form the computer.\"\n컴퓨터에서 파일을 삭제할 때에는 신중을 기하십시오\n\"Click Remove to delete this shortcut.\"\n바로 가기를 삭제하려면 [제거]를 누르십시오"
+  },
+  {
+    "word": "후회하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to regret",
+    "comment": null
+  },
+  {
+    "word": "죄송하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be sorry, feel guilty",
+    "comment": null
+  },
+  {
+    "word": "미안하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be sorry (less formal)",
+    "comment": null
+  },
+  {
+    "word": "자책하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to blame oneself, reproach oneself",
+    "comment": "\"He blamed himself for his son's misdeeds.\"\n그는 아들의 잘못이 자기 탓이라고 자책했다\n\"There's no reason to blame yourself.\"\n자책할 필요는 없다"
+  },
+  {
+    "word": "실망하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be disappointed (by)",
+    "comment": "\"I don't want to be disappointed.\"\n실망하기 싫어\n\"Are you annoyed that you didn't win anything?\"\n아무 상도 못타서 실망했니?\n\"I was very disappointed in my friends.\"\n나는 내 친구에게 무척 실망했다\n\"We were disappointed at the news.\"\n우리는 그 소식을 듣고 실망했다"
+  },
+  {
+    "word": "아쉬워하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to miss, feel the lack of, be inconvenienced by not having; be unwilling; be sorry (has regrets on a matter where you haven't had or done enough)",
+    "comment": "\"He wouldn't miss ten thousand won if he lost it.\"\n그는 10,000원쯤 잃어도 아쉬워하지 않을 거야\n\"have an unsatisfied feeling\"\n아쉬운 감이 들다\n\"No, what I regret is the youth I wasted playing it safe.\"\n아니요, 제가 아쉬워하는 것은 안전하게만 보내려다 낭비해버린 젊음입니다\n\"She felt deep regret about having to part with him.\"\n그녀는 그와의 이별을 못내 아쉬워했다"
+  },
+  {
+    "word": "잘못하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to make a mistake",
+    "comment": null
+  },
+  {
+    "word": "실례하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be excused",
+    "comment": "\"Excuse me, but...\"\n실례지만\n\"Excuse me for a moment.\"\n잠시 실례하겠습니다\n\"Excuse me, but what time is it?\"\n실례지만 지금이 몇 시죠?"
+  },
+  {
+    "word": "용서하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to forgive, pardon, excuse",
+    "comment": "\"Please forgive me this once.\"\n이번 한 번만 용서해 주세요\n\"I'll forgive you just this once.\"\n이번 한 번은 용서해 주겠다\n\"He made an unforgivable mistake.\"\n그는 용서받지 못할 잘못을 저질렀다"
+  },
+  {
+    "word": "발생하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to occur, arise, happen, take place, take effect, generate (closer to 나다 but bigger events)",
+    "comment": "closer to 나다 than 생기다\n\n\"Unexpected events occurred in succession.\"\n뜻밖의 사건이 잇따라 발생했다\n\"The contract will take effect after a year.\"\n계약은 1년 후부터 효력이 발생한다\n\"There was a strong earthquake yesterday.\"\n어제 강진이 발생했다"
+  },
+  {
+    "word": "출연하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to appear, make an appearance (in a movie etc.); donate, contribute",
+    "comment": "\"She will make a special guest appearance on next week's show.\"\n그녀는 다음 주 쇼에 특별 게스트로 출연할 예정이다\n\"Thank you for being on the show.\"\n출연해 주셔서 감사합니다"
+  },
+  {
+    "word": "절박하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be urgent, desperate",
+    "comment": "\"He was in an urgent situation.\"\n그의 처지는 몹시 절박했다\n\"Time was running out and they were getting desperate.\"\n시간이 다 되어 가면서 그들은 점점 절박해졌다\n\"Finding a job is the most urgent matter for me right now.\"\n지금 내게 가장 절박한 문제는 취업이다"
+  },
+  {
+    "word": "연기하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to delay, postpone, put off, defer (formal/official events); act, perform",
+    "comment": "\"The plan has been shelved.\"\n그 계획은 무기한 연기되었다\n\"Can we hold off on the meeting until tomorrow?\"\n회의를 내일로 연기할 수 있을까요?\n\"The opening of this section of the road is delayed until September.\"\n이 구간의 도로 개통은 9월로 연기되었다"
+  },
+  {
+    "word": "방해하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to disturb, interrupt, obstruct, interfere (with), block",
+    "comment": "\"get in the way.\"\n방해가 되다\n\"Don't mind me. I won't disturb you.\"\n난 신경 쓰지 마. 방해하지 않을게\n\"He likes to be alone without being disturbed.\"\n그는 방해받지 않고 혼자 있는 것을 좋아한다\n\"The noise outside the window interfered with our meeting.\"\n창밖의 소음이 회의에 방해가 되었다"
+  },
+  {
+    "word": "무시하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to ignore, disregard; neglect (not be taken seriously)",
+    "comment": "\"override another's authority.\"\n남의 권위를 무시하다\n\"She did not heed the warning.\"\n그녀는 경고를 무시했다\n\"Transit expenses can in no way be negligible.\"\n교통비도 결코 무시할 수 없다"
+  },
+  {
+    "word": "본체만체하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to ignore, pretend not to see",
+    "comment": "\"I signaled to my wife to go home, but she pretended not to notice.\"\n아내에게 집에 가자는 신호를 보냈으나 아내는 본체만체했다\n\"She pretended not to see me.\"\n그녀는 나를 보고도 본체만체했다"
+  },
+  {
+    "word": "노출하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to expose, reveal (something that was hidden); expose (increasing the lighting of a picture); expose (something to influence)",
+    "comment": "\"Do not expose the device to rain, water, blood, or other liquids.\"\n장치를 비, 물, 혈액 또는 기타 액체에 노출하지 마십시오\n\"Free mail sites can expose users to harmful content in email file attachments.\"\n무료 메일 사이트는 전자 메일 첨부 파일로 사용자를 해로운 내용에 노출할 수도 있습니다\n\"expose one's weaknesses.\"\n허점을 노출하다"
+  },
+  {
+    "word": "출판하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to publish",
+    "comment": "\"When can the work be published?\"\n원고는 언제 출판이 가능할까요?\n\"freedom of speech and the press\"\n언론과 출판의 자유"
+  },
+  {
+    "word": "필요하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be needed",
+    "comment": null
+  },
+  {
+    "word": "동의하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to agree",
+    "comment": null
+  },
+  {
+    "word": "인정하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to admit, acknowledge, recognize, accept, concede",
+    "comment": "\"She admitted it was her own fault.\"\n그녀는 자신의 잘못을 인정했다\n\"He conceded defeat.\"\n그는 패배를 인정했다\n\"His company recognizes him for his good work.\"\n그는 회사에서 인정받고 있다"
+  },
+  {
+    "word": "고백하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to confess, admit",
+    "comment": "\"I have a confession to make.\"\n고백할 것이 있습니다\n\"I confessed that I loved her.\"\n나는 그녀에게 사랑을 고백했다"
+  },
+  {
+    "word": "축하하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "congratulations",
+    "comment": null
+  },
+  {
+    "word": "위하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to do for the sake of, on behalf of, be for",
+    "comment": "\"Let's drink to his success.\"\n그의 성공을 위해 건배합시다\n\"I hurried so as not to be late for the meeting.\"\n모임에 늦지 않기 위해 서둘렀다\n\"I did that out of concern for you.\"\n너를 위하는 마음에서 그렇게 했다"
+  },
+  {
+    "word": "희생하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to sacrifice",
+    "comment": "\"Mothers make sacrifices for their children.\"\n어머니들은 자식들을 위해서 자신을 희생한다\n\"To reach your goal, you need to be willing to make a certain amount of sacrifices.\"\n목표를 달성하기 위해서는 어느 정도의 희생은 감수해야 한다\n\"I am determined to do it at any cost.\"\n나는 어떤 희생을 치르더라도 그것을 해낼 생각이다"
+  },
+  {
+    "word": "위로하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to console, comfort (by saying nice things trying to ease their emotional distress)",
+    "comment": "\"He consoled me by saying I'd have another chance.\"\n그는 기회가 또 있을 것이라며 나를 위로해 주었다\n\"I tried to cheer her up, but she just kept staring out the window.\"\n나는 그녀를 위로하려 했지만 그녀는 계속 창밖만 바라보았다\n\"I wish that there was some way to be of comfort to you.\"\n어떻게 위로의 말씀을 드려야 할지 모르겠습니다"
+  },
+  {
+    "word": "환영하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to welcome (someone to a place, group, occasion)(sino)",
+    "comment": "\"be welcomed\"\n환영을 받다\n\"We welcome contributions from our readers.\"\n독자 여러분들의 투고를 환영합니다\n\"You are always welcome.\"\n너는 언제라도 대환영이다\n\"They welcomed me warmly.\"\n그들은 나를 따뜻하게 환영해 주었다\n\"a welcoming speech\"\n환영 연설"
+  },
+  {
+    "word": "맞이하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to receive, greet, accept, welcome",
+    "comment": "\"The host received the guests in the hall.\"\n주인은 홀에서 손님들을 맞이했다\n\"Thank you for the warm welcome.\"\n따뜻하게 맞이해 주셔서 감사합니다\n\"see the old year go and welcome the new (year) in.\"\n묵은 해를 보내고 새해를 맞이하다\n\"He faced death calmly.\"\n그는 조용히 죽음을 맞이했다\n\"Please have a happy Chuseok.\"\n즐거운 추석 맞이하세요"
+  },
+  {
+    "word": "세우다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to make something stand, erect; to stop, park, set (up)",
+    "comment": null
+  },
+  {
+    "word": "건설하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to build, construct (construction); establish, found",
+    "comment": "\"The highway is under construction.\"\n고속도로가 건설 중이다\n\"It took two years to construct the bridge.\"\n이 다리를 건설하는 데 2년 걸렸다\n\"establish a welfare society\"\n복지사회를 건설하다"
+  },
+  {
+    "word": "파악하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to figure out, grasp, understand, comprehend, identify",
+    "comment": "try to understand the essence of something\n\n\"You can use context to figure out word meaning.\"\n문맥을 통해 단어의 의미를 파악할 수 있다.\n\"A headline should enable readers to quickly grasp what the article is about.\"\n기사 제목은 독자가 기사의 내용을 빨리 파악할 수 있도록 해야 한다\n\"They had failed to grasp that their mission was to protect the building.\"\n그들은 자신들의 임무가 그 건물을 지키는 것임을 파악하지 못했다"
+  },
+  {
+    "word": "이해하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to understand (situation, position, or listen/read), grasp",
+    "comment": "formal, written\n\nI understand your situation"
+  },
+  {
+    "word": "발견하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to discover, detect, come across, find",
+    "comment": "discover something you previously didn't know existed\n\n\"I came across a great coffee shop on my way home yesterday.\"\n어제 집에 가는 길에 아주 멋진 커피숍을 발견했다\n\"detect a fault in the system\"\n시스템상의 결함을 발견하다"
+  },
+  {
+    "word": "발명하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to invent, discover (something new)",
+    "comment": "\"Edison invented the light bulb.\"\n에디슨은 전구를 발명했다\n\"new invention\"\n새 발명\n\"Thanks to her invention many people live better lives.\"\n그녀의 발명 덕분에 많은 사람들이 좀 더 나은 생활을 하고 있다"
+  },
+  {
+    "word": "정확하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be exact, correct, accurate",
+    "comment": null
+  },
+  {
+    "word": "계산하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to calculate; estimate; pay",
+    "comment": null
+  },
+  {
+    "word": "해결하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to solve a question, solve a problem, resolve, settle, fix",
+    "comment": "slightly more formal than 풀다 and has less meanings\n\n\"Everything is okay now.\"\n모든 문제가 잘 해결되었다\n\"Time will solve everything.\"\n시간이 모든 것을 해결해 줄 것이다\n\"solve a problem\"\n문제를 해결하다"
+  },
+  {
+    "word": "더하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to add (up), sum up; get worse, increase, intensify (closer to the math version/increasing)",
+    "comment": "\"Add (up) the following numbers.\"\n다음 숫자들을 모두 더하시오\n\"Five plus eight makes thirteen.\"\n5에 8을 더하면 13이 된다\n\"The typhoon is increasing in strength.\"\n태풍이 점차 세력을 더해 가고 있다\n\"Her loneliness deepened as time passed by.\"\n그녀의 외로움은 시간이 갈수록 더해 갔다"
+  },
+  {
+    "word": "준비하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to prepare (common, broad usage)",
+    "comment": "common and can be used for any type of situation"
+  },
+  {
+    "word": "마련하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "(bigger) to prepare, arrange, provide; figure out",
+    "comment": "used for bigger circumstances, prepare for something that takes a lot of time and effort\n\n\"We barely scraped together the rent.\"\n우리는 가까스로 집세를 마련했다\n\"Have you prepared a house to live in after you get married?\"\n결혼해서 살 집은 마련했어요?\n\"He gave me a place to sleep.\"\n그는 내게 잠자리를 마련해 주었다\n\"I'm leaving as soon as I can get the money together for the trip.\"\n나는 여행 경비가 마련되는 대로 떠날 것이다"
+  },
+  {
+    "word": "정리하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to arrange, put in order, organize, clean up; liquidate, settle, pay off, dispose of; break up, break off",
+    "comment": "\"organize one's thoughts.\"\n노트를 정리하다\n\"She asked him to arrange some documents.\"\n그녀는 그에게 서류 정리를 부탁했다\n\"pay off one's debts\"\n채무를 정리하다\n\"The company is not being liquidated.\"\n그 회사는 지금 정리 절차에 들어갔다\n\"I broke up with her.\"\n나는 그녀와의 관계를 정리했다"
+  },
+  {
+    "word": "확정하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to determine, finalize, decide, confirm, settle, fix",
+    "comment": "\"determine a date for a meeting.\"\n회의 날짜를 확정하다\n\"Tap here to confirm this location.\"\n위치를 확정하려면 여기를 누르세요\n\"When will the conference plans be confirmed.\"\n언제 회의 계획을 확정할 예정입니까?"
+  },
+  {
+    "word": "확인하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to confirm, verify, make sure; identity confirmation; check please",
+    "comment": null
+  },
+  {
+    "word": "확실하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be certain, be reliable, for sure, definite, confident",
+    "comment": "\"be from a reliable source\"\n출처가 확실하다\n\"a definite answer\"\n확실한 대답"
+  },
+  {
+    "word": "보장하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to guarantee, assure, vouch for, promise",
+    "comment": "\"There's no guarantee that we will win.\"\n우리가 이긴다는 보장은 없다\n\"Can you guarantee that this is safe?\"\n이것이 안전하다고 보장할 수 있어요?\n\"I can't make any promises.\"\n꼭 된다는 보장은 할 수 없다"
+  },
+  {
+    "word": "추측하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to guess, suppose, speculate, assume, presume",
+    "comment": "\"make an assumption about the people's reaction\"\n사람들의 반응을 추측하다\n\"His guess was wrong.\"\n그의 추측은 빗나갔다\n\"What he said was pure speculation.\"\n그가 한 말은 추측에 불과했다\n\"Scientists speculate that the illness is caused by a virus.\"\n과학자들은 그 병이 바이러스에 의한 것이라고 추측하고 있다\n\"I guessed from his expression that he failed the exam again.\"\n그의 표정을 보고 그가 시험에 또 떨어진 것이라고 추측했다"
+  },
+  {
+    "word": "듯하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to look like, seem, look as if (written)",
+    "comment": "\"He looks like a student.\"\n그는 학생인 듯하다\n\"At first she didn't seem to notice me.\"\n처음에 그녀는 나를 알아보지 못한 듯했다\n\"You look as if you haven't slept all night.\"\n너는 한 잠도 못 잔 듯하다\n\"It threatens to rain.\"\n금방 비가 올 듯하다"
+  },
+  {
+    "word": "뜻하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to mean, signify, indicate; intend, plan, aim; expect",
+    "comment": "\"What does that mean?\"\n그것은 무엇을 뜻합니까?\n\"He tried hard to achieve his aim.\"\n그는 뜻한 바를 이루기 위해 열심히 노력했다\n\"The enemy is where you least expect him.\"\n적은 뜻하지 않는 곳에 있는 법이다"
+  },
+  {
+    "word": "표시하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to mark indicate, state; express, show",
+    "comment": "\"mark the destination on the map\"\n목적지를 지도에 표시하다\n\"What does this sign mean?\"\n이것은 무슨 표시입니까?\n\"She writes the times of her meetings and her appointments on the calendar.\"\n그녀는 달력에 모임과 약속 시간을 표시해 둔다"
+  },
+  {
+    "word": "당연하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be reasonable, natural, fair, justifiable; of course",
+    "comment": "\"It's only fair that I should pay half of the cost.\"\n내가 비용의 절반을 내는 것은 당연하다"
+  },
+  {
+    "word": "충분하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be enough, sufficient",
+    "comment": "\"a good reason\"\n충분한 이유\n\"That's enough.\"\n그만하면 충분합니다\n\"That much is good enough for me.\"\n저만하면 충분하다"
+  },
+  {
+    "word": "적절하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be appropriate, adequate, proper (usage, expression, timing, position, speech)",
+    "comment": "\"What you said is inappropriate in this situation.\"\n네 말은 이 상황에서는 적절치 않다\n\"This isn't the appropriate time to discuss the problem.\"\n지금은 그 문제를 논의하기에 적절한 때가 아니다\n\"For the event, he stationed workers appropriately.\"\n그는 행사에 필요한 인원을 적절히 배치했다"
+  },
+  {
+    "word": "선택하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to choose, select (when there are limited options)",
+    "comment": "more formal, has limitations."
+  },
+  {
+    "word": "정하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to decide, determine, choose; define, set",
+    "comment": "\"make rules\"\n규칙을 정하다\n\"decide on a destination\"\n목적지를 정하다\n\"This would be my choice.\"\n나는 이것으로 정했다\n\"She made up her mind to break up with him.\"\n그녀는 그와 헤어지겠다고 마음을 정했다"
+  },
+  {
+    "word": "결정하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to decide, make up your mind (there is some debate/consideration between choices)",
+    "comment": "something was up for debate\n\n\"I can't decide which way to take.\"\n어떤 길을 택할 것인가 결정할 수가 없다\n\"It's up to you to make the final decision.\"\n최종 결정은 너에게 달려 있다\n\"Have you decided which college to attend?\"\n어느 대학에 갈지 결정했어요?"
+  },
+  {
+    "word": "구분하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to differentiate, separate, divide, classify (in a systematic way/usually with some consideration to their characteristics)",
+    "comment": "\"Patients are classified into three categories.\"\n환자들은 세 종류로 구분된다\n\"You must think of these as separate things.\"\n이것들은 따로 구분해서 생각해야 한다\n\"If we record it this way, it will be easier to tell things apart by their content.\"\n이렇게 기록해 놓으면 내용을 구분하기가 쉬울 것이다\n\"My room is divided from the kitchen area just by a white curtain.\"\n내 방은 흰 커튼 하나로 주방과 구분된다"
+  },
+  {
+    "word": "집중하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to concentrate, focus (on)",
+    "comment": "\"I couldn't concentrate because of the surrounding noise.\"\n주변이 시끄러워 집중할 수가 없었다\n\"I became the center of everyone's attention.\"\n모든 사람의 시선이 내게 집중되었다"
+  },
+  {
+    "word": "주의하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to pay attention, concentrate, take care, be careful; warn",
+    "comment": "\"Handle with care.\"\n취급 주의 (게시)\n\"Be careful about what you eat.\"\n음식에 주의해라\n\"pay close attention to what others say\"\n남의 말을 주의 깊게 듣다\n\"I was told off by my teacher about dozing off during my class.\"\n수업 시간에 졸다가 선생님에게 주의를 받았다"
+  },
+  {
+    "word": "소개하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to introduce, recommend",
+    "comment": null
+  },
+  {
+    "word": "권하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to advise, recommend (stronger, speaker wants you to do it); offer",
+    "comment": "\"The professor advised me to study abroad.\"\n의사는 나에게 가벼운 운동을 권했다\n\"The doctor suggested that I get some exercise.\"\n의사는 나에게 가벼운 운동을 권했다\n\"I strongly recommend this product.\"\n이 제품을 자신 있게 권해 드립니다"
+  },
+  {
+    "word": "시작하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to start, to begin",
+    "comment": null
+  },
+  {
+    "word": "계속하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to continue, keep (on), go on (doing something)",
+    "comment": "continue with/continue to do sth/continue doing sth/carry on doing sth\n\n\"May I continue?\"\n(이야기를) 계속해도 될까요?\n\"She continued to cry until her mother came home.\"\n그녀는 엄마가 올 때까지 계속 울었다\n\"After having dinner, he continued with his painting.\"\n저녁 식사 후에 그는 계속해서 그림을 그렸다"
+  },
+  {
+    "word": "진행하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to progress, proceed",
+    "comment": null
+  },
+  {
+    "word": "연장하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to extend, renew, prolong, lengthen; continue",
+    "comment": "\"renew one's contract\"\n계약을 연장하다\n\"The extended the show dates at the request of the audience.\"\n그들은 관객들의 요청으로 연장 공연을 했다\n\"I heard that we are working overtime today.\"\n오늘은 연장 근무를 한다고 한다\n\"The length of this river is 300 kilometers.\"\n이 강은 연장 300킬로미터에 이른다"
+  },
+  {
+    "word": "진급하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be promoted, move up (regarding levels/military, TOPIK levels, etc)",
+    "comment": "\"be promoted to colonel\"\n대령으로 진급하다\nHe's gotten promoted the fastest out of those who joined the company at the same time as him.\"\n그는 입사 동기들 중에서 진급이 가장 빠르다\n\"He went on to second year (grade).\"\n그는 2학년으로 진급했다"
+  },
+  {
+    "word": "개발하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to develop (subject does the developing), improve, devise; exploit",
+    "comment": "subject must be a person or entity that does the developing\n\n\"a 5-year economic development plan\"\n경제 개발 5개년 계획\n\"develop new product\"\n신제품을 개발하다\n\"The area is being developed.\"\n그 지역은 개발 중에 있다"
+  },
+  {
+    "word": "발달하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to develop, grow (situation gets better/to people)",
+    "comment": "the situation or condition has become better than before (used towards people)\n\n\"His muscles are well-developed.\"\n그는 근육이 잘 발달되어 있다\n\"Children go through various stages of development.\"\n아이들은 다양한 발달단계를 거친다\n\"Techniques in this field are showing gradual progress.\"\n이 방면의 기술은 점진적으로 발달하고 있다\n\"The tropical low (pressure) developed into a typhoon.\"\n열대 저기압이 태풍으로 발달했다"
+  },
+  {
+    "word": "실시하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to implement, carry out, execute, enforce, come into effect",
+    "comment": "\"carry out free medical treatment for foreign workers.\"\n외국인 근로자에게 무료 진료를 실시하다\n\"Weekend travelers have increased since the implementation of the five-day workweek.\"\n주 5일 근무제의 실시로 주말 여행객이 늘어났다\n\"The new law is in effect as of tomorrow.\"\n그 새 법은 내일부터 실시된다"
+  },
+  {
+    "word": "창조하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to create (something new and original/from nothing)",
+    "comment": "\"The Korean national soccer team created the legend of reaching the semifinals at the World Cup.\"\n한국 축구 대표팀이 월드컵에서 4강 신화를 창조했다\n\"He created something out of nothing.\"\n그는 무에서 유를 창조했다\n\"Artists can create different feelings by using shapes.\"\n화가들은 모양을 사용함으로써 서로 다른 느낌들을 창조할 수 있어요"
+  },
+  {
+    "word": "증가하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to increase, grow, rise (figures, numbers related, used for reports/formal)",
+    "comment": "\"There has been a noticeable increase in sales.\"\n판매량이 눈에 띄게 증가했다\n\"Car sales are showing an upward trend.\"\n자동차의 판매량이 증가세를 보이고 있다"
+  },
+  {
+    "word": "개선하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to make improvements, improve, make better, upgrade; return in triumph (from bad to good not low to high)",
+    "comment": "\"The hotel needs to improve its room service.\"\n그 호텔은 룸서비스를 개선할 필요가 있다\n\"There is no sign of improvement.\"\n개선의 흔적이 조금도 보이지 않는다\n\"Things don't seem to have improved at all.\"\n개선의 흔적이 조금도 보이지 않는다"
+  },
+  {
+    "word": "확대하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to enlarge, expand, magnify; exaggerate",
+    "comment": "\"expand the range of investigation\"\n수사의 범위를 확대하다\n\"enlarge a photograph\"\n사진을 확대하다\n\"Please make an enlarged copy of this document.\"\n이 문서를 확대 복사해 주세요\n\"The microscope magnifies bacteria one thousand times.\"\n이 현미경으로 보면 박테리아가 천 배로 확대된다\n\"A small matter was blown out of proportion.\"\n사소한 문제가 크게 확대되었다"
+  },
+  {
+    "word": "감소하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to decline, decrease, drop (formal)",
+    "comment": "formal, used for reports, numbers related etc\n\n\"The birthrate is gradually going down.\"\n출생률이 서서히 감소하고 있다\n\"Profits were down by 30 percent in the fourth quarter.\"\n4/4분기에는 이익이 30% 감소했다\n\"We need to quickly come up with a plan to stop the decrease in sales.\"\n빠른 시일 내에 판매 감소에 따른 대응책을 마련해야 한다"
+  },
+  {
+    "word": "존재하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to exist, be present",
+    "comment": "\"I was standing right next to her, but she didn't even acknowledge my existence.\"\n내가 바로 옆에 서 있었는데도 그녀는 나의 존재를 알아차리지 못했다\n\"Mankind has existed for thousands of years.\"\n인류는 수천년 동안 존재해왔다\n\"She is indispensable to our company.\"\n그녀는 우리 회사에서 없어서는 안 될 존재다"
+  },
+  {
+    "word": "가능하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be possible, feasible, able",
+    "comment": "\"Come tomorrow, if possible.\"\n가능하다면 내일 오세요"
+  },
+  {
+    "word": "불가능하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be impossible",
+    "comment": "\"It is impossible for me to do it.\"\n그 일은 실현 불가능하다\n\"It is impossible to finish the work by tomorrow.\"\n그 일을 내일까지 끝내는 것은 불가능하다\n\"make the impossible possible\"\n불가능한 일을 가능하게 하다"
+  },
+  {
+    "word": "변하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to change (x is still x but changed), turn (into), become different",
+    "comment": "passive\n\"a person has changed\"\nshirt has changed over time\ncaterpillar > butterfly\n\n\"You haven't changed a bit.\"\n당신은 하나도 안 변했네요\n\"The cold expression on her face made him realize that she had changed her heart.\"\n그는 그녀의 차가운 표정을 보고 그녀의 마음이 변했다는 것을 알았다"
+  },
+  {
+    "word": "변화하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to change form, alter, change (into), turn (into) (to a greater degree than 변하다/formal)",
+    "comment": "\"Our team went through a lot of changes during the recent years.\"\n최근 몇 년 동안 우리 팀은 많은 변화를 겪었다\n\"He started exercising to bring some changes to his everyday life.\"\n그는 생활에 변화를 주기 위해서 운동을 시작했다"
+  },
+  {
+    "word": "변경하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to change, alter, switch ((people and abstract things)",
+    "comment": "\"The plan is subject to change.\"\n계획은 변경될 수 있다\n\"It would be too expensive to change the current design to something different.\"\n현재의 디자인을 다른 것으로 변경하려면 비용이 너무 많이 든다\n\"change the company name\"\n상호를 변경하다"
+  },
+  {
+    "word": "염색하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to dye",
+    "comment": "\"She dyed her hair black.\"\n그녀는 머리를 검게 염색했다"
+  },
+  {
+    "word": "환승하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to transfer (to another mode of transportation); change",
+    "comment": "Will here very often traveling around.\n\n\"Transfer here.\"\n여기에서 환승하세요"
+  },
+  {
+    "word": "교환하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to exchange, trade, swap",
+    "comment": "\"I would like to exchange this sweater with one that is one size smaller.\"\n이 스웨터를 한 치수 작은 것으로 교환하고 싶은데요\n\"swap telephone numbers\"\n전화번호를 교환하다\n\"Used items are not exchangeable.\"\n사용하신 제품은 교환이 불가능합니다"
+  },
+  {
+    "word": "환전하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to exchange money, exchange something for something",
+    "comment": "\"You can change money at the airport too.\"\n환전은 공항에서도 할 수 있다\n\"He's in charge of the currency exchange services at the bank.\"\n그는 은행에서 환전 업무를 담당하고 있다\n\"What's the fee for exchange?\"\n환전수수료가 얼마입니까?"
+  },
+  {
+    "word": "반납하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to return, give back, hand in (sino)",
+    "comment": "a little more formal so think returning something you borrowed from a business etc\n\n\"The books are due back in two weeks.\"\n2주 전에 책을 반납하셔야 되요\n\"I'd like to return this shirt and I want cash.\"\n저 이 셔츠를 반납하고 현금을 돌려받고 싶어요"
+  },
+  {
+    "word": "대신하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to replace, take the place of, act as a substitute, cover, fill in",
+    "comment": "\"You have to sub in for the role.\"\n네가 그 역할을 대신해야 한다"
+  },
+  {
+    "word": "수리하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to repair, fix (big and complicated structure/machines, house electronics etc); accept, receive",
+    "comment": "\"This car can't be repaired.\"\n이 차는 수리가 불가능합니다\n\"This house needs to be repaired.\"\n이 집은 수리가 필요하다\n\"We are closed for repairs.\"\n수리가 끝날 때까지 영업하지 않습니다\n\"The new building owner fixed up the office.\"\n새 건물주는 사무실을 수리했다"
+  },
+  {
+    "word": "도둑질하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to steal, rob",
+    "comment": "doesn't look that common"
+  },
+  {
+    "word": "시도하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to try, attempt",
+    "comment": "\"Just give it a try.\"\n시도라도 해 보세요\n\"He succeeded on his third attempt.\"\n그는 세 번째 시도에서 성공했다\n\"Having failed twice, he didn't want to try again.\"\n그는 두 번이나 실패하였기 때문에 더 이상 시도할 생각은 없었다"
+  },
+  {
+    "word": "사용하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to use, make use of (a tool)",
+    "comment": "\"You are free to use anything here.\"\n여기 있는 것은 마음대로 사용하셔도 됩니다\n\"Two methods can be employed when solving this problem.\"\n이 문제를 푸는 데 두 가지 방법을 사용할 수 있다\n\"The worker is using a shovel.\"\n인부가 삽을 사용하고 있다"
+  },
+  {
+    "word": "이용하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to use (a resource), take advantage of, utilize, exploit",
+    "comment": "\"I usually use public transportation.\"\n나는 주로 대중교통을 이용한다\n\"We're using this place as a practice room.\"\n우리는 이곳을 연습실로 이용하고 있다\n\"This information cannot be used for commercial purpose.\"\n이 정보는 상업적인 목적으로 이용될 수 없다\n\"I feel like I have been taken advantage of.\"\n이용당했다는 느낌이 든다"
+  },
+  {
+    "word": "활용하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to utilize, put to practical use, apply; inflect, conjugate; decline",
+    "comment": "\"be useful\"\n활용 가치가 있다\n\"The Internet is used in various ways.\"\n인터넷은 다양하게 활용되고 있다\n\"Make the most out of your strengths.\"\n자신의 장점을 최대한 활용해라\n\"The verb \"go\" conjugates irregularly.\"\n동사 \"go\"는 불규칙하게 활용된다\n\"When did the technology become available on the market?\"\n시장에서 기술이 활용 가능한 때는 언제였습니까?\n\"They use them in their daily lives.\"\n그들은 일상 생활에서 그러한 종교를 활용한다"
+  },
+  {
+    "word": "다하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to run out, be used up, become exhausted; die; fulfill, perform, carry out, accomplish",
+    "comment": "\"It seems that his luck has run out.\"\n그의 운도 다한 것 같다\n\"He kept swimming until his strength was exhausted.\"\n그는 힘이 다할 때까지 헤엄쳤다\n\"She died of old age.\"\n그녀는 천수를 다했다\n\"dedicate one's best efforts to the cause of...\"\n...를 위해 최선을 다하다"
+  },
+  {
+    "word": "그만하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to stop, quit (doing something/only people)(something that's currently happening and the focus is on that action)(needs an object)",
+    "comment": "\"Stop pretending to be asleep and get up.\"\n자는 척 그만하고 일어나요\n\"I want to quit this job now.\"\n이 일을 이제 그만하고 싶다\n\"Stop talking nonsense, and just do your work.\"\n말도 안 되는 소리 그만하고 일이나 해라"
+  },
+  {
+    "word": "포기하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to give up, abandon, renounce",
+    "comment": "\"give up one's citizenship.\"\n국적을 포기하다\n\"He easily gives up on things.\"\n그는 무슨 일이든 쉽게 포기한다\n\"She dropped out of the race because of an injury.\"\n그녀는 부상으로 인해 경기를 포기했다"
+  },
+  {
+    "word": "양보하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to yield, give, concede",
+    "comment": "\"make way for an ambulance\"\n구급차에게 길을 양보하다\n\"He gave up his seat for an old man.\"\n그는 노인에게 자리를 양보했다\n\"Each of them wouldn't yield even an inch.\"\n그들은 서로 한 치도 양보하지 않았다\n\"At the end of the meeting he hinted that he was going to yield.\"\n그는 회담 막바지에 양보의 뜻을 비쳤다\n\"quality before quantity\"\n양보다 질"
+  },
+  {
+    "word": "금지하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to prohibit, ban",
+    "comment": "\"That is against the law.\"\n그것은 법적으로 금지되어 있다\n\"This is a no-parking zone.\"\n여기는 주차 금지 구역입니다\n\"You are not allowed to take photographs in this museum.\"\n박물관에서는 사진 촬영이 금지되어 있습니다"
+  },
+  {
+    "word": "위반하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to violate, break, go against, infringe",
+    "comment": "\"This is clearly a breach of contract.\"\n이것은 명백한 계약 위반이다\n\"It's copyright infringement.\"\n그것은 저작권법 위반이다\n\"I was stopped by a police car for speeding.\"\n나는 속도 위반으로 경찰차에 붙들렸다\n\"It's against the law that's why.\"\n그것은 법을 위반하는 거야. 그게 이유야"
+  },
+  {
+    "word": "실패하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to fail, go wrong, be unsuccessful",
+    "comment": "you would need to have the intention of succeeding first\n\n\"The party was a total washout.\"\n그 파티는 완전 실패였다\n\"He was unsuccessful in meeting his objectives.\"\n그는 목표 달성에 실패했다\n\"That movie failed at the box office.\"\n그 영화는 흥행에 실패했다"
+  },
+  {
+    "word": "망하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be destroyed, ruined (money/business related), go to ruin, go bankrupt, perish, fail",
+    "comment": "\"My business has failed.\"\n내 사업이 망했다\n\"More than five hundred companies have gone broke during the last three months.\"\n지난 석 달 동안 500개 이상의 회사가 망했다\n\"You bastard!\"\n망할 자식!"
+  },
+  {
+    "word": "불길하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be unlucky, ominous, foreboding",
+    "comment": "\"The number 13 is considered unlucky in the west.\"\n서양에서는 숫자 13을 불길하게 여긴다\n\"The signs of recession are ominous.\"\n 침체의 징조들이 불길하다"
+  },
+  {
+    "word": "기억하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to remember",
+    "comment": "can be used as an imperative \"remember this\"\n\nalso associates some level of effort in order to remember something\n\n\"It's not easy to remember such things.\"\n그런 걸 기억하는 건 쉬운 일이 아니에요"
+  },
+  {
+    "word": "생각하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to think",
+    "comment": null
+  },
+  {
+    "word": "깜빡하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to forget (very short term, seconds), slip one's mind; blink; flicker",
+    "comment": "informal (common)\n\nshort term forgot (seconds)(the moment you forget it): *packing* oh I forgot my socks\n*unlocks phone* what was I about to do on my phone...\n\nthings that generally not that important"
+  },
+  {
+    "word": "원하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to want, would like to, wish, hope; (formal) desire, long for",
+    "comment": "원하면 is spoken meaning \"if you want\""
+  },
+  {
+    "word": "기도하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to pray; attempt, try",
+    "comment": "\"attempt suicide\"\n자살을 기도하다\n\"kneel in prayer\"\n무릎 꿇고 기도하다"
+  },
+  {
+    "word": "궁금하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be curious, wonder; anxious, concerned",
+    "comment": "\"I wonder how old he is.\"\n난 그가 몇 살인지 궁금하다\n\"I am curious how she will receive the news.\"\n그녀가 그 소식을 어떻게 받아들일지가 궁금하다\n\"I wonder what happened to them.\"\n여행에 가지고갈 준비물을 챙겼는지 궁금하다"
+  },
+  {
+    "word": "상상하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to imagine, picture",
+    "comment": "\"Stop speculating.\"\n멋대로 상상하지 마라\n\"I'm sure you can imagine.\"\n너도 상상이 갈 거야\n\"It's difficult to imagine what he would look like if he dressed up.\"\n그가 정장을 입으면 어떤 모습일지 상상이 잘 안 된다"
+  },
+  {
+    "word": "착각하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be under an illusion, delude oneself, mistake",
+    "comment": "\"She lives under the delusion that she is pretty.\"\n그녀는 자신이 예쁘다는 착각 속에 산다\n\"Don't flatter yourself by thinking she likes you.\"\n그녀가 너를 좋아한다고 착각하지 마라\n\"Believe what you want to believe.\"\n착각은 자유다"
+  },
+  {
+    "word": "과하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to overdo",
+    "comment": null
+  },
+  {
+    "word": "너무하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be unreasonable, too much, excessive",
+    "comment": null
+  },
+  {
+    "word": "심각하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be serious (negative), grave, severe, critical (feelings and situation)",
+    "comment": "\"The patient is in critical condition.\"\n환자는 심각한 상태다\n\"The situation is becoming worse.\"\n사태가 점점 심각해지고 있다\n\"Don't laugh! I'm serious.\"\n웃지 마! 나는 심각하단 말이야\n\"It's only a joke, don't take it seriously.\"\n농담이니까 심각하게 받아들이지 마라"
+  },
+  {
+    "word": "진지하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be serious, earnest (only feelings)",
+    "comment": "\"He is too serious for everything.\"\n그는 매사에 너무 진지하다\n\"He looked at me with a serious look on his face.\"\n그는 진지한 얼굴로 나를 보았다"
+  },
+  {
+    "word": "심하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be heavy, severe, harsh, violent, intense, (to be much)",
+    "comment": "\"suffer from severe depression.\"\n심한 우울증에 시달리다\n\"The heavy snowstorm paralyzed the traffic.\"\n심한 눈보라로 인해 교통이 마비되었다\n\"They got into a violent argument over money.\"\n그들은 돈 문제로 심하게 다투었다\n\"I've got a terrible headache.\"\n두통이 심하다\n\"You went too far with the joke.\"\n농담이 너무 심하시네요"
+  },
+  {
+    "word": "강조하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to stress, emphasize, highlight, put emphasis (on)",
+    "comment": "\"overemphasize.\"\n지나치게 강조하다\n\"I really want to stress that point.\"\n나는 그 점을 강조하고 싶다\n\"He used visual aids to highlight key points of his lecture.\"\n그는 시청각 자료를 이용해 강의의 핵심을 강조했다\n\"The new economic policy puts emphasis on growth.\"\n새로운 경제정책은 성장에 강조점을 두고 있다"
+  },
+  {
+    "word": "존중하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to appreciate, respect",
+    "comment": "\"I respect your decision.\"\n나는 당신의 결정을 존중한다\n\"Please respect my privacy.\"\n제 사생활을 존중해 주세요\n\"Mutual respect is necessary for a partnership to work.\"\n협력을 위해서는 상호 존중이 필요하다"
+  },
+  {
+    "word": "대하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to face, confront, handle, deal with (can be abstract); treat; enjoy, appreciate",
+    "comment": "\"I don't even want to see his face.\"\n그와는 얼굴도 대하고 싶지 않다\n\"face up to a great problem with courage and foresight.\"\n용기와 깊은 배려를 가지고 문제에 대하다\n\"You have treated him really badly. No wonder he's upset.\"\n네가 심하게 대했으니 그가 화를 내는 것도 당연하다"
+  },
+  {
+    "word": "경험하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to experience (general and more of the collective experience you have doing something)",
+    "comment": "to do or go through something\n\n\"experience many things.\"\n다양한 경험을 하다\n\"Know from past experience.\"\n이전의 경험으로 알다\n\"My weakest point is the lack of experience.\"\n나의 가장 큰 약점은 경험이 부족하다는 것이다"
+  },
+  {
+    "word": "당하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to experience, encounter, suffer, undergo, receive (something bad)",
+    "comment": "\"I had a car accident a couple of days ago.\"\n나는 며칠 전에 교통사고를 당했다\n\"Our team suffered an unexpected defeat by the opponent.\"\n우리 팀은 상대 팀에게 불의의 일격을 당했다\n\"I'm just not going to put up with it.\"\n가만히 앉아서 당하지는 않을 것이다\n\"She has experience a lot of unfair treatment just because she's a woman.\"\n그녀는 단지 여자라는 이유로 여러 가지 불이익을 당했다\n\"She is without equal in mathematics.\"\n수학에서는 그녀를 당할 사람이 없다"
+  },
+  {
+    "word": "익숙하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be familiar, used to something; skilled, experienced, practiced",
+    "comment": "\"I'm not an experienced driver.\"\n나는 아직 운전에 익숙하지 않다\n\"I've become pretty used to this work now.\"\n이제 이 일에 많이 익숙해졌다"
+  },
+  {
+    "word": "흔하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be common, commonplace",
+    "comment": "\"It was not a common sight.\"\n그것은 흔치 않은 광경이었다\n\"Heavy traffic is a common occurrence in this area.\"\n이 지역의 교통 정체는 흔한 일이다\n\"Nowadays, it's uncommon for a person to keep working in the same company for 20 years.\"\n요즘은 한 회사에서 20년 동안 근속하는 것은 흔한 일이 아니다"
+  },
+  {
+    "word": "일정하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be fixed, constant, regular, uniform",
+    "comment": "\"at regular intervals.\"\n일정한 간격을 두고 (시간, 거리)\n\"He doesn't have a consistent income.\"\n그는 수입이 일정하지가 않다\n\"He doesn't have a regular job.\"\n그는 일정한 직업이 없다\n\"maintain a constant speed.\"\n일정 속도를 유지하다"
+  },
+  {
+    "word": "미숙하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be inexperienced, unskilled; be unripe, immature",
+    "comment": "\"He's still just an immature youth with a superficial view of everything.\"\n그는 모든 면에서 아직 미숙한 철부지이다\n\"He is still not used to this job.\"\n그는 아직 이 일에 미숙하다\n\"My picture is poor.\"\n나의 그림은 미숙하다"
+  },
+  {
+    "word": "말하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to speak",
+    "comment": null
+  },
+  {
+    "word": "설명하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to explain, give information to someone that they didn't previously know",
+    "comment": "\"I can't explain it any other way.\"\n달리 설명할 방법이 없다\n\"Can you please tell me one more time?\"\n한번 더 설명해 주시겠습니까?\n\"What is your reaction to the presentation?\"\n설명회는 어떻던가요?"
+  },
+  {
+    "word": "의논하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to discuss (with), consult, talk (over)",
+    "comment": "\"He never consults anyone about his problems.\"\n그는 자신의 문제에 대해 다른 사람과 의논하는 법이 없다\n\"They made the decision after hours of deliberation.\"\n그들은 몇 시간을 의논한 끝에 결정을 내렸다\n\"I don't have anyone to ask for advice about my future.\"\n나는 장래에 대해 의논할 마땅한 상대가 없다\n\"This matter isn't worth discussing.\"\n이것은 의논할 가치도 없는 문제다"
+  },
+  {
+    "word": "전하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to convey, communicate, tell, deliver, report; teach, introduce; hand down, remain, pass on",
+    "comment": "\"There is no way for me to tell her how I feel.\"\n그녀에게 내 마음을 전할 길이 없다\n\nseems to slant towards deliver/transport"
+  },
+  {
+    "word": "각설하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to change the subject, now let us proceed",
+    "comment": null
+  },
+  {
+    "word": "신고하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to report, delcare, notify",
+    "comment": "\"report something missing\"\n분실 신고를 하다\n\"I reported him to the police.\"\n나는 그를 경찰에 신고했다\n\"Do you have anything to declare to customs?\"\n신고하실 물품이 있나요? (세관에서)\n\"You are supposed to file an income tax return.\"\n넌 세무신고를 해야 해"
+  },
+  {
+    "word": "보고하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to report, inform (information)",
+    "comment": "\"There is nothing particular to report.\"\n특별히 보고할 사항은 없습니다\n\"I wasn't informed on that matter.\"\n그 문제에 대해서는 보고를 받지 못했다\n\"Keep me updated on what's going on.\"\n진행 상황을 수시로 보고해라\n\"financial report\"\n회계 보고"
+  },
+  {
+    "word": "통역하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to interpret (translate orally)",
+    "comment": "\"Would you translate for me?\"\n통역 좀 해 주시겠어요?\n\"He worked as an interpreter for ministerial-level talks.\"\n그는 장관급 회담의 통역을 맡았다\n\"speak through an interpreter\"\n통역을 통해서 말하다"
+  },
+  {
+    "word": "입력하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to enter, input, type",
+    "comment": "\"enter data into a computer.\"\n컴퓨터에 자료를 입력하다\n\"Please enter your password correctly.\"\n비밀 번호를 정확히 입력하세요"
+  },
+  {
+    "word": "지시하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to direct, instruct; indicate",
+    "comment": "\"Do exactly what you are told to do.\"\n지시받은 대로 해라\n\"Please read the directions carefully.\"\n지시 사항을 잘 읽어 보세요\n\"Who asked you to do that?\"\n누가 그 일을 하라고 지시했습니까?\n\"He instructed his secretary to cancel all of his appointments.\"\n그는 비서에게 모든 일정을 취소하라고 지시했다"
+  },
+  {
+    "word": "감독하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to supervise, oversee (monitor and enforce rules/direct the process of something)",
+    "comment": "\"Who is supervising this job?\"\n누가 이 일을 감독하고 있습니까?\n\"The agency was placed under government control.\"\n그 기관은 정부의 감독을 받게 되었다\n\"I need someone to help proctor a test in the morning.\"\n오전에 시험 감독 도와줄 사람이 필요해서요"
+  },
+  {
+    "word": "조절하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to control (general/set something to a balanced state), adjust, regulate",
+    "comment": "\"control one's feelings\"\n감정을 조절하다\n\"It would be better for you to control the size of your meals.\"\n당신은 식사량을 조절하는 것이 좋겠습니다\n\"a temperature control (system)\"\n온도 조절 장치"
+  },
+  {
+    "word": "감당하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be able to fulfill the duties; handle, manage, deal (with)",
+    "comment": "\"Are you certain you can afford the prices here?\"\n여기 가격을 감당하실 수 있겠어요?\n\"Our export drive has resulted in more work than we can handle.\"\n수출 추진 정책의 결과 우리가 감당할 수 있는 것 이상으로 일이 늘어났어요\n\"The switchboard just can't handle the load.\"\n교환대에서 그렇게 많은 통화량을 감당해 내지 못합니다"
+  },
+  {
+    "word": "주장하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to assert (that), contend, insist, claim",
+    "comment": "\"My boss insisted on improving the collaboration between departments.\"\n사장님은 부서 간 협력을 강화해야 한다고 주장하셨다\n\"My mom insisted that I should go to law school.\"\n엄마는 내가 법대에 가야 한다고 주장하셨다\n\"claim a thing as one's own.\"\n어떤 물건을 자기 것이라고 주장하다"
+  },
+  {
+    "word": "판단하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to judge, decide, make a judgment, evaluate",
+    "comment": "\"judge the situation\"\n상황 판단을 하다\n\"This is the wrong decision.\"\n이 결정은 잘못된 판단이다\n\"Don't judge a book by its cover.\"\n겉모습으로 사람을 판단하지 마라\n\"Don't jump to conclusions.\"\n너무 성급하게 판단하지 마라\n\"I think I misjudged him.\"\n내가 그를 잘못 판단한 것 같다\n\"You shouldn't judge people by the way they look.\"\n사람을 외모로 판단해서는 안 된다"
+  },
+  {
+    "word": "심사하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to screen, evaluate, judge (against a set of standards)",
+    "comment": "\"His thesis passed a strict screening.\"\n그의 논문은 엄격한 심사를 통과했다\n\"We will judge the competitors on speed and accuracy.\"\n우리는 참가자들의 신속성과 정확성을 심사할 것이다\n\"It took a long time to go through immigration.\"\n입국 심사를 통과하는 데 시간이 많이 걸렸다"
+  },
+  {
+    "word": "비판하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to criticize, pass judgment (using facts and logic e.g. constructive criticism)",
+    "comment": "\"give constructive criticism\"\n건설적인 비판을 하다\n\"The report harshly criticized the government's diplomatic policy.\"\n그 기사는 정부의 외교정책을 신랄하게 비판했다\n\"Any criticism instantly brings him down.\"\n비판만 들으면 그는 곧 기가 죽는다\n\"accept criticism\"\n비판을 수용하다"
+  },
+  {
+    "word": "고려하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to consider, take into account",
+    "comment": "\"All things considered, you are right.\"\n모든 것을 고려했을 때 네가 옳다\n\"His proposal is currently under consideration.\"\n그의 제안은 현재 고려 중이다\n\"We should consider all the options.\"\n우리는 모든 가능성을 고려해 봐야 합니다"
+  },
+  {
+    "word": "차지하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to take possession; occupy, take up, account for; win, hold",
+    "comment": "\"I finally won her heart.\"\n마침내 나는 그녀의 마음을 차지했다\n\"Cleaning the bathroom always falls on me at home.\"\n우리 집에서 화장실 청소는 항상 내 차지다\n\"The wardrobe takes up too much space.\"\n장롱이 너무 많은 공간을 차지한다\n\"A computer sits on one side of the desk.\"\n컴퓨터가 책상 한쪽을 차지하고 있다\n\"He holds an important position in the company.\"\n그는 회사에서 중요한 자리를 차지하고 있다"
+  },
+  {
+    "word": "취득하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to acquire, obtain, purchase (license, certificate, credit, degree, etc)",
+    "comment": "\"acquisition of property.\"\n재산 취득\n\"get certified\"\n자격증을 취득하다\n\"get one's driver's license.\"\n운전면허를 취득하다\n\"You have to take at least 18 credit hours a semester.\"\n매 학기 18학점 이상을 취득해야 한다"
+  },
+  {
+    "word": "상속하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to inherit",
+    "comment": "\"She inherited a staggering fortune.\"\n그녀는 엄청난 재산을 상속받았다\n\"I know relatively little about the law of succession.\"\n나는 상대적으로 상속법에 대해서 별로 아는 게 없다"
+  },
+  {
+    "word": "거절하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to refuse, decline, reject (more common for gifts, requests, etc)",
+    "comment": "\"I declined his invitation to dinner.\"\n나는 그의 저녁 초대를 거절했다\n\"I interpreted his silence as a refusal.\"\n나는 그의 침묵을 거절로 받아들였다\n\"He never says no to food.\"\n그는 먹는 걸 거절하는 법이 없다"
+  },
+  {
+    "word": "허락하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to allow, permit, give permission (after a request), consent, approve",
+    "comment": "\"ask for permission\"\n허락을 구하다\n\"Who gave you permission to come in here?\"\n누구의 허락을 받고 여기 들어왔습니까?\n\"If you want to go on the trip, you need to get your parent's permission.\"\n여행을 가고 싶으면 부모님께 허락을 받아야 한다"
+  },
+  {
+    "word": "신청하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to apply for, request, subscribe, ask out, register",
+    "comment": "\"receive applications\"\n신청을 접수하다\n\"She accepted when I asked her out on a date.\"\n그녀가 내 데이트 신청을 받아 주었다\n\"We are taking applications on our homepage.\"\n참가 신청은 홈페이지를 통해 받고 있다\n\"apply for a visa\"\n비자를 신청하다"
+  },
+  {
+    "word": "입장하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to enter, get into, obtain admission, be admitted (formal)",
+    "comment": "wouldn't use when walking into a room but since it's formal and you walk into a theater or venue you can\n\n\"Free Admission\"\n무료입장\n\"The players are entering the stadium.\"\n선수들이 경기장에 입장하고 있다\n\"When do you open your doors?\"\n입장은 몇 시부터입니까?"
+  },
+  {
+    "word": "입학하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to enter a school, be admitted into a school",
+    "comment": "\"entrance examination\"\n입학시험\n"
+  },
+  {
+    "word": "결석하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be absent (from school), miss a class; stay away from (school/meetup)",
+    "comment": "\"His illness caused his frequent absences from school.\"\n그는 병으로 결석이 잦았다\n\"If you miss one more class, you're going to fail.\"\n한 번 더 결석하면 너는 낙제야"
+  },
+  {
+    "word": "수집하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to collect, gather (materials for a collection/research/purpose)",
+    "comment": "\"collect information.\"\n정보를 수집하다\n\"My hobby is collecting stamps.\"\n내 취미는 우표 수집이다\n\"We can collect use cans and papers for recycling.\"\n우리는 사용한 캔과 종이를 재활용하기 위해 수집할 수 있다"
+  },
+  {
+    "word": "부탁하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to request, ask a favor, ask (someone to do something or entrust someone with something)",
+    "comment": "\"Try asking someone else.\"\n다른 사람에게 부탁해 보세요\n\"I have a favor to ask of you.\"\n부탁이 있습니다\n\"I'm going to the grocery store. Do you have anything that you want me to get for you?\"\n저 지금 슈퍼에 가는데 뭐 부탁할 거 있어요?\n\"Do me a favor and leave me alone.\"\n제발 부탁이니 혼자 있게 해 주세요"
+  },
+  {
+    "word": "지원하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to support (tangibly with money etc), back, aid; apply, volunteer",
+    "comment": "\"ask for support\"\n지원을 요청하다\n\"I'll back you up if you need support.\"\n지원이 필요하다면 제가 도와 드릴게요\n\"The research center lost support form the government, thus is having a hard time.\"\n그 연구소는 정부의 지원이 끊겨 어려움을 겪고 있다"
+  },
+  {
+    "word": "지지하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to support, back up, advocate (for); be slow, lagging; trivial, poor, worthless",
+    "comment": "지지하게 is slowly\n\"back a person in his candidacy\"\n아무의 입후보를 지지하다\n\"Our group also supports this position.\"\n 우리 그룹은 언제나 이 역할을 지지하다"
+  },
+  {
+    "word": "응원하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to cheer, support, root (for), back (up)",
+    "comment": "\"Which team do you cheer for?\"\n어느 팀을 응원하세요?\n\"The stadium burst with the sound of wild cheering.\"\n응원 소리에 경기장이 떠나가는 듯했다\n\"I'd like to thank all those who have believed in and supported me.\"\n저를 믿고 응원해 주신 많은 분들께 감사드립니다"
+  },
+  {
+    "word": "격려하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to encourage, cheer (up)",
+    "comment": "\"He looks as though he needs cheering up.\"\n그는 격려가 필요한 것 같다\n\"I could never have achieve this without the encouragement of my family.\"\n가족들의 격려가 없었다면 이 일을 해내지 못했을 것이다"
+  },
+  {
+    "word": "의지하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to rely, depend, lean (on)",
+    "comment": "\"He barely managed to remain standing by leaning against the wall.\"\n그는 벽에 몸을 의지하고 간신히 서 있었다\n\"He's the only person I can depend on.\"\n그는 내가 의지할 수 있는 유일한 사람이다\n\"She needed someone to turn to when she was having a hard time.\"\n그녀는 힘들 때 의지할 사람이 필요했다"
+  },
+  {
+    "word": "요청하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to request, demand, call for, ask (someone to do something necessary)",
+    "comment": "\"grant somebody's request.\"\n요청을 수락하다\n\"They requested an interview with the president.\"\n그들은 사장과의 면담을 요청했다\n\"He was asked to make a speech.\"\n그는 연설을 해 달라는 요청을 받았다\n\"We called in the police for help.\"\n우리는 경찰에 도움을 요청했다"
+  },
+  {
+    "word": "요구하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to demand, ask (for something that one needs or is supposed to receive), request, claim",
+    "comment": "\"There are too many demands.\"\n요구 사항이 너무 많다\n\"She makes too many demands on me.\"\n그녀는 내게 너무 많은 것을 요구한다\n\"That's asking too much.\"\n그건 너무 지나친 요구입니다"
+  },
+  {
+    "word": "제안하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to propose, suggest",
+    "comment": "\"accept a proposal\"\n제안을 받아들이다\n\"He made a proposition that e start a business together.\"\n그는 내게 사업을 함께 해 보자고 제안했다\n\"I have a suggestion.\"\n제안할 것이 하나 있습니다"
+  },
+  {
+    "word": "싸움하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to fight, argue (less common)",
+    "comment": "\"I do not wish to fight.\"\n 싸움하기를 바라지 않아\n\"pick a fight\"\n싸움을 걸다"
+  },
+  {
+    "word": "화해하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be reconciled, make up with, settle, compromise",
+    "comment": "\"Let's stop this and make up, shall we?\"\n우리 이제 그만 화해합시다\n\"Don't even bother to try to bring them to a reconciliation.\"\n그들을 화해시키려고 하지도 말아라\n\"Let's shake and be friends again.\"\n악수하고 화해합시다"
+  },
+  {
+    "word": "협박하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to threaten (with a purpose), intimidate, blackmail",
+    "comment": "\"speak in a threatening tone.\"\n협박조로 말하다\n\"Someone blackmailed him with pictures of him and his mistress.\"\n누군가가 그가 정부와 함께 있는 사진으로 그를 협박했다\n\"He threatened me to pay off debts.\"\n그는 빚을 갚으라고 나에게 협박하였다"
+  },
+  {
+    "word": "요란하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be noisy, loud, bustling; make a scene; be flashy (getting people's attention)",
+    "comment": "\"A car roared past us.\"\n차 한 대가 요란한 소음을 내며 지나갔다\n\"The telephone rang loudly.\"\n전화벨이 요란하게 울렸다\n\"The room was loudly decorated.\"\n그 방은 요란하게 장식되어 있었다\n\"The movie was promoted with a lot of hype, but it was a bore.\"\n그 영화는 광고만 요란했지 재미는 없었다"
+  },
+  {
+    "word": "면도하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to shave",
+    "comment": "\"I think I need to shave.\"\n면도를 해야 할 것 같다\n\"I cut myself shaving this morning.\"\n오늘 아침에 면도하다가 베었다\n\"a clean shaven face\"\n깨끗이 면도한 얼굴"
+  },
+  {
+    "word": "파마하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to get a perm",
+    "comment": null
+  },
+  {
+    "word": "세수하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to wash one's face",
+    "comment": null
+  },
+  {
+    "word": "청소하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to clean",
+    "comment": null
+  },
+  {
+    "word": "샤워하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to take a shower",
+    "comment": null
+  },
+  {
+    "word": "빨래하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to do laundry",
+    "comment": "native kr\n\nsmall nuance of wash by hand sometimes?\n"
+  },
+  {
+    "word": "요리하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to cook",
+    "comment": null
+  },
+  {
+    "word": "일하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to work",
+    "comment": null
+  },
+  {
+    "word": "야근하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to work (overtime) at night",
+    "comment": "\"It must be hard to work overtime every night.\"\n매일 밤을 새우면서 야근하다니 힘들겠다"
+  },
+  {
+    "word": "출근하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to go to work, attend the office",
+    "comment": null
+  },
+  {
+    "word": "출퇴근하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to commute",
+    "comment": "\"I take the subway to work.\"\n나는 지하철로 출퇴근한다\n\"I live within commuting distance to Seoul.\"\n나는 서울로 출퇴근이 가능한 곳에 산다\n\"His commute was so far that he bought a car.\"\n그는 출퇴근 거리가 멀어서 차를 구입했다\n\"How do you get to and from work?\"\n어떻게 출퇴근하세요?"
+  },
+  {
+    "word": "취직하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to get a job, be hired",
+    "comment": null
+  },
+  {
+    "word": "구입하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to purchase (formal)",
+    "comment": "same as 구매하다\n\n\"Please purchase your ticket in advance.\"\n미리 티켓을 구입하세요\n\"This product is available in all department stores.\"\n이 제품은 모든 백화점에서 구입 가능합니다\n\"We buy our supplies in job lots.\"\n우리는 필수품을 도매로 구입한다"
+  },
+  {
+    "word": "공부하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to study",
+    "comment": null
+  },
+  {
+    "word": "노트하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to take notes",
+    "comment": null
+  },
+  {
+    "word": "동서하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to read books",
+    "comment": "\"He reads quite a lot.\"\n그는 독서량이 상당히 많다\n\"I like to read in my spare time.\"\n제 취미는 독서입니다"
+  },
+  {
+    "word": "전학하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to change schools, transfer schools",
+    "comment": null
+  },
+  {
+    "word": "합격하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to pass an exam, get accepted, pass inspection, become qualified",
+    "comment": "\"pass an examination\"\n시험에 합격하다\n\"pass the audition\"\n오디션에 합격하다"
+  },
+  {
+    "word": "패스하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to pass (an exam)",
+    "comment": "\"pass the bar exam\"\n사법 고시를 패스하다\n\"buy a subway pass\"\n지하철 패스를 구입하다\n\"He passed me the ball.\"\n그는 내게 공을 패스했다"
+  },
+  {
+    "word": "전화하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to make a call",
+    "comment": null
+  },
+  {
+    "word": "연락하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to contact, keep in touch, call; connect",
+    "comment": null
+  },
+  {
+    "word": "통화하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to talk over the telephone",
+    "comment": null
+  },
+  {
+    "word": "이야기하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to tell, say, speak; have a talk; talk of",
+    "comment": "이야기되다 - be told"
+  },
+  {
+    "word": "얘기하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to tell, say, speak; have a talk",
+    "comment": "얘기되다 - be told\n\nspoken shortened form of 이야기하다"
+  },
+  {
+    "word": "복사하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to reproduce, copy, duplicate",
+    "comment": "\"make a copy of the original document\"\n문서의 원본을 복사하다\n\"I want 10 copies (of) each.\"\n각각 10장씩 복사해 주세요\n\"It's illegal to copy this program.\"\n이 프로그램을 복사하는 것은 불법이다\n\"Please transfer this file to a disc.\"\n이 파일을 디스켓에 복사해 놓으세요"
+  },
+  {
+    "word": "따라하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to imitate, repeat (after), copy, follow",
+    "comment": null
+  },
+  {
+    "word": "반복하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to repeat",
+    "comment": "\"repeat the same mistakes\"\n똑같은 실수를 반복하다\n\"This work is so repetitive and boring.\"\n이 일은 너무 반복적이고 지겹다\n\"He is saying the same thing over and over again.\"\n그는 같은 말만 반복하고 있다"
+  },
+  {
+    "word": "생산하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to produce, make, manufacture (product, resource, etc)",
+    "comment": "make objects needed in everyday life\n\n\"increase the production of\"\n생산량을 늘리다\n\"We stopped production of that product one year ago.\"\n일 년 전에 그 제품의 생산을 중단했다\n\"About seventy percent of the total volume is produced in this factory.\"\n전체 물량의 약 70%가 이 공장에서 생산된다\n\"These goods are not so expensive because they are mass-produced.\"\n이 상품은 대량생산되기 때문에 값이 그다지 비싸지 않다"
+  },
+  {
+    "word": "안내하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to guide, lead the way; make known (introduce something to someone, help them get to know it)",
+    "comment": "\"Please refer to the guidebook.\"\n안내 책자를 참고하세요\n\"I have an announcement to make.\"\n안내 말씀 드리겠습니다\n\"He ushered me to my seat.\"\n그는 나를 좌석으로 안내했다\nI'll show you the way to the station.\"\n역까지 안내해 드릴께요\n\"Please wait to be seated.\"\n직원의 안내를 받으세요 (레스토랑 등에서)\n\"act as a guide\"\n안내를 맡다"
+  },
+  {
+    "word": "지도하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to guide, direct, coach, instruct (bigger purpose or goal)",
+    "comment": "\"guide the nation through its recent struggle.\"\n그 최근래의 쟁투를 헤치고 국민을 지도하다\n\"Prof. Jones directed my graduate work.\"\n존스 교수가 나의 대학원 연구를 지도해 주셨다\n\"He runs the club and coaches the members.\"\n그는 헬스클럽을 운영하면서 회원들을 지도하고 있어요\n\"He is a teacher for children with learning disabilities.\"\n그는 학습 장애아를 지도하는 교사다"
+  },
+  {
+    "word": "접근하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to approach, come close, access (formal)",
+    "comment": "\"change one's approach\"\n접근 방식을 바꾸다\n\"This problem requires a scientific approach.\"\n이 문제는 과학적으로 접근할 필요가 있다\n\"Access to this area is restricted.\"\n이곳은 일반인의 접근을 금하고 있다\n\"I couldn't access that file.\"\n그 파일에 접근할 수 없었다"
+  },
+  {
+    "word": "회전하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to turn, rotate, spin, turnover (objects)",
+    "comment": "\"rpm\"\n분당 회전수\n\"The earth revolves around the sun.\"\n지구는 태양을 중심으로 회전한다\n\"have a fast turnover (of capital)\"\n자금 회전이 좋다\n\"His car spun out of control.\"\n그의 승용차는 제어가 불가능할 정도로 회전했다"
+  },
+  {
+    "word": "운동하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to exercise, to work out",
+    "comment": null
+  },
+  {
+    "word": "연습하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to practice, train, exercise",
+    "comment": null
+  },
+  {
+    "word": "시합하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to play against, play a game, have a competition",
+    "comment": "\"win a game\"\n시합에 이기다\n\"It was a one-sided game.\"\n그것은 일방적인 시합이었다\n\"Who do you have a match against today?\"\n오늘 누구와 시합을 합니까?"
+  },
+  {
+    "word": "한잔하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to have a drink",
+    "comment": "술마시다=술한잔하다\n\n한잔하다 might only be used for alcohol"
+  },
+  {
+    "word": "과음하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to drink too much",
+    "comment": null
+  },
+  {
+    "word": "취하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to get drunk, be drunk; choose, pick, take; have, get; enchanted by, be fascinated",
+    "comment": "\"become drunk\"\n술에 취하다\n\"I think I'm a little bit drunk.\"\n저 조금 취한 것 같아요\n\"I slept all day long from the effects of the medication.\"\n나는 약 기운에 취해서 하루 종일 잤다\n\"Influenced by the atmosphere, we sang.\"\n분위기에 취해 우리는 노래를 불렀다"
+  },
+  {
+    "word": "리필하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to refill",
+    "comment": "\"At the pizza parlor, you can get as many refills of cola as you want.\"\n그 피자 가게는 콜라를 무제한 리필해 준다\n\"do you need a refill?\"\n 음, 리필해드릴까요?"
+  },
+  {
+    "word": "노래하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to sing",
+    "comment": null
+  },
+  {
+    "word": "녹음하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to record (sound)",
+    "comment": "\"The singer is recording his second album.\"\n그 가수는 두 번째 앨범을 녹음 중이다\n\"Did you get the interview on tape?\"\n그 인터뷰를 테이프에 녹음했어요?"
+  },
+  {
+    "word": "기록하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to record, write down, document; register; keep score",
+    "comment": "\"Do not record this.\"\n이건 기록하지 마십시오\n\"He has a criminal record.\"\n그는 전과 기록이 있다\n\"break a record\"\n기록을 깨다\n\"She was timed at 10.02 seconds.\"\n그녀는 10.02초를 기록했다"
+  },
+  {
+    "word": "방송하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to broadcast, televise",
+    "comment": null
+  },
+  {
+    "word": "소생하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to revive, recover",
+    "comment": "\"The doctor said that the patient had no chance of being revived.\"\n의사는 그 환자가 소생할 가망이 없다고 말했다\n\"Spring is the season when all living things come to life.\"\n봄은 만물이 소생하는 계절이다"
+  },
+  {
+    "word": "입원하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be hospitalized, enter a hospital",
+    "comment": null
+  },
+  {
+    "word": "임신하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be pregnant, become pregnant",
+    "comment": "\"He got his girlfriend pregnant.\"\n그는 여자 친구를 임신시켰다\n\"have an abortion.\"\n임신중절수술을 받다\n\"She is expecting a baby.\"\n그녀는 임신 중이다"
+  },
+  {
+    "word": "참가하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to participate, join, take part (in)",
+    "comment": "\"Where do I register (to enter)?\"\n참가 신청은 어디서 하나요?\n\"He ran in the half marathon.\"\n그는 하프 마라톤 대회에 참가했다\n\"Entry is open to anyone over the age of 18.\"\n18세 이상이면 누구나 참가할 수 있다"
+  },
+  {
+    "word": "참여하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to participate (in), get involved (joining other people)",
+    "comment": "\"We ask all of the citizens of Seoul for you active participation and support.\"\n서울 시민 여러분의 적극적인 참여와 협조를 부탁드립니다\n\"be involved in management.\"\n경영에 참여하다\n\"Participate in fundraising activities for the school.\"\n교내 기금모집 행사에 참여한다"
+  },
+  {
+    "word": "구경하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to go sightseeing, look around; see watch (a show, movie...)",
+    "comment": null
+  },
+  {
+    "word": "초대하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to invite",
+    "comment": null
+  },
+  {
+    "word": "데이트하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to date",
+    "comment": "specific to man and one in relationship going out"
+  },
+  {
+    "word": "포옹하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to embrace, hug, cuddle (literary/romantically or showing your feelings for them); accept, understand",
+    "comment": "\"embrace each other passionately\"\n뜨거운 포옹을 나누다\n\"They were kissing and cuddling.\"\n그들은 포옹한 채 키스를 나누었다\n\"He affectionately held his young daughter.\"\n그는 어린 딸을 포옹했다"
+  },
+  {
+    "word": "결혼하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to get married",
+    "comment": null
+  },
+  {
+    "word": "동거하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to live together",
+    "comment": "\"Write down the names of family members who live with you.\"\n동거하고 있는 가족을 적으시오\n\"He's living with his girlfriend.\"\n그는 여자 친구와 동거하고 있다"
+  },
+  {
+    "word": "파혼하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to break off one's engagment",
+    "comment": "\"She broke off the engagement one week before the wedding.\"\n그녀는 결혼 일주일 전에 파혼했다\n\"I'm sorry her engagement has been broken off.\"\n그녀가 파혼했다니 안타까워"
+  },
+  {
+    "word": "대단하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be great, huge; outstanding, awesome; important, serious",
+    "comment": "\"He takes immense pride in his company.\"\n그는 자기 회사에 대단한 자부심을 갖고 있다\n\"You have outstanding ability.\"\n실력이 대단하시네요\n\"This is no big deal.\"\n이것은 그리 대단한 일이 아니다\n\"This cold weather is quite intense.\"\n이번 추위는 정말 대단하다"
+  },
+  {
+    "word": "신기하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be marvelous, wonderful, amazing, surpising (slight nuance that the thing is out of the norm/seeing for the first time and you are positively surprised)",
+    "comment": "\"This medicine works like magic.\"\n이 약은 신기하게 잘 듣는다\n\"That was my first overseas trip and everything made me wonder.\"\n해외여행은 그때가 처음이어서 모든 것이 낯설고 신기했다"
+  },
+  {
+    "word": "특별하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be special, extraordinary",
+    "comment": "\"special interests\"\n특별권의\n\"special statement\"\n특별 담화\n\"special delivery\"\n특별 배달"
+  },
+  {
+    "word": "훌륭하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be excellent, great, superb, fine, admirable (formal/old/not common)(used in a situation where you are complimenting a person with a lot of accolades)",
+    "comment": "\"His academic work is excellent.\"\n그의 학술적 연구는 훌륭하다\n\"have a splendid physique\"\n체격이 훌륭하다"
+  },
+  {
+    "word": "화려하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be flashy, fancy, magnificent, glamorous, colorful; impressive, glorious",
+    "comment": "\"He likes wearing colorful ties.\"\n그는 화려한 색상의 넥타이를 선호한다\n\"She was wearing a fancy stage costume.\"\n그녀는 화려한 무대 의상을 입고 있었다\n\"She has had a very impressive career.\"\n그녀는 경력이 화려하다\n\"She has always dreamed of a glamorous life as an actress.\"\n그녀는 늘 배우로서의 화려한 삶을 꿈꿔 왔다"
+  },
+  {
+    "word": "어마어마하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be tremendous, immense, grand (surprisingly big/so great that you are in awe)",
+    "comment": "\"Some of the tall buildings in New York are colossal.\"\n뉴욕의 일부 고층빌딩들은 정말 어마어마하다\n\"Samsung's share in the handset market has been enormous.\"\n휴대폰 시장에서 삼성의 지분은 어마어마하다"
+  },
+  {
+    "word": "이상하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be strange, weird",
+    "comment": "아상 - more than"
+  },
+  {
+    "word": "야릇하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be strange, odd, peculiar (less common)",
+    "comment": "\"I feel strange today.\"\n오늘따라 야릇한 기분이 든다\n\"He had a strange look on his face which made it difficult to tell if he was smiling or crying.\"\n그는 웃는지 우는지 모를 야릇한 표정을 짓고 있었다"
+  },
+  {
+    "word": "유명하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be famous, well-known",
+    "comment": null
+  },
+  {
+    "word": "중요하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be important, significant",
+    "comment": "\"I have an important announcement to make.\"\n중요한 공지 사항이 있습니다\n\"Customer satisfaction is of greatest importance.\"\n가장 중요한 것은 고객 만족입니다\n\"The important thing is the process not the result.\"\n중요한 것은 결과가 아니라 과정이다"
+  },
+  {
+    "word": "중요시하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to put a high value (on), regard as important, emphasize",
+    "comment": "\"Experience is crucial for this job.\"\n이 일은 경험이 중요시된다\n\"consider the process as being more important than the result.\"\n결과보다 과정을 중요시하다\n\"Family and educational background are considered very important in many arranged marriages.\"\n중매결혼에서는 가문이나 학벌을 중요시하는 경우가 많다"
+  },
+  {
+    "word": "굉장하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be wonderful, great, marvelous, excellent, awesome",
+    "comment": "\"What a great game that was!\"\n굉장한 경기였어요\n\"The singer is tremendously popular.\"\n그 가수의 인기는 굉장하다\n\"He's a marvelous player.\"\n그는 굉장한 선수다"
+  },
+  {
+    "word": "소중하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be valuable, important, precious",
+    "comment": "\"She is a dear friend of mine.\"\n그녀는 나의 소중한 친구다\n\"I don't want to waste my precious time.\"\n내 소중한 시간을 허비하고 싶지 않다\n\"You mean everything to me.\"\n당신은 내게 정말 소중한 사람입니다\n\"I consider time more important that money.\"\n난 돈보다 시간이 더 소중하다"
+  },
+  {
+    "word": "사소하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be trivial, insignificant, minor (something is small so you don't need to worry about it)",
+    "comment": "\"Don't worry over such minor details.\"\n그런 사소한 일에 신경 쓰지 마라\n\"We fought over something petty.\"\n우리는 사소한 문제로 말다툼을 했다\n\"He never overlooks a mistake no matter how trivial it is.\"\n그는 아무리 사소한 잘못이라도 그냥 지나치는 법이 없다"
+  },
+  {
+    "word": "저렴하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be cheap, inexpensive (formal)",
+    "comment": "\"Things are cheaper in this shop.\"\n이 가게는 다른 곳보다 저렴하다\n\"They are also more affordable these days.\"\n또한 요즈음 이 차들은 가격이 더 저렴하다"
+  },
+  {
+    "word": "불량하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be poor, faulty (less common, people or things, stronger neg. connotation)",
+    "comment": "\"This restaurant, has poor sanitation.\"\n이 식당은 위생 상태가 불량하다\n\"The accident was due to poor maintenance.\"\n사고의 원인은 정비 불량이었다\n\"He failed college due to bad grades.\"\n그 앤 성적 불량으로 대학교에서 잘렸어"
+  },
+  {
+    "word": "지루하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be boring",
+    "comment": null
+  },
+  {
+    "word": "심심하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be bored",
+    "comment": null
+  },
+  {
+    "word": "한산하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be quiet, dull, calm, empty, inactive",
+    "comment": "\"Business is relatively slow on Mondays.\"\n월요일은 가게가 비교적 한산하다\n\"The streets are quiet at these hours.\"\n이맘때는 거리가 한산하다"
+  },
+  {
+    "word": "썰렁하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be chilly; not funny, awkward, lame, hollow, uncomfortable; desolate, empty",
+    "comment": "\"The room was chilly, so I turned on the heat.\"\n방이 썰렁해서 보일러를 틀었다\n\"The atmosphere was rather strange and awkward at first.\"\n처음에는 분위기가 썰렁했다\n\"Everyone's left already and I'm in this lonely office all by myself.\"\n모두 퇴근하고 썰렁한 사무실을 나 혼자 지키고 있다\n\"I don't think it's funny at all.\"\n정말 썰렁하군요"
+  },
+  {
+    "word": "피곤하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be tired (only body)",
+    "comment": null
+  },
+  {
+    "word": "강하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be strong (broad), powerful, intense, hard, solid",
+    "comment": "\"He's old, but his mental abilities are still strong.\"\n그는 늙었지만 정신력 만큼은 여전히 강하다.\n\"He has a strong tendency not to spend.\"\n그는 지출을 하지 않으려는 경향이 강하다.\n\"The heat from the fire is intense.\"\n불의 열기가 강하다"
+  },
+  {
+    "word": "강력하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be strong, powerful (influence related)",
+    "comment": "\"The elderly are a formidable force in any election.\"\n어떠한 선거에서도 노인들 힘이 강력하다\n\"When the moon is at perigee the tides are even stronger.\"\n달이 근지점에 있을 때 조수는 더 강력하다.\n\"The approach is simple and powerful.\"\n 그 접근 방법은 간단하고 강력하다"
+  },
+  {
+    "word": "딱딱하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be hard, stiff, firm; formal, stern, unfriendly",
+    "comment": "\"This chair is hard.\"\n이 의자[침대]는 딱딱하다\n\"The atmosphere is too formal.\"\n분위기가 너무 딱딱하다\n\"Her face suddenly turned stern.\"\n그녀의 표정이 갑자기 딱딱하게 굳었다\n\"He teaches the dull history class in an interesting way.\"\n그는 딱딱한 역사 수업을 재미있게 가르친다"
+  },
+  {
+    "word": "활발하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be lively, outgoing, animated; active, busy",
+    "comment": "\"have a lively discussion\"\n활발한 토론을 벌이다\n\"He was very active throughout the game.\"\n그는 경기 내내 활발한 움직임을 보여 주었다\n\"\"Recently, the interaction between north and South Korea has become more active.\"\n최근 들어 남북 간의 교류가 활발해지고 있다\n\"The clubs in town are really hopping.\"\n시내 클럽들이 정말 활발하다"
+  },
+  {
+    "word": "씩씩하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be brave, vigorous, courageous; lively, energetic, (someone who is spirited in the face of some (optional) hardship)",
+    "comment": "used to describe how you carry yourself rather than describing a specific action\n\n\"He deals with trouble as bravely and nobly as he can.\"\n그는 최선을 다해 용감하고 씩씩하게 역경을 헤쳐나간다\n\"But many disabled people in Korea are living bravely!\"\n하지만 한국의 많은 장애우들은 씩씩하게 살아가고 있답니다\n\"He looks always quite lively.\"\n저 사람은 늘 씩씩해 보여요"
+  },
+  {
+    "word": "조용하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be quiet",
+    "comment": null
+  },
+  {
+    "word": "똑똑하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be smart, bright, intelligent",
+    "comment": null
+  },
+  {
+    "word": "영리하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be smart, clever, intelligent",
+    "comment": "\"The dog is a smart animal.\"\n개는 영리한 동물이다\n\"He is brighter than I guessed.\"\n그는 내가 생각했던 것 보다도 더 영리하다\n\"intelligent looking\"\n영리하게 보이는\n\"She is very smart for her age.\"\n그녀는 나이에 비해 상당히 영리하다"
+  },
+  {
+    "word": "가난하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be poor (money)",
+    "comment": null
+  },
+  {
+    "word": "예뻐하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to consider someone pretty and treat them as such",
+    "comment": null
+  },
+  {
+    "word": "귀여워하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to treat affectionately (treat someone who is cute as such)",
+    "comment": "\"I have a soft spot for pets.\"\n나는 애완동물을 귀여워한다\n\"\"The man is petting his dog.\"\n남자는 그의 개를 귀여워하고 있다\n\"Mary loves her grandchildren.\"\n메리는 손주들을 귀여워한다"
+  },
+  {
+    "word": "달콤하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be sweet, sugary (cuter and can be abstract/figurative)",
+    "comment": "\"I want something sweet.\"\n달콤한 것이 먹고 싶다\n\"These flowers have a sweet smell.\"\n이 꽃들은 향기가 달콤하다\n\"The shortest pleasures are the sweetest.\"\n가장 짧은 쾌락이 가장 달콤하다"
+  },
+  {
+    "word": "건강하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be healthy, fit, strong",
+    "comment": null
+  },
+  {
+    "word": "튼튼하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be strong, solid, healthy, durable",
+    "comment": "\"This desk is solidly built.\"\n이 책상은 튼튼하게 만들어졌다\n\"The chair wasn't strong enough to bear his weight.\"\n그 의자는 그의 체중을 견딜 만큼 튼튼하지 못했다\n\"My teeth aren't very strong.\"\n나는 이가 튼튼하지 못하다\n\"The financial structure of our company is solid.\"\n우리 회사는 재무구조가 튼튼하다"
+  },
+  {
+    "word": "약하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be weak, infirm, light, gentle, weak-willed; bad, poor",
+    "comment": "\"have a weak punch.\"\n주먹이 약하다\n\"He is so frail that he can't walk without a cane.\"\n그는 몸이 약해서 지팡이 없이는 걷지 못한다\n\"Don't show your weakness.\"\n약한 모습을 보이지 마라\n\"He is poor at mathematics.\"\n그는 수학이 약하다\n\"He has a weakness for women.\"\n그는 여자에 약하다"
+  },
+  {
+    "word": "연하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be soft, light; tender; pale, weak",
+    "comment": "\"These ribs are tender.\"\n갈비가 연하다\n\"put on light makeup\"\n연하게 화장하다\n\"She is dress in light green.\"\n그녀는 연한 초록색 옷을 입었다\n\"I like my coffee weak.\"\n제 커피는 연하게 타 주세요"
+  },
+  {
+    "word": "얌전하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be gentle, well-behaved, obedient, modest, quiet (child or animal)",
+    "comment": "\"He is gentle in appearance.\"\n그는 보기에는 얌전하다. 그러나 마음은 굳세다\n\"be humble in one's behavior.\"\n언행이 얌전하다"
+  },
+  {
+    "word": "날씬하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be slim, slender, lean",
+    "comment": "positive context (don't use to a male though)\n\nsomebody's has a slim figure\n\"She has a slim figure.\"\n그녀는 몸매가 날씬하다\n\"You've really slimmed down.\"\n진짜 날씬해지셨네요"
+  },
+  {
+    "word": "뚱뚱하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be fat, overweight, swollen (negative nuance)",
+    "comment": null
+  },
+  {
+    "word": "예뻐하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to consider someone pretty and treat them as...",
+    "comment": null
+  },
+  {
+    "word": "진하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be dark, deep, heavy, dense; thick, concentrated, strong (light/color/atmosphere)",
+    "comment": "\"strong coffee\"\n진한 커피\n\"wear heavy make-up\"\n화장을 진하게 하다\n\"The flowers smell strong.\"\n꽃향기가 진하다\n\"I was deeply moved by the movie.\"\n그 영화를 보고 진한 감동을 느꼈다"
+  },
+  {
+    "word": "찬란하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be radiant, shining, brilliant, glorious; bright, cheerful",
+    "comment": "\"The sun is shining brilliantly.\"\n태양이 찬란히 빛나고 있다\n\"The day ended in a glorious sunset.\"\n\"achieve a splendid accomplishment\"\n찬란한 업적을 이룩하다\n그 날은 찬란한 일몰(日沒)[폭풍우]과 함께 저물었다"
+  },
+  {
+    "word": "환하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be bright (focused on what you see), light, radiant; clear, obvious; familiar (with), knowledgeable",
+    "comment": "\"It is still light outside.\"\n밖은 아직도 환하다\n\"She smiled brightly.\"\n그녀는 환하게 웃었다\n\"wear bright-colored clothes\"\n환한 색의 옷을 입다\n\"He's well-versed in computers.\"\n그는 컴퓨터에 대해 환하다\n\"I'm very familiar with this area.\"\n나는 이 근처 지리라면 손바닥 들여다보듯 환하다"
+  },
+  {
+    "word": "곱슬곱슬하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be curly",
+    "comment": "\"Her hair curls naturally.\"\n그녀의 머리카락은 원래[태어날 때부터] 곱슬곱슬하다\n\"She has curly hair.\"\n그녀는 머리가 곱슬곱슬하다"
+  },
+  {
+    "word": "신선하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be fresh, new (broad)",
+    "comment": "broad use\n\n"
+  },
+  {
+    "word": "싱싱하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be fresh (food)",
+    "comment": "can only be used for food\n\n"
+  },
+  {
+    "word": "상하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to go bad, spoil; be hurt, injured, get hurt",
+    "comment": "\"It smells as it if has gone bad.\"\n상한 냄새가 난다\n\"His face looked gaunt because of a cold.\"\n그는 감기를 앓더니 얼굴이 상해 보였다\n\"He looked offended.\"\n그는 기분이 상한 것 같았다\n\"I was deeply distressed to hear the news.\"\n나는 그 소식을 듣고 마음이 몹시 상했다"
+  },
+  {
+    "word": "한가하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be free, have leisure, have time to spare, be unhurried",
+    "comment": "\"Drop by when you are free.\"\n한가할 때 들러라\n\"I'll be free all day tomorrow.\"\n내일은 하루 종일 한가하다\n\"Read it when you have time.\"\n한가할 때 한번 읽어 봐라"
+  },
+  {
+    "word": "급하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be in a hurry, be urgent, impatient; rash",
+    "comment": "\"I have to go back to work, something urgent's come up.\"\n회사에 급한 일이 생겨서 돌아가야 합니다\n\"I really need to go to the bathroom.\"\n화장실이 급하다.\n\"Take your time, there's no rush.\"\n천천히 하세요. 급할 것 없습니다\n\"He is smart, but he tends to be rash at times.\"\n그는 똑똑하지만 성격이 다소 급하다"
+  },
+  {
+    "word": "지각하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be late",
+    "comment": "used less often than 늦다 and is normally for school and workplace"
+  },
+  {
+    "word": "위험하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be dangerous, risky",
+    "comment": null
+  },
+  {
+    "word": "비슷하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be similar",
+    "comment": "generally nonhuman but could be used for saying similar personalities"
+  },
+  {
+    "word": "시원하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be cool, cold, refreshing; open (unconfined); speaking without reserve;",
+    "comment": null
+  },
+  {
+    "word": "선선하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be (comfortably) cool, refreshing",
+    "comment": "\"It's rather cool this morning.\"\n오늘 아침은 적당히 선선하다\n\"I feel best in cool weather.\"\n나는 날씨가 선선할 때 컨디션이 제일 좋아"
+  },
+  {
+    "word": "상쾌하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be refreshing, fresh",
+    "comment": "\"I feel so refreshed after the bath.\"\n목욕을 하고 났더니 기분이 매우 상쾌하다\n\"A fresh breeze blew.\"\n상쾌한 바람이 불었다\n\"feel refreshed\"\n기분이 상쾌하다"
+  },
+  {
+    "word": "졸업하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to graduate",
+    "comment": null
+  },
+  {
+    "word": "전공하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to major in, specialize in",
+    "comment": "\"What was your major in college?\"\n대학에서 무엇을 전공하셨습니까?"
+  },
+  {
+    "word": "퇴원하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be discharged from the hospital",
+    "comment": null
+  },
+  {
+    "word": "출발하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to leave (with a destination), start (towards something), depart",
+    "comment": "\"If necessary, we have to debug before we start.\"\n필요하다면 출발하기 전에 결함을 고쳐야 한다\n\"Can you let me know what time it leaves again?\"\n몇 시에 출발하는지 다시 한 번 말씀해 주시겠어요?\n\"If we leave Friday evening, we can come back Sunday evening.\"\n금요일 저녁에 출발하면 일요일 저녁에 돌아올 수 있다구"
+  },
+  {
+    "word": "도착하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to arrive",
+    "comment": null
+  },
+  {
+    "word": "외출하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to go out (from a place you are normally... house etc... implying return)",
+    "comment": "\"She goes out a lot.\"\n그녀는 외출이 잦다\n\"I haven't been out that much lately.\"\n요즘 나는 좀처럼 외출을 하지 않았다\n\"stay at home\"\n외출하지 않다"
+  },
+  {
+    "word": "방문하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to visit, stop by, call",
+    "comment": "(general)\n\n\"Feel free to visit us at any time.\"\n언제든지 방문해 주십시오\n\"I owe you a visit.\"\n다음 번에는 내가 방문할 차례다\n\"I appreciate your visiting me.\"\n방문해 주셔서 감사드립니다"
+  },
+  {
+    "word": "참석하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to attend, be present",
+    "comment": "more temporary nuance to attend \"attend class\" not necessarily go to school long term\n\n\"We'd appreciate it if you could attend.\"\n참석해 주시면 감사하겠습니다\n\"I want everybody to come to the meeting.\"\n한 분도 빠짐없이 회의에 참석해 주십시오"
+  },
+  {
+    "word": "귀국하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to return to one's home country",
+    "comment": "\"He returned to his country to attend his older sister's wedding.\"\n그는 누나의 결혼식에 참석하기 위해 귀국했다"
+  },
+  {
+    "word": "운전하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to drive",
+    "comment": null
+  },
+  {
+    "word": "주차하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to park",
+    "comment": null
+  },
+  {
+    "word": "정차하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to stop, make a stop (about vehicles)",
+    "comment": "\"This train stops at every station.\"\n이 열차는 역마다 정차한다\n\"What is the next stop?\"\n다음 정차역은 어디입니까?\n\"The bus does not stop here anymore.\"\n그 버스는 더 이상 여기에 정차하지 않는다."
+  },
+  {
+    "word": "좌회전하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to turn left",
+    "comment": null
+  },
+  {
+    "word": "우회전하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to turn right",
+    "comment": null
+  },
+  {
+    "word": "참조하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to refer (to), consult (closer to comparing and contrasting)",
+    "comment": "\"refer to the original\"\n원문을 참조하다\n\"Refer to Chapter 2.\"\n제 2장을 참조하세요\n\"For further instructions, please refer to the manual.\"\n자세한 사항은 매뉴얼을 참조하세요"
+  },
+  {
+    "word": "복습하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to review, revise, go over",
+    "comment": null
+  },
+  {
+    "word": "비교하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to compare with",
+    "comment": "\"Mothers are always comparing their kids with those of other people\"\n엄마들은 항상 자신의 아이와 다른 아이를 비교한다\n\"In comparison with imports, domestic agricultural products are much tastier.\"\n수입 농산물과 비교할 때 우리 농산물이 훨씬 맛있다\n\"I bought the least expensive one after comparing the prices of several brands.\"\n여러 상품들의 가격 비교를 통해 가장 저렴한 것을 구입했다"
+  },
+  {
+    "word": "비하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to compare (with/to); be compared to (less common)",
+    "comment": "\"in comparison with\"\n에 비해\n\"I'm underweight for my height.\"\n나는 키에 비해 체중이 모자란다\n\"He looks a bit old for his age.\"\n그는 나이에 비해 조금 늙어 보인다\n\"There's no need to put yourself down.\"\n너 스스로 자기 비하할 필요는 없다"
+  },
+  {
+    "word": "검사하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to examine, inspect, test, check (out)",
+    "comment": "\"We just got your test results.\"\n방금 검사 결과가 나왔다\n\"Immigration officers inspected my passport.\"\n출입국 관리들이 나의 여권을 검사했다"
+  },
+  {
+    "word": "관찰하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to observe, watch (to get information)",
+    "comment": "\"according to my observation\"\n내가 관찰한 바로는\n\"I carefully watched the changes in her expression.\"\n나는 그녀의 표정 변화를 유심히 관찰했다\n\"observe closely\"\n주의 깊게 관찰하다"
+  },
+  {
+    "word": "목격하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to witness, observe, see through",
+    "comment": "\"witness an accident\"\n사고를 목격하다\n\"I saw the boy putting the watch into his pocket.\"\n나는 그 소년이 시계를 자신의 주머니에 집어 넣는 것을 목격했다\n\"The witness was honest that night on the first inspection.\"\n일단 조사한 바로는 그 목격자는 그날 밤 사실을 말했다"
+  },
+  {
+    "word": "향하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to face, turn, look out at; proceed to, head (toward), lean towards",
+    "comment": "physical sense\n\n\"He is standing, facing the wall.\"\n그는 벽 쪽을 향해 서 있다\n\"fire at the target\"\n과녁을 향해 쏘다\n\"She turned and walked toward the library.\"\n그녀는 발길을 돌려 도서관으로 향했다\n\"My love for her hasn't changed.\"\n그녀를 향한 내 사랑은 변함이 없다"
+  },
+  {
+    "word": "상대하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to deal with, face each other",
+    "comment": null
+  },
+  {
+    "word": "투표하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to vote, cast a ballot",
+    "comment": "\"The result of the poll won't be known until after midnight.\"\n투표 결과는 자정이 넘어야 알 수 있다\n\"I voted for the Democratic candidate in the last election.\"\n나는 지난번 선거에서 민주당 후보에게 투표했다"
+  },
+  {
+    "word": "구하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to look for, seek, obtain, find (out); ask (for), request; calculate; rescue, save, help",
+    "comment": "sino\nlook for to get or buy\n\n\"looking to buy a house\"\n집을 구합니다\n\"looking to find a new friend\"\n친구를 구합니다\n\"ask for advice\"\n조언을 구하다\n\"Find the value of x\"\nx의 값을 구하시오"
+  },
+  {
+    "word": "검색하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to search (internet/book), browse, look up; check, inspect",
+    "comment": "\"search on the internet\"\n인터넷을 검색하다\n\"Enter a key word or two into a typical Web search engine.\"\n일반적인 인터넷 검색 엔진에 한 두 개의 검색어를 입력합시다\n\"Type or paste your search term(s).\"\n검색 단어를 입력하거나 붙여넣으십시오\n\"Customs searches at airports are going to be streamlined.\"\n공항의 세관 검색이 간소화될 것이다"
+  },
+  {
+    "word": "기대하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to expect, anticipate, look forward (only pos.)",
+    "comment": "\"The number of people who attended fell short of expectations.\"\n참석 인원이 기대에 못 미쳤다\n\"Don't expect too much of me.\"\n내게 너무 많은 것을 기대하지 마라\n\"I hope she will help me.\"\n그녀가 도와줄 것으로 기대하고 있다\n\"The movie was much better than expected.\"\n영화는 기대 이상이었다"
+  },
+  {
+    "word": "예상하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to expect, forecast, predict, anticipate (pos/neg)",
+    "comment": "\"This is not (at all) what we expected.\"\n예상 밖의 일이다\n\"In anticipation of a rise in interest rates, he increased his savings.\"\n그는 금리가 인상될 것을 예상하고 저축을 늘렸다\n\"This month our sales are much higher than we expected.\"\n이번 달 매상이 예상을 크게 웃돌고 있다"
+  },
+  {
+    "word": "-에 관하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to take care of; refer to, related to, be about; affect, have (something) to do with, have influence on, involve, concern",
+    "comment": "A에 관하여 B / A에 관한 B: B is the focus\n*listener already understands that A is important so you are emphasizing B*\n\nindicates some form of relation, and can be awkward if used in the context of \"thinking\" about someone or something\n\n\"I saw a movie related to Korean history.\"\n나는 한국역사에 관한 영화를 봤어"
+  },
+  {
+    "word": "-에 관련하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be related to, regarding, connected with",
+    "comment": "usually written/spoken as 관련하여/관련외어\n*could be used similar to 관하다 but might have a nuance that it's related to X but a little different.*\n\n\n\"regarding the environment\"\n환경에 관련해\n\"a thing about/regarding the environment.\"\n환경에 관련한 것"
+  },
+  {
+    "word": "-에 대해",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "about",
+    "comment": "대해서 modifies verbs while 대한 modifies nouns\n1. 너에 대해서 얘기 하고 싶어요 (modifies 얘기 하고 싶어요) \"About you I want to talk.\"\n2. 너에 대한 얘기 하고 싶어 (modifies 얘기 with 너) \"A conversation about you I want to do.\"\n\n\"Interest about traditional culture.\"\n전통문화에 대한 관심 (bringing attention to traditional culture)"
+  },
+  {
+    "word": "해당하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be relevant, applicable, correspond (to)",
+    "comment": "\"This rule is not applicable to your case.\"\n이 규정은 당신의 경우에는 해당되지 않습니다\n\"That item is classified as a taxable item.\"\n그 품목은 과세품에 해당한다\n\"Circle all the applicable items.\"\n해당되는 항목에 모두 동그라미를 치시오\n\"The test corresponds to (is equivalent to) the College Scholastic Ability Test in Korea.\"\n그 시험은 한국의 대학 수학능력시험에 해당된다\n\"If applicable select a start time.\"\n해당될 경우 시작 시간을 선택합니다"
+  },
+  {
+    "word": "속하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to belong (to), be affiliate (with)",
+    "comment": "\"The tiger belongs to the cat family.\"\n호랑이는 고양이과에 속한다\n\"He doesn't belong to any political party.\"\n그는 어느 정당에도 속해 있지 않다"
+  },
+  {
+    "word": "어울리다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "associate (with), socialize (with); match, suit, go with; (formal) become",
+    "comment": "\"it suits you well\"\n잘 어울리다"
+  },
+  {
+    "word": "연결하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to connect, link, attach",
+    "comment": "\"The internet connection isn't working.\"\n인터넷 연결이 안 됩니다\n\"It is impossible to connect to the network.\"\n네트워크 연결이 불가능합니다\n\"I will connect you with the person in charge.\"\n담당자를 연결해 드리겠습니다\n\"We linked the two incidents\"\n우리는 그 두 사건을 연결 지었다"
+  },
+  {
+    "word": "포함하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to include, contain, cover; comprehend",
+    "comment": "\"Six were invited including me.\"\n나를 포함해 여섯 명이 초대되었다\n\"It's fifty thousand won including tax.\"\n금액은 세금을 포함해서 오만 원이다\n\"This sentence implies (includes) many meanings.\"\n그 문장에는 여러 가지 의미가 포함되어 있다\n\"The tuition does not include lab fees.\"\n수강료에는 재료비가 포함되지 않습니다"
+  },
+  {
+    "word": "가득하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be filled (with), full (of), packed (with); widespread; felt strongly",
+    "comment": "\"The beach was packed with tourists.\"\n해변은 관광객들로 가득했다\n\"Tears filled her eyes.\"\n그녀의 눈에 눈물이 가득했다\n\"They are full of brilliant ideas.\"\n뛰어난 아이디어들이 가득하다"
+  },
+  {
+    "word": "만족하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be satisfied, pleased, content",
+    "comment": "\"She is content to live by herself.\"\n그녀는 혼자 사는 것에 만족하고 있다\n\"Our company's first priority is customer satisfaction.\"\n우리 회사는 고객 만족을 최우선으로 여기고 있다\n\"get sexually satisfied\"\n성적 만족을 얻다\n\"self-contentment\"\n자기 만족"
+  },
+  {
+    "word": "적당하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be appropriate, suitable, moderate, proper, adequate (size, volume, height, weight, temp)",
+    "comment": "\"The price seems about right.\"\n그 정도면 적당한 가격인 것 같다\n\"Moderate exercise is good for (your) health.\"\n적당한 운동은 건강에 좋다\n\"I wanted to comfort him but couldn't find the right words.\"\n그를 위로해 주고 싶었지만 적당한 말이 떠오르지 않았다"
+  },
+  {
+    "word": "평범하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be ordinary, average, common, normal, plain, usual (nothing special or excellent)",
+    "comment": "\"I just want to live an ordinary life.\"\n나는 그저 평범한 삶을 원한다\n\"She was an ordinary student who didn't get noticed very much.\"\n그녀는 눈에 잘 띄지 않는 평범한 학생이었다\n\"Your plan is just too run-of-the-mill.\"\n너의 계획은 너무 평범하다"
+  },
+  {
+    "word": "다양하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be diverse, different, varied",
+    "comment": null
+  },
+  {
+    "word": "복잡하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be crowded, congested; complicated",
+    "comment": null
+  },
+  {
+    "word": "반대하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to oppose, be against, reverse, object",
+    "comment": "\"I'm against it.\"\n저는 반대합니다\n\"We are against the use of nuclear weapons.\"\n우리는 핵무기 사용을 반대한다\n"
+  },
+  {
+    "word": "외식하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to dine out, go out to eat",
+    "comment": null
+  },
+  {
+    "word": "주문하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to order, place an order",
+    "comment": null
+  },
+  {
+    "word": "이사하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to move, to move into a different house",
+    "comment": null
+  },
+  {
+    "word": "노크하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to knock (at/on)",
+    "comment": null
+  },
+  {
+    "word": "피하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to avoid, dodge, sidestep; escape, leave, hide",
+    "comment": null
+  },
+  {
+    "word": "산책하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to take a walk, stroll (walk slowly around a place)",
+    "comment": null
+  },
+  {
+    "word": "산보하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to (take a) walk, stroll (less common)",
+    "comment": "\"A walk will cheer you up.\"\n산보를 하면 기분이 풀릴 것이다\n\"I'll be back after I finish my walk.\"\n산보하고 돌아올 것이다"
+  },
+  {
+    "word": "조깅하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to jog",
+    "comment": null
+  },
+  {
+    "word": "보호하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to protect, preserve, conserve, take care of",
+    "comment": "\"request police protection\"\n경찰에 보호를 요청하다\n\"Registered trademarks are protected by the law.\"\n등록상표는 법에 의해 보호를 받는다\n\"Parents have the right to protect their children.\"\n부모는 자식을 보호할 권리가 있다"
+  },
+  {
+    "word": "안전하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be safe, secure",
+    "comment": "\"plan safety measures\"\n안전 대책을 세우다\n\"This place is safe.\"\n여기는 안전해요\n\"Safety is the most important thing.\"\n안전이 최우선이다\n\"The next train is now arriving. Please take a step back behind the safety line.\"\n열차가 들어오고 있으니 안전선에서 한 걸음 물러나 주시기 바랍니다"
+  },
+  {
+    "word": "유지하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to keep up, maintain",
+    "comment": "\"keep fit\"\n건강을 유지하다\n\"The orphanage is maintained through charity funds.\"\n이 고아원은 기부금으로 유지된다\n\"We've maintained a good friendship.\"\n우리는 좋은 친구 관계를 유지해 왔다\n\"The company is barely surviving.\"\n그 회사는 간신히 명맥을 유지하고 있다\n\"It's hard to live on this salary.\"\n이 월급으로는 생계를 유지하기도 어렵다"
+  },
+  {
+    "word": "경고하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to warn, caution (somebody against something); yellow card",
+    "comment": "\"warning in advance\"\n사전 경고\n\"His doctor warned him to stay away from alcohol.\"\n의사는 그에게 술을 멀리하라고 경고했다\n\"They ignored my warning.\"\n그들은 내 경고를 무시했다\n\"He got thrown out of the game after receiving two yellow cards.\"\n그는 경고를 두 번 받고 퇴장당했다"
+  },
+  {
+    "word": "수상하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to be suspicious, strange, shady",
+    "comment": null
+  },
+  {
+    "word": "예매하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to book, reserve, buy in advance; sell tickets in advance",
+    "comment": "\"I reserved train tickets.\"\n열차표를 예매해 놓았다\n\"If you want to go to the movies on the weekend, you'd better buy your tickets in advance.\"\n주말에 영화를 보려면 표를 예매해 두는 것이 좋아요"
+  },
+  {
+    "word": "감상하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to enjoy, appreciate (art, music, etc)",
+    "comment": "\"admire the scenery\"\n풍경을 감상하다\n\"My hobby is listening to music.\"\n제 취미는 음악 감상입니다\n\"It helps you appreciate each work better.\"\n그것은 당신이 각각의 작품을 더 잘 감상할 수 있도록 돕는다\n\"appreciate art\"\n미술을 감상하다"
+  },
+  {
+    "word": "연주하다",
+    "present": null,
+    "past": null,
+    "future": null,
+    "meaning": "to play (a musical instrument), perform",
+    "comment": "\"play the piano\"\n피아노를 연주하다\n\"He played a popular tune on the violin.\"\n그는 바이올린으로 대중 음악을 연주했다\n\"He was famous for playing classical music.\"\n그는 클래식 음악 연주자로 유명했다"
+  }
+]

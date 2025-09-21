@@ -1,0 +1,156 @@
+:root {
+  --free-site-bar-height: 0px; /* 55px; */
+
+  --primary-color: #8284a2;
+  --primary-color-light: #a3a6dc;
+  
+  --topik1-1-color: #646cff;
+  --topik1-2-color: #4ce844;
+  --topik2-1-color: #f44b91;
+  --topik2-2-color: #ffef64;
+  --topik2-3-color: #3f9cff;
+  --topik2-4-color: #f5773c;
+
+  --bg-color: #242424;
+  --light-bg-color: rgba(255, 255, 255, 0.1);
+  --selector-height: 5rem;
+  --button-height: 5rem;
+  --mini-button-height: 45px;
+  --mini-button-width: 45px;
+  --general-padding: 10px;
+  --small-padding: 3px;
+  --drawer-gap: 3rem;
+  --general-border: 1px solid rgba(255, 255, 255, 0.7);
+  --general-border-light: 1px solid var(--light-bg-color);
+
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: white;
+  background-color: var(--bg-color);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: var(--primary-color);
+  text-decoration: inherit;
+  
+  &:hover {
+    color: var(--primary-color-light);
+  }
+}
+
+body {
+  margin: 0;
+}
+
+.bg{
+  &-topik1-1 {
+    background-color: var(--topik1-1-color);
+  }
+  &-topik1-2 {
+    background-color: var(--topik1-2-color);
+    color: var(--bg-color);
+  }
+  &-topik2-1 {
+    background-color: var(--topik2-1-color);
+  }
+  &-topik2-2 {
+    background-color: var(--topik2-2-color);
+    color: var(--bg-color);
+  }
+  &-topik2-3 {
+    background-color: var(--topik2-3-color);
+  }
+  &-topik2-4 {
+    background-color: var(--topik2-4-color);
+    color: var(--bg-color);
+  }
+}
+
+.text {
+  &-topik1-1 {
+    color: var(--topik1-1-color);
+  }
+
+  &-topik1-2 {
+    color: var(--topik1-2-color);
+  }
+  
+  &-topik2-1 {
+    color: var(--topik2-1-color);
+  }
+  
+  &-topik2-2 {
+    color: var(--topik2-2-color);
+  }
+  
+  &-topik2-3 {
+    color: var(--topik2-3-color);
+  }
+  
+  &-topik2-4 {
+    color: var(--topik2-4-color);
+  }
+}
+
+button {
+  padding: 0;
+  background-color: transparent;
+  border: 0;
+  border-radius: 0;
+  cursor: pointer;
+  
+  &.btn {
+    padding: var(--general-padding);
+    background-color: var(--primary-color);
+    border: 1px solid var(--primary-color-light);
+    
+    &:hover {
+      background-color: var(--primary-color-light);
+    }
+    
+    &:focus,
+    &:focus-visible {
+      outline: none;
+    }
+  }
+}
+
+
+#app {
+  margin: 0 auto;
+  height: 100vh;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  cursor: pointer;
+  transition: opacity 200ms;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}

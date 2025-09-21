@@ -1,0 +1,427 @@
+[
+  {
+    "word": "동사",
+    "meaning": "verb",
+    "comment": null
+  },
+  {
+    "word": "현재",
+    "meaning": "present tense",
+    "comment": null
+  },
+  {
+    "word": "과거 시제",
+    "meaning": "past tense",
+    "comment": null
+  },
+  {
+    "word": "의문사",
+    "meaning": "interrogatives",
+    "comment": null
+  },
+  {
+    "word": "현재 진행형",
+    "meaning": "present progressive",
+    "comment": null
+  },
+  {
+    "word": "반말",
+    "meaning": "plain speech; (lit. talk down to)",
+    "comment": null
+  },
+  {
+    "word": "존댓말",
+    "meaning": "polite/honorific/formal lang. (focuses on how the sentence ends)",
+    "comment": null
+  },
+  {
+    "word": "문법",
+    "meaning": "grammar",
+    "comment": null
+  },
+  {
+    "word": "언어",
+    "meaning": "language",
+    "comment": null
+  },
+  {
+    "word": "어학",
+    "meaning": "language learning, linguistics",
+    "comment": null
+  },
+  {
+    "word": "언어학",
+    "meaning": "linguistics",
+    "comment": null
+  },
+  {
+    "word": "외국어",
+    "meaning": "foreign language",
+    "comment": null
+  },
+  {
+    "word": "중국어",
+    "meaning": "chinese",
+    "comment": null
+  },
+  {
+    "word": "한자",
+    "meaning": "Chinese character",
+    "comment": null
+  },
+  {
+    "word": "한글",
+    "meaning": "Korean alphabet",
+    "comment": null
+  },
+  {
+    "word": "한국말",
+    "meaning": "korean language",
+    "comment": null
+  },
+  {
+    "word": "영어",
+    "meaning": "english",
+    "comment": null
+  },
+  {
+    "word": "일본어",
+    "meaning": "japanese",
+    "comment": null
+  },
+  {
+    "word": "프랑스어",
+    "meaning": "French (lang.)",
+    "comment": null
+  },
+  {
+    "word": "불어",
+    "meaning": "French language",
+    "comment": null
+  },
+  {
+    "word": "명사",
+    "meaning": "noun; celebrity, well-known person",
+    "comment": null
+  },
+  {
+    "word": "형용사",
+    "meaning": "adjective",
+    "comment": null
+  },
+  {
+    "word": "부사",
+    "meaning": "adverb",
+    "comment": null
+  },
+  {
+    "word": "숙어",
+    "meaning": "idiom",
+    "comment": null
+  },
+  {
+    "word": "시제",
+    "meaning": "tense (grammatical)",
+    "comment": null
+  },
+  {
+    "word": "그리고",
+    "meaning": "and, and then",
+    "comment": "more commonly used for a chain of actions. connects sentences/phrases (did x and then y, and then z, and then zz)."
+  },
+  {
+    "word": "그럼",
+    "meaning": "then, sure of, course",
+    "comment": null
+  },
+  {
+    "word": "그냥",
+    "meaning": "just; without any special reason",
+    "comment": "This \"just\" seems more abstract/ has nuance of doing something without considering too much\n\n\"Just leave it as is.\"\n그냥 두세요\n\"Just let it go.\"\n그냥 두세요\n\"We are just friends.\"\n우리는 그냥 친구 사이다\n\"I just dropped by to say hi.\"\n그냥 들렀어요"
+  },
+  {
+    "word": "그래서",
+    "meaning": "therefore, so",
+    "comment": "closer to cause and effect\n\"likes blue so wears blue shirt\"\n\nemotional"
+  },
+  {
+    "word": "그러니까",
+    "meaning": "therefore, consequently, so; exactly (agreeing with something stated)",
+    "comment": "can sometimes take the meaning of \"Exactly!\"\n\ncause of an action\n\ncloser to the reason or basis on which something happens, or how your opinion is based on something true\n\ncan be a stronger declaration of cause and effect \"I got up late again, and because of it, I will be late for school\"\n"
+  },
+  {
+    "word": "니까",
+    "meaning": "",
+    "comment": null
+  },
+  {
+    "word": "때문에",
+    "meaning": "because of",
+    "comment": "I think 그래서 is more for connecting two sentences or longer ideas, whereas 때문에 is for connecting things in a shorter way.\n\nprovides context for the following result (usually 1 sentence?)\n\ncause + 때문에 + result\n\"I'm tired because of working hard.\"\n열심히 일하기 때문에 피곤해요\n\"My child's health put me under a lot of stress.\"\n아이의 건강 때문에 굉장히 스트레스를 받았다"
+  },
+  {
+    "word": "왜냐하면",
+    "meaning": "because, since, by reason of",
+    "comment": "아/어/여 서 much more common rather than starting a new sentence with this. seems construction would be 2 sentences, with the first being the result and the second being the reason.\n\n\"It is cold because it rained a lot today.\"\n날씨가 추워요. 왜냐하면 오늘 비가 많이 왔어요."
+  },
+  {
+    "word": "까닭",
+    "meaning": "(written/formal) reason (for/why), cause, grounds (for)",
+    "comment": "not common\n\n\"He just got mad for no reason.\"\n그는 까닭 없이 화를 냈다\n\"Online sales were active in May as there were many family occasions.\"\n5월에는 가족 행사가 많은 까닭에 온라인 매출이 활기를 띠었다"
+  },
+  {
+    "word": "따라서",
+    "meaning": "therefore; so; thus ",
+    "comment": "formal/academic\n에 따라서~according to"
+  },
+  {
+    "word": "그리",
+    "meaning": "so, very, that, so much; there, that way",
+    "comment": "contraction of 그렇게 but might be more common to say 그쪽으로\n\n\"His family is not very well-off.\"\n그의 가족은 그리 부유하지 않다\n\"He is not that good at arithmetic.\"\n그는 산수를 그리 잘하지 못한다\n\"I'll go there straight from here.\"\n여기서 곧장 그리로 가겠습니다\n\"It may not sound so sweet, but apparently it works.\"\n그리 향기롭지 않을 것 같지만, 실제로 효과가 있습니다"
+  },
+  {
+    "word": "아무",
+    "meaning": "anyone, anybody; any, no (not any)",
+    "comment": "아무것 anything"
+  },
+  {
+    "word": "아무도",
+    "meaning": "no one, nobody",
+    "comment": null
+  },
+  {
+    "word": "아무나",
+    "meaning": "anybody, anyone",
+    "comment": null
+  },
+  {
+    "word": "누구나",
+    "meaning": "anyone, everybody, each person (does something)",
+    "comment": "\"Everyone has a weakness.\"\n누가나 약점이 있다\n\"All members are free to use the reading room.\"\n회원은 누구나 독서실을 사용할 수 있다\n\"Everyone wants to be healthy to stay fit.\"\n누구나 좋은 체격을 유지하기 위해서 건강하기를 원합니다"
+  },
+  {
+    "word": "아무것",
+    "meaning": "anything",
+    "comment": null
+  },
+  {
+    "word": "물건",
+    "meaning": "thing, object, article; product",
+    "comment": "common and refers to individual physical things\n\n\"What's this thing for?\n이 물건은 어디에 쓰는 거죠?\n\"What's all this stuff on the desk?\"\n책상 위의 이 물건들은 다 뭐냐?\n\"We're out of stock.\"\n물건이 다 떨어졌습니다\n\"This is our most popular item.\"\n이 제품이 요즘 제일 잘 팔리는 물건이다\n\"Do you have anything particular in mind?\"\n특별히 찾으시는 물건이 있으세요?\n\"He's really something.\"\n저 녀석 참 물건이네"
+  },
+  {
+    "word": "사물",
+    "meaning": "(plural/written) objects, things, matters",
+    "comment": "written and is plural\n\n\"You should try to look on the bright side of things.\"\n사물의 밝은 면을 보도록 해야 한다\n\"He always sees things only from his own perspective.\"\n그는 항상 자신의 기준으로 사물을 본다\n\"Things can differ depending on each individual's viewpoint.\"\n같은 사물이라도 보는 시각에 따라 다를 수 있다"
+  },
+  {
+    "word": "아무데나",
+    "meaning": "any place, anywhere",
+    "comment": null
+  },
+  {
+    "word": "언제든지",
+    "meaning": "at any time, whenever, anytime",
+    "comment": "\"Drop by anytime you're in downtown.\"\n시내에 나오는 길에 언제든지 들러라\n\"We are ready to leave at any time.\"\n우리는 언제든지 출발할 준비가 되어 있다\n\"If you have any questions, please feel free to call.\"\n궁금한 것이 있으면 언제든지 전화하세요"
+  },
+  {
+    "word": "그런데",
+    "meaning": "but, however, and (can be used when the first sentence is simply background info for the second or moving onto a new topic)",
+    "comment": null
+  },
+  {
+    "word": "그렇지만",
+    "meaning": "but, however (used only when there is a contrast between two statements.)",
+    "comment": "even if it appears as though there is no contrast or disagreement with the truth of the first statement, you may be use it to show dissappointment in how the second statement turned out."
+  },
+  {
+    "word": "하지만",
+    "meaning": "but, however, though (must be contrasting. in the case of 하지만 you are acknolweding the truth of the first statement)",
+    "comment": null
+  },
+  {
+    "word": "그래도",
+    "meaning": "nevertheless, still, however",
+    "comment": "I'm tired, nevertheless, I'll study\nEven if I'm tired I'll study\nYou did well though\n\neven if you do that/even if that happens/if you do that too/still"
+  },
+  {
+    "word": "말고",
+    "meaning": "not...but...; instead of; except, but;",
+    "comment": "look into 빼고/아니고\n아니고implies the orig. is false\n\n말고 here isn't negating a prev. statement, but that going forward  you don't want it.\n\n\"I'd like to have an apple, not a banana/instead of a banana.\"\n바나나 \"말고\" 사과 먹고싶다.\n"
+  },
+  {
+    "word": "하고",
+    "meaning": "and, with",
+    "comment": "allow you to say that A is similar/same to B where the particle is on B"
+  },
+  {
+    "word": "(이)랑",
+    "meaning": "and, with",
+    "comment": "allow you to say that A is similar/same to B where the particle is on B\n\nmore colloquial compared to 하고"
+  },
+  {
+    "word": "및",
+    "meaning": "and, as well as, besides",
+    "comment": "mainly written language\n\n\"Korea and other countries of the world.\"\n한국 및 세계 여러 나라\n\"Shipping and handling charge is added to each shipment.\"\n운송 및 취급료는 물품마다 추가됩니다."
+  },
+  {
+    "word": "하여튼",
+    "meaning": "anyway (less common), anyhow, in any case (same as 아무튼/어쨌든)",
+    "comment": "\"At any rate, hope all's well, and I'll talk to you soon\"\n하여튼 만사 잘 되시길 바라며 곧 연락 드리겠습니다\n\"You just can't let it go, can you?\"\n하여튼 뭐든 그냥 넘기질 못 해요"
+  },
+  {
+    "word": "아무래도",
+    "meaning": "(adv) anyway, by the looks of (it), probably (sentences where you think something); by any means, regardless, anyhow",
+    "comment": "used with 것 같다)\n\n\"She probably won't come to meet us.\"\n아무래도 그녀가 우리를 만나러 안 올 것 같아요\n\"He probably already left.\"\n아무래도 그가 벌써 떠났을 것 같아요\n\nThe second form comes from a 아무러하다contraction that means \"regardless of a thing it will be okay\""
+  },
+  {
+    "word": "아무튼",
+    "meaning": "anyway, in any case, anyhow (same as 어쨌든/하여튼)",
+    "comment": "\"anyway\" changing the topic or regardless of the result\n\n\"In any case, just do as I say.\"\n아무튼 내 말대로만 해라\n\"Anyway, the next meeting is scheduled for Tuesday.\"\n아무튼 다음 회의는 화요일에 있을 예정이다\n\"Anyhow, I don't care as long as he pays.\"\n아무튼, 그가 돈을 내는 한 나는 상관치 않는다"
+  },
+  {
+    "word": "어쨌든",
+    "meaning": "anyway, in any case, either way, anyhow (same as 아무튼/하여튼)",
+    "comment": "\"It may rain, but I will go anyway.\"\n비가 올지도 모르지만 어쨌든 가겠습니다\n\"He is guilty, one way or another.\"\n어쨌든 그는 죄를 면할 수 없다\n\"It's important to do your best however the result turns out.\"\n결과야 어쨌든 최선을 다하는 것이 중요하다\n\"The music was pretty bad, but I had fun anyway.\"\n음악은 아주 형편없었지만 저는 어쨌든 재미있었어요\n\"We will push ahead with the plan anyhow.\"\n어쨌든 우리는 계획을 추진해 나갈 것이다"
+  },
+  {
+    "word": "어차피",
+    "meaning": "anyway, anyhow, in any case (eventually)",
+    "comment": "eventually\n\n\"In any case, that's a job for me to do.\"\n어차피 내가 해야 할 일이다\n\"If we have to go anyway, it would be better to leave early.\"\n어차피 가야 한다면 일찍 떠나는 것이 낫다\n\"One way or the other, it's a debt that has to be paid off.\"\n어차피 갚아야 할 돈이다"
+  },
+  {
+    "word": "아니면",
+    "meaning": "or",
+    "comment": null
+  },
+  {
+    "word": "아무리",
+    "meaning": "however (much), no matter how, whatever",
+    "comment": "\"Try as I may, I can't solve it.\"\n아무리 해 보려고 해도 그것을 해결하지 못하겠어\n\"Even the slightest noise disturbs him.\"\n아무리 작은 소리라고 해도 그에게는 방해가 된다\n\"No number of laws will check such crimes.\"\n아무리 많은 법률을 만들어도 이런 범죄는 없어지지 않는다\n\"For the life of me, I can't remember his name.\"\n아무리 해도 그의 이름이 생각나지 않는다\n\"People can't be too careful in driving a car.\"\n차를 운전할 때는 아무리 주의해도 지나치지 않다"
+  },
+  {
+    "word": "그러나",
+    "meaning": "but, though, however, nevertheless (stronger contrast than 하지만/그렇지만, the first statement and that it is false)",
+    "comment": null
+  },
+  {
+    "word": "그대로",
+    "meaning": "as (it) is, intactly, as it stands; like that (in the same way as that)",
+    "comment": "\"Face up to reality as it is.\"\n현실을 있는 그대로 받아들이세요"
+  },
+  {
+    "word": "오히려",
+    "meaning": "rather (than), preferably (this second option is better), instead; on the contrary",
+    "comment": "\"I would rather die than suffer disgrace.\"\n치욕을 당하느니 오히려 죽는 게 낫다\n\"He is not a scholar so much as a writer.\"\n그는 학자라기보다 오히려 작가다\n\"You had better not go there.\"\n너는 오히려 가지 않는 편이 나을 것이다\n\"This is preferable.\" (idiom)\n오히려 이것이 나아요"
+  },
+  {
+    "word": "도리어",
+    "meaning": "on the contrary, instead, rather (slightly more common for IRL situations)",
+    "comment": "same as 오히려\n\n\"It does more harm than good.\"\n좋기는 커녕 도리어 해롭다\n\"I would rather be poor than get money by dishonest means.\"\n부정한 수단으로 돈을 버는 것보다는 도리어 가난한 게 낫다\n\"It only made the patient worse.\"\n도리어 병세를 악화시켰다"
+  },
+  {
+    "word": "그럭저럭",
+    "meaning": "somehow (barely managing to do something), passably (not satisfactory but to some degree); before one realizes it",
+    "comment": "\"I'm just getting by.\"\n그럭저럭 버티고 있다\n\"I only earn just enough to get by.\"\n나는 돈을 많이 벌지는 못하지만 그럭저럭 생활하고 있다\n\"You can do it one way or another.\"\n넌 그럭저럭 할 수 있다"
+  },
+  {
+    "word": "차라리",
+    "meaning": "rather, preferably, better (than), preferably (second option is not perfect but slightly better), in preference",
+    "comment": "\"I would rather...\"\n차라리 …하는 것이 좋다\n\"I prefer this one.\"\n이쪽이 차라리 낫다\n\"It would be better not to do it at all than to do it that way.\"\n그렇게 하려면 차라리 안 하는 것이 낫다"
+  },
+  {
+    "word": "뭐",
+    "meaning": "What",
+    "comment": "what (what thing / which thing)\npronoun"
+  },
+  {
+    "word": "무엇",
+    "meaning": "what, which, something",
+    "comment": "unshortened 뭐\npronoun"
+  },
+  {
+    "word": "무슨",
+    "meaning": "what, what kind of, what sort of",
+    "comment": "what kind of\nadj. (need to add noun after)\n\nyou have no idea about a subject, and would like to know anything.\n\n\"what are you studying\" you have no idea about the subject so it would be appropriate\n\"What do you mean?\"\n무슨 말이에요?\nnot used for people"
+  },
+  {
+    "word": "어떤",
+    "meaning": "what kind of characteristics...",
+    "comment": "what kind of + noun\n\nyou have some information about the subject but you want more specifics.\n\n\"What is s/he like?\"\n그 사람 어떤 사람이에요?\n\"Some people dislike the song.\"\n어떤 사람들은 그 노래 안 좋아해\n\"What about you?\" (not I'm fine what about you?)\n넌 어떤데?"
+  },
+  {
+    "word": "어느",
+    "meaning": "which (of these)",
+    "comment": "*shopping*\n\"which one?\"\n어느 거?"
+  },
+  {
+    "word": "어디",
+    "meaning": "Where",
+    "comment": "needs particle"
+  },
+  {
+    "word": "언제",
+    "meaning": "When",
+    "comment": "doesn't need particle"
+  },
+  {
+    "word": "누구",
+    "meaning": "Who",
+    "comment": null
+  },
+  {
+    "word": "어떻게",
+    "meaning": "How, (to say \"what do you\", you should actually say \"how do you\")",
+    "comment": "adverb\n어떠하다 + 게\n\ncan only be used with verbs\n\"how did you learn Korean?\"\n한국어를 어떻게 배웠어요?\n\"What do you think about that girl?\"\n그 여자에 대해 어떻게 생각해요?\n"
+  },
+  {
+    "word": "왜",
+    "meaning": "Why",
+    "comment": null
+  },
+  {
+    "word": "얼마",
+    "meaning": "How much (money)",
+    "comment": null
+  },
+  {
+    "word": "얼마나",
+    "meaning": "How+adj/adv",
+    "comment": null
+  },
+  {
+    "word": "어떻다",
+    "meaning": "to be the manner in which something is done, how about, what do you, be a certain way, such (thoughts, feelings, state, situation, etc)",
+    "comment": "adj\nverb stem of \"how\"\ncontraction of 어떠하다\n\nalso used for \"how about...what do you think about?\"\n\n\"How is your boyfriend?\"\n남자 친구 어때?\n\"How about lunch?\"\n점심 어때?\n\"How was the exam?\"\n시험 어땠어요?"
+  },
+  {
+    "word": "웬일",
+    "meaning": "what matter, what cause, what reason, what is it, (?[noun]what's happening)",
+    "comment": "\"What is going on here?\n웬일이에요?\n\"What are you doing in this part of town?\"\n여긴 웬일이에요?\n\n*seems like it's what's happening/verbing as a noun?*\n\ncould be used to show surprise at an action\n?what's up?\n웬일이야?\n"
+  },
+  {
+    "word": "무언가",
+    "meaning": "something",
+    "comment": "\"Something was terribly wrong.\"\n무언가 크게 잘못 되었다\n\"We expect something in return.\"\n대가로 우리도 무언가를 기대하고 있습니다\n\"A worker is spraying something on the street.\"\n인부가 거리에 무언가를 뿌리고 있다\n\"Well, I think it's something that people want.\"\n글쎄요, 저는 이 프로가 무언가 사람들이 원하는 것이라고 생각합니다."
+  },
+  {
+    "word": "언젠가",
+    "meaning": "someday",
+    "comment": null
+  },
+  {
+    "word": "뭔가",
+    "meaning": "something",
+    "comment": null
+  },
+  {
+    "word": "누군가",
+    "meaning": "someone",
+    "comment": null
+  },
+  {
+    "word": "어딘가",
+    "meaning": "somewhere",
+    "comment": null
+  }
+]

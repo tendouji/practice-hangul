@@ -1,0 +1,1392 @@
+[
+  {
+    "word": "공",
+    "meaning": "0",
+    "comment": "Especially in phone numbers, scores, military, science/math"
+  },
+  {
+    "word": "공일공",
+    "meaning": "010 (a Korean phone number prefix)",
+    "comment": ""
+  },
+  {
+    "word": "영",
+    "meaning": "0",
+    "comment": "Sino"
+  },
+  {
+    "word": "영점오",
+    "meaning": "0.5 (zero point five)",
+    "comment": "Sino"
+  },
+  {
+    "word": "일",
+    "meaning": "1",
+    "comment": "Sino"
+  },
+  {
+    "word": "이",
+    "meaning": "2",
+    "comment": "Sino"
+  },
+  {
+    "word": "삼",
+    "meaning": "3",
+    "comment": "Sino"
+  },
+  {
+    "word": "사",
+    "meaning": "4",
+    "comment": "Sino"
+  },
+  {
+    "word": "오",
+    "meaning": "5",
+    "comment": "Sino"
+  },
+  {
+    "word": "육",
+    "meaning": "6",
+    "comment": "Sino"
+  },
+  {
+    "word": "칠",
+    "meaning": "7",
+    "comment": "Sino"
+  },
+  {
+    "word": "팔",
+    "meaning": "8",
+    "comment": "Sino"
+  },
+  {
+    "word": "구",
+    "meaning": "9",
+    "comment": "Sino"
+  },
+  {
+    "word": "십",
+    "meaning": "10",
+    "comment": "Sino"
+  },
+  {
+    "word": "백 or 일백",
+    "meaning": "100",
+    "comment": "Sino"
+  },
+  {
+    "word": "천 or 일천",
+    "meaning": "1,000",
+    "comment": "Sino"
+  },
+  {
+    "word": "만 or 일만",
+    "meaning": "10,000",
+    "comment": "Sino"
+  },
+  {
+    "word": "억 or 일억",
+    "meaning": "one hundred million",
+    "comment": "Sino"
+  },
+  {
+    "word": "천이백삼십사 or 일천이백삼십사",
+    "meaning": "1,234",
+    "comment": "Sino"
+  },
+  {
+    "word": "하나",
+    "meaning": "1",
+    "comment": "Native"
+  },
+  {
+    "word": "둘",
+    "meaning": "2",
+    "comment": "Native"
+  },
+  {
+    "word": "셋",
+    "meaning": "3",
+    "comment": "Native"
+  },
+  {
+    "word": "넷",
+    "meaning": "4",
+    "comment": "Native"
+  },
+  {
+    "word": "다섯",
+    "meaning": "5",
+    "comment": "Native"
+  },
+  {
+    "word": "여섯",
+    "meaning": "6",
+    "comment": "Native"
+  },
+  {
+    "word": "일곱",
+    "meaning": "7",
+    "comment": "Native"
+  },
+  {
+    "word": "여덟",
+    "meaning": "8",
+    "comment": "Native"
+  },
+  {
+    "word": "아홉",
+    "meaning": "9",
+    "comment": "Native"
+  },
+  {
+    "word": "열",
+    "meaning": "10",
+    "comment": "Native"
+  },
+  {
+    "word": "열하나",
+    "meaning": "11",
+    "comment": "Native"
+  },
+  {
+    "word": "열아홉",
+    "meaning": "19",
+    "comment": "Native"
+  },
+  {
+    "word": "스물",
+    "meaning": "20",
+    "comment": "Native"
+  },
+  {
+    "word": "서른",
+    "meaning": "30",
+    "comment": "Native"
+  },
+  {
+    "word": "마흔",
+    "meaning": "40",
+    "comment": "Native"
+  },
+  {
+    "word": "쉰",
+    "meaning": "50",
+    "comment": "Native"
+  },
+  {
+    "word": "예순",
+    "meaning": "60",
+    "comment": "Native"
+  },
+  {
+    "word": "일흔",
+    "meaning": "70",
+    "comment": "Native"
+  },
+  {
+    "word": "여든",
+    "meaning": "80",
+    "comment": "Native"
+  },
+  {
+    "word": "아흔",
+    "meaning": "90",
+    "comment": "Native"
+  },
+  {
+    "word": "백하나",
+    "meaning": "101",
+    "comment": "Native"
+  },
+  {
+    "word": "이백다섯",
+    "meaning": "205",
+    "comment": "Native"
+  },
+  {
+    "word": "숫자",
+    "meaning": "digit / numeral / number symbol",
+    "comment": "Refers to the mathematical concept of numbers themselves\nEg. 숫자를 세다 = to count numbers"
+  },
+  {
+    "word": "번호",
+    "meaning": "number",
+    "comment": "Assigned for identification (like ID number, phone number, ticket number)\nEg. 학생 번호 = student ID number"
+  },
+  {
+    "word": "미터",
+    "meaning": "m, meter",
+    "comment": ""
+  },
+  {
+    "word": "킬로미터",
+    "meaning": "km, kilometer",
+    "comment": ""
+  },
+  {
+    "word": "센티미터",
+    "meaning": "cm, centimeter",
+    "comment": ""
+  },
+  {
+    "word": "킬로그램",
+    "meaning": "kg, kilogram",
+    "comment": "\"I weigh 70 kilograms\"\n나는 체중이 70킬로그램이다"
+  },
+  {
+    "word": "퍼센트",
+    "meaning": "percent",
+    "comment": ""
+  },
+  {
+    "word": "한 살",
+    "meaning": "1 year old",
+    "comment": "Always use native numbers with age counter 살.\nBut for official/medical/legal contexts, sometimes 만 [Sino-Korean] 세 is used instead.\nEg. 만 18세 = 18 years old"
+  },
+  {
+    "word": "두 살",
+    "meaning": "2 years old",
+    "comment": ""
+  },
+  {
+    "word": "세 살",
+    "meaning": "3 years old",
+    "comment": ""
+  },
+  {
+    "word": "네 살",
+    "meaning": "4 years old",
+    "comment": ""
+  },
+  {
+    "word": "스무 살",
+    "meaning": "20 years old",
+    "comment": ""
+  },
+  {
+    "word": "스물한 살",
+    "meaning": "21 years old",
+    "comment": ""
+  },
+  {
+    "word": "한두",
+    "meaning": "one or two, a couple (of)",
+    "comment": "\"I've been there once or twice.\"\n그곳에는 한두 번 가 본 적이 있다\n\"You can get your pictures developed in an hour or two.\"\n한두 시간이면 사진이 현상된다\n\"Enter a key word or two into a typical Web search engine.\"\n일반적인 인터넷 검색 엔진에 한두 개의 검색어를 입력합시다"
+  },
+  {
+    "word": "쌍",
+    "meaning": "pair, couple, double",
+    "comment": "\"a pair of earrings\"\n귀걸이 한 쌍\n\"One out of two married couples are getting divorced.\"\n결혼하는 두 쌍 중 한 쌍이 이혼하고 있다\n\"They seem to make good couple.\"\n그들은 잘 어울리는 한 쌍이다"
+  },
+  {
+    "word": "짝",
+    "meaning": "one of a set, piece, partner, pair; spouse, mate",
+    "comment": "\"Pair up, please.\"\n두 명씩 짝 지으세요\n\"I was paired up with him.\"\n나는 그와 짝이 되었다\n\"She's still not married because she hasn't found the right man.\"\n그녀는 아직 마땅한 짝을 찾지 못해서 결혼을 못했다\n\"I was more than thrilled to see her in such a long time.\"\n오랜만에 그녀를 만나니 기쁘기 짝이 없었다"
+  },
+  {
+    "word": "콤비",
+    "meaning": "duo, pair",
+    "comment": "\"Those two are a good duo.\"\n저 둘은 명콤비다\n\"He prefers wearing suit separates over formal suits.\"\n그는 정장보다 콤비 차림을 좋아한다\n\"I do a combination of pilatates and dance aerobics.\"\n나 필라테스와 댄스에어로빅의 콤비내이션을 실행중이여"
+  },
+  {
+    "word": "아침",
+    "meaning": "morning, breakfast",
+    "comment": null
+  },
+  {
+    "word": "오전",
+    "meaning": "before noon",
+    "comment": null
+  },
+  {
+    "word": "점심",
+    "meaning": "lunch, midday meal",
+    "comment": null
+  },
+  {
+    "word": "주간",
+    "meaning": "during the daytime, for week(s)(period), weekly, editor in chief",
+    "comment": "sino\nfor two weeks"
+  },
+  {
+    "word": "오후",
+    "meaning": "after noon",
+    "comment": null
+  },
+  {
+    "word": "낮",
+    "meaning": "day, daytime",
+    "comment": "native kr\nbetween 아침/저녁"
+  },
+  {
+    "word": "대낮",
+    "meaning": "the middle of the day, broad day light",
+    "comment": "\"He was already drunk in the middle of the day.\"\n그는 대낮부터 취해 있었다\n\"A thief broke into my house in broad daylight.\"\n백주 대낮에 도둑이 들었다"
+  },
+  {
+    "word": "종일",
+    "meaning": "all day long, whole day, throughout the day",
+    "comment": null
+  },
+  {
+    "word": "온종일",
+    "meaning": "all day long, the whole day (less common)",
+    "comment": "\"They were fighting on all day.\"\n그들은 온종일 싸웠다\n\"He waited for you all day.\"\n그는 온종일 너를 기다렸다"
+  },
+  {
+    "word": "저녁",
+    "meaning": "evening, dinner",
+    "comment": null
+  },
+  {
+    "word": "밤",
+    "meaning": "night, night time",
+    "comment": null
+  },
+  {
+    "word": "밤 새",
+    "meaning": "all night long, overnight",
+    "comment": null
+  },
+  {
+    "word": "밤새도록",
+    "meaning": "all night long, whole night through",
+    "comment": "도록 has its own grammatical rules\n\n\"We worked the whole night through.\"\n밤새도록\tall night long"
+  },
+  {
+    "word": "하룻밤",
+    "meaning": "one (single) night, overnight",
+    "comment": "\"Could I stay at your place for a night?\"\n댁에서 하룻밤 신세 질 수 있을까요?\n\"Don't expect this to change overnight.\"\n이게 하룻밤 사이에 달라지리라고 생각지 마\n\"I'd like a single for one night.\"\n하룻밤 묵을 1인실 주세요"
+  },
+  {
+    "word": "늦게",
+    "meaning": "late, at a late hour",
+    "comment": null
+  },
+  {
+    "word": "새벽",
+    "meaning": "dawn, daybreak, morning",
+    "comment": null
+  },
+  {
+    "word": "아침저녁",
+    "meaning": "morning and evenings",
+    "comment": null
+  },
+  {
+    "word": "밤낮",
+    "meaning": "day and night",
+    "comment": "\"work day and night\"\n밤낮없이 일하다\n\"When he works, he works around the clock.\"\n그가 일을 할 때는 밤낮이 따로 없다\n\"He does nothing but read books all the time.\"\n그는 밤낮없이 책만 읽는다"
+  },
+  {
+    "word": "이제",
+    "meaning": "now (after something/in contrast to another time), and now",
+    "comment": "\"What shall we do now?\"\n이제 뭘 할까?\n\"How come you've never told me that before now?\"\n그걸 왜 이제 말해요?\n\"I should be going now.\"\n이제 그만 가 보겠습니다"
+  },
+  {
+    "word": "지금",
+    "meaning": "now (at this moment)",
+    "comment": "\"let's go right now\"\n지금 가자\n\"I'm on my way over to his office now.\"\n나는 지금 그의 사무실에 가는 중이야\n\"What time is it now over there?\"\n지금 거긴 몇 시죠?"
+  },
+  {
+    "word": "순간",
+    "meaning": "moment, instant",
+    "comment": "\"I wish this moment could go on forever.\"\n이 순간이 영원했으면 좋겠어"
+  },
+  {
+    "word": "방금",
+    "meaning": "a moment ago, just (now)(more commonly used for past tense)",
+    "comment": "\"They have just left.\"\n그들은 방금 떠났다\n\"What did you just say.\"\n방금 뭐라고 하셨죠?\n\"Where have my glasses gone? I had them just now.\"\n내 안경 어디 갔지? 방금 전엔 있었는데"
+  },
+  {
+    "word": "짬",
+    "meaning": "free time, spare moment",
+    "comment": "\"I used to sleep in my spare moments.\"\n짬이 나는 대로 잠을 잤다"
+  },
+  {
+    "word": "여유",
+    "meaning": "time/money to spare; composure, easygoing, carefreeness",
+    "comment": "\"I don't have that much money.\"\n나는 그만한 돈의 여유가 없다\n\"We have enough room for one more person in the car.\"\n차에는 한 사람이 더 탈 여유가 있다\n\"This is no time to relax.\"\n지금은 여유 부릴 때가 아니다\n\"He has so much work that he doesn't have time to think about anything else.\"\n그는 일이 너무 많아 다른 것을 생각할 여유가 없다\n\"It is good to keep your composure and not be too tense in an interview.\"\n면접에서는 너무 긴장하지 말고 여유 있는 태도를 보이는 것이 좋다"
+  },
+  {
+    "word": "막",
+    "meaning": "just (about to), just now, just; severely, violently; carelessly, recklessly; curtain, tent; film (of), membrane",
+    "comment": "\"The movie just started.\"\n영화가 막 시작되었다\n\"Just as I was going to have breakfast, the telephone rang.\"\n막 아침 식사를 하려고 하는데 전화벨이 울렸다\n\"They just finished with it an hour ago.\"\n그들은 한 시간 전에 막 끝냈어요"
+  },
+  {
+    "word": "아까",
+    "meaning": "earlier",
+    "comment": null
+  },
+  {
+    "word": "나중에",
+    "meaning": "later",
+    "comment": null
+  },
+  {
+    "word": "때",
+    "meaning": "time, when, during; occasion; dirt",
+    "comment": "Most often used to refer to a time/when an event happened during an event/period. More specific moment rather than duration.\n\n\"I'm going to study in my house, during vacation.\"\n저는 방학 때 집안에서 공부를 할 거예요\n\"To cross the street when it is red light.\"\n빨간 불일 때 길을 건너다\n\"To see at the time of the conference (see at the conference).\"\n회의 때 보다\n\"I liked him from the first time I met him.\"\n나는 처음 만났을 때부터 그를 좋아했다\n\"A thief broke in while I was sleeping.\"\n내가 자고 있을 때 도둑이 들었다\n\"This isn't a time to be laughing.\"\n웃고 있을 때가 아니다"
+  },
+  {
+    "word": "그때",
+    "meaning": "then, at that time, that time (moment)",
+    "comment": "\"Okay. I'll see you then.\"\n좋아요, 그럼 그때 봐요\n\"I really miss those days.\"\n그때가 정말 그립다"
+  },
+  {
+    "word": "무렵",
+    "meaning": "time (around), about the time (when)",
+    "comment": "doesn't seem that common\n\n\"toward the end of one's journey\"\n여행이 끝날 무렵\n\"by the time you get home\"\n집에 도착할 무렵에는\n\"arrive toward evening\"\n해질 무렵에 도착하다\n\"Korea was in miserable situation in those days.\"\n그 무렵 한국은 비참한 상태에 있었다"
+  },
+  {
+    "word": "옛날",
+    "meaning": "old times, the past (history)",
+    "comment": "older"
+  },
+  {
+    "word": "예전",
+    "meaning": "the old days, back in the day, the past; before",
+    "comment": "in the old days\n예전에\n\nsomething you've experienced"
+  },
+  {
+    "word": "당시",
+    "meaning": "at that time, in those days, then",
+    "comment": "\"Things were very different back then.\"\n당시에는 많은 것들이 지금과는 달랐다\n\"I cannot remember anything from those days at all.\"\n그 당시의 일은 전혀 기억이 나지 않는다\n\"At that time, I was living in Busan.\"\n그 당시 나는 부산에서 살고 있었다\n\"He was drunk at the time of the accident.\"\n그는 사고 당시 술에 취해 있었다"
+  },
+  {
+    "word": "지난날",
+    "meaning": "days gone by, the past, the old days, old times (not common)",
+    "comment": "earlier period in one's life\n\n\"I miss the old days.\"\n지난날이 그립다\n\"I am not what I used to be.\"\n나는 지난날의 내가 아니다\n\"as I told you the other day.\"\n지난날 아뢴 바와 같이"
+  },
+  {
+    "word": "미래",
+    "meaning": "the future (general, longer)",
+    "comment": "\"Pollution will be a very big problem in the future.\"\n미래에 공해는 아주 큰 문제가 될 것이다\n\"The man is predicting future.\"\n남자가 미래를 점치고 있다\n\"I think it's more important to focus on the future.\"\n나는 미래에 신경을 쓰는 것이 더 중요하다고 생각해요"
+  },
+  {
+    "word": "장래",
+    "meaning": "the future (personal, plan for the future)",
+    "comment": "\"make plans for the future\"\n장래 계획을 세우다\n\"I will visit in the near future.\"\n가까운 장래에 찾아뵙도록 하겠습니다\n\"The future looks uncertain.\"\n장래가 불확실하다\n\"His future is very promising.\"\n그는 장래가 촉망되는 인물이다"
+  },
+  {
+    "word": "초",
+    "meaning": "seconds; beginning; candle; vinegar",
+    "comment": "for several seconds\n몇 초 동안\n\"early in may\"\n5월 초에"
+  },
+  {
+    "word": "시간",
+    "meaning": "time/hour",
+    "comment": null
+  },
+  {
+    "word": "분",
+    "meaning": "minute",
+    "comment": null
+  },
+  {
+    "word": "반",
+    "meaning": "half; group, class",
+    "comment": null
+  },
+  {
+    "word": "정각",
+    "meaning": "n o'clock sharp \"on time\"",
+    "comment": null
+  },
+  {
+    "word": "현재",
+    "meaning": "the present, right now",
+    "comment": null
+  },
+  {
+    "word": "번",
+    "meaning": "earned, occasion, time, No.",
+    "comment": "(first, second..."
+  },
+  {
+    "word": "이번",
+    "meaning": "this time",
+    "comment": null
+  },
+  {
+    "word": "몇 월",
+    "meaning": "which month",
+    "comment": null
+  },
+  {
+    "word": "며칠",
+    "meaning": "what date (day)",
+    "comment": null
+  },
+  {
+    "word": "몇?",
+    "meaning": "how many?",
+    "comment": null
+  },
+  {
+    "word": "몇 번?",
+    "meaning": "how many times?",
+    "comment": null
+  },
+  {
+    "word": "몇 시예요",
+    "meaning": "What time is it?",
+    "comment": "몇 시 (what time)"
+  },
+  {
+    "word": "일주일",
+    "meaning": "a week",
+    "comment": null
+  },
+  {
+    "word": "주일",
+    "meaning": "week",
+    "comment": "주 works too"
+  },
+  {
+    "word": "일주일에",
+    "meaning": "in a week",
+    "comment": null
+  },
+  {
+    "word": "주말",
+    "meaning": "weekend",
+    "comment": null
+  },
+  {
+    "word": "평일",
+    "meaning": "(noun) a weekday; ordinary times",
+    "comment": "\"lets meet on a weekday\""
+  },
+  {
+    "word": "주중",
+    "meaning": "(adv) the week (mon-friday)",
+    "comment": "\"lets meet during the week\""
+  },
+  {
+    "word": "내주",
+    "meaning": "next week",
+    "comment": null
+  },
+  {
+    "word": "지난주",
+    "meaning": "last week",
+    "comment": null
+  },
+  {
+    "word": "전주",
+    "meaning": "last week; Jeonju; investor",
+    "comment": "not too sure about this one's usage"
+  },
+  {
+    "word": "시절",
+    "meaning": "years (college years etc.), period of life, days, time",
+    "comment": "I miss my school days (years)\n학창 시절이 그립다\n\"when there were no smartphones in the world.\"\n스마트폰이 없던 시절에\n\nthose days\n그절"
+  },
+  {
+    "word": "시대",
+    "meaning": "period, era, time(s)",
+    "comment": null
+  },
+  {
+    "word": "년대",
+    "meaning": "(bound noun/counter?) first year in a period of years",
+    "comment": "1990년대 - 1990s\n1800년대 - 1800s\n"
+  },
+  {
+    "word": "세기",
+    "meaning": "century",
+    "comment": null
+  },
+  {
+    "word": "기간",
+    "meaning": "period (of time), term; backbone",
+    "comment": "\"fulfill the period/term of a contract.\"\n계약 기간을 채우다\n\"This computer carries a one-year warranty.\"\n이 컴퓨터의 보증기간은 1년이다\n\"The standard loan period is 21 days.\"\n보통 빌려주는 기간은 21일이다."
+  },
+  {
+    "word": "시기",
+    "meaning": "time (when something happens), moment, period; opportunity, chance; jealousy",
+    "comment": "\"This is a very difficult time.\"\n지금은 아주 어려운 시기다\n\"Adolescence is an important period during which one's future is much influenced.\"\n청소년기는 사람의 미래를 결정하는 중요한 시기다\n\"The festival is held at this time every year.\"\n축제는 매년 이 시기에 열립니다"
+  },
+  {
+    "word": "현대",
+    "meaning": "modern times, today, present era",
+    "comment": "\"the characteristics of a modern society.\"\n현대사회의 특징\n\"Even modern medicine is unable to cure that disease.\"\n그 병은 현대 의학으로도 고칠 수 없다"
+  },
+  {
+    "word": "남산",
+    "meaning": "Namsan, Mt. Nam (in Seoul)",
+    "comment": null
+  },
+  {
+    "word": "남대문",
+    "meaning": "the South Gate, Namdaemun Gate (of Seoul)",
+    "comment": null
+  },
+  {
+    "word": "한라산",
+    "meaning": "Mt. Halla",
+    "comment": null
+  },
+  {
+    "word": "한강",
+    "meaning": "Han River",
+    "comment": null
+  },
+  {
+    "word": "경복궁",
+    "meaning": "Gyeong Bok palace",
+    "comment": null
+  },
+  {
+    "word": "덕수궁",
+    "meaning": "Deoksu Palace",
+    "comment": null
+  },
+  {
+    "word": "불국사",
+    "meaning": "Bul Guk temple",
+    "comment": null
+  },
+  {
+    "word": "회",
+    "meaning": "time, round (count for recurring period); lime; raw fish; company, meeting",
+    "comment": "\"The meeting is to be held twice a year.\"\n회의는 연 2회 열린다\n\"With each episode, the Tv soap opera was getting more interesting.\"\n그 드라마는 회를 거듭할수록 흥미진진해졌다\n\"He hit a home run in the bottom of the fifth inning.\"\n그는 5회 말에 홈런을 쳤다"
+  },
+  {
+    "word": "세월",
+    "meaning": "(long period of) time, flowing time",
+    "comment": "\"be unaware of the passing time.\"\n세월이 가는지 오는지도 모르다 (무사태평하다)\n\"have no sense of time\"\n세월이 가는지 오는지도 모르다 (시간이 얼마나 흘렀는지 모르다)\n\"I've been so busy I didn't even notice the years go by.\"\n세월 가는 줄 모르고 바쁘게 살았다\n\"With so much work to do, when will I ever get it all done?\"\n해야 할 일이 이렇게 많은데, 어느 세월에 다 끝낼까?"
+  },
+  {
+    "word": "일",
+    "meaning": "day",
+    "comment": "(year/month/day)"
+  },
+  {
+    "word": "날",
+    "meaning": "day, date; edge",
+    "comment": "plain \"day\""
+  },
+  {
+    "word": "하루",
+    "meaning": "(one) day, 24 hours",
+    "comment": null
+  },
+  {
+    "word": "날짜",
+    "meaning": "date (in a calendar)",
+    "comment": null
+  },
+  {
+    "word": "요일",
+    "meaning": "day of the week",
+    "comment": null
+  },
+  {
+    "word": "오늘",
+    "meaning": "today",
+    "comment": null
+  },
+  {
+    "word": "내일",
+    "meaning": "tomorrow",
+    "comment": null
+  },
+  {
+    "word": "어제",
+    "meaning": "yesterday",
+    "comment": null
+  },
+  {
+    "word": "어젯밤",
+    "meaning": "last night",
+    "comment": null
+  },
+  {
+    "word": "모레",
+    "meaning": "the day after tomorrow",
+    "comment": null
+  },
+  {
+    "word": "그저께",
+    "meaning": "day before yesterday",
+    "comment": "interchangeable 그제"
+  },
+  {
+    "word": "그제",
+    "meaning": "the day before yesterday",
+    "comment": "shorter version of 그저께"
+  },
+  {
+    "word": "엊그제",
+    "meaning": "couple days ago",
+    "comment": null
+  },
+  {
+    "word": "첫날",
+    "meaning": "the first day, opening day",
+    "comment": null
+  },
+  {
+    "word": "지난번",
+    "meaning": "last time, the other day",
+    "comment": "general past"
+  },
+  {
+    "word": "저번",
+    "meaning": "last time, the other day, the other time",
+    "comment": "tends to be the immediate past day/week/time period \"this past day\"\n\n전번에 \"that one time\""
+  },
+  {
+    "word": "지지난",
+    "meaning": "the day, week, month, etc. before last",
+    "comment": null
+  },
+  {
+    "word": "전날",
+    "meaning": "the day before (baseline day), the previous day, previously",
+    "comment": "\"I had met him the previous day.\"\n나는 전날 그를 만났다\n\"I did my packing the night before I left.\"\n나는 출발하기 전날 밤에 짐을 꾸렸다\n\"The night before he was to leave, he was unable to sleep.\"\n그는 떠나기 전날 밤 잠을 이룰 수가 없었다"
+  },
+  {
+    "word": "이틀",
+    "meaning": "two days, the second day",
+    "comment": "\"There are only two days left until vacation.\"\n방학이 이틀밖에 안 남았다\n\"I haven't slept for two days.\"\n이틀 밤을 새웠다"
+  },
+  {
+    "word": "사흘",
+    "meaning": "three days, third day",
+    "comment": null
+  },
+  {
+    "word": "나흘",
+    "meaning": "four days",
+    "comment": null
+  },
+  {
+    "word": "1일 2일 ... 15일 ... 29 일 30일",
+    "meaning": "individual days",
+    "comment": null
+  },
+  {
+    "word": "월요일",
+    "meaning": "Monday",
+    "comment": null
+  },
+  {
+    "word": "화요일",
+    "meaning": "Tuesday",
+    "comment": null
+  },
+  {
+    "word": "수요일",
+    "meaning": "Wednesday",
+    "comment": null
+  },
+  {
+    "word": "목요일",
+    "meaning": "Thursday",
+    "comment": null
+  },
+  {
+    "word": "금요일",
+    "meaning": "Friday",
+    "comment": null
+  },
+  {
+    "word": "토요일",
+    "meaning": "Saturday",
+    "comment": null
+  },
+  {
+    "word": "일요일",
+    "meaning": "Sunday",
+    "comment": null
+  },
+  {
+    "word": "뉴욕",
+    "meaning": "New York",
+    "comment": null
+  },
+  {
+    "word": "제주도",
+    "meaning": "Jeju Island",
+    "comment": null
+  },
+  {
+    "word": "홍대",
+    "meaning": "Hongdae",
+    "comment": null
+  },
+  {
+    "word": "신촌",
+    "meaning": "Sinchon",
+    "comment": null
+  },
+  {
+    "word": "서울",
+    "meaning": "Seoul",
+    "comment": null
+  },
+  {
+    "word": "부산",
+    "meaning": "Busan",
+    "comment": null
+  },
+  {
+    "word": "도쿄",
+    "meaning": "Tokyo",
+    "comment": null
+  },
+  {
+    "word": "인천",
+    "meaning": "Incheon",
+    "comment": null
+  },
+  {
+    "word": "대구",
+    "meaning": "Daegu",
+    "comment": "also can refer to the first two lines of poem that rhyme"
+  },
+  {
+    "word": "인사동",
+    "meaning": "Insadong",
+    "comment": null
+  },
+  {
+    "word": "강남",
+    "meaning": "Gangnam",
+    "comment": null
+  },
+  {
+    "word": "명동",
+    "meaning": "Myeong Dong; rumble",
+    "comment": null
+  },
+  {
+    "word": "런던",
+    "meaning": "London",
+    "comment": null
+  },
+  {
+    "word": "춘천",
+    "meaning": "Chuncheon",
+    "comment": null
+  },
+  {
+    "word": "동대문",
+    "meaning": "Dongdaemun, the East Gate (in Seoul)",
+    "comment": null
+  },
+  {
+    "word": "대전",
+    "meaning": "Daejeon; great war, wage war; state ceremony, big function; completeness, perfection, royal palace",
+    "comment": "\"Look for \"World War II\" in the index of your history book.\"\n역사책 색인에서 \"2차 세계 대전\"을 찾아봐\n\"The train connects with another at Daejeon.\"\n이 열차는 대전에서 딴 열차와 연결된다"
+  },
+  {
+    "word": "이태원",
+    "meaning": "Itaewon",
+    "comment": null
+  },
+  {
+    "word": "홍콩",
+    "meaning": "Hong Kong",
+    "comment": null
+  },
+  {
+    "word": "대학로",
+    "meaning": "Daehangno, college street/neighborhood",
+    "comment": null
+  },
+  {
+    "word": "속초",
+    "meaning": "Sokcho (Coastal city)",
+    "comment": null
+  },
+  {
+    "word": "안동",
+    "meaning": "Andong",
+    "comment": null
+  },
+  {
+    "word": "월",
+    "meaning": "month",
+    "comment": null
+  },
+  {
+    "word": "달",
+    "meaning": "month; moon",
+    "comment": null
+  },
+  {
+    "word": "지난달",
+    "meaning": "last month",
+    "comment": null
+  },
+  {
+    "word": "월 말",
+    "meaning": "end of the month",
+    "comment": null
+  },
+  {
+    "word": "매달",
+    "meaning": "every month, monthly",
+    "comment": null
+  },
+  {
+    "word": "(1) 일월",
+    "meaning": "January",
+    "comment": null
+  },
+  {
+    "word": "(2) 이월",
+    "meaning": "February",
+    "comment": null
+  },
+  {
+    "word": "(3) 삼월",
+    "meaning": "March",
+    "comment": null
+  },
+  {
+    "word": "(4) 사월",
+    "meaning": "April",
+    "comment": null
+  },
+  {
+    "word": "(5) 오월",
+    "meaning": "May",
+    "comment": null
+  },
+  {
+    "word": "(6) 육월",
+    "meaning": "June",
+    "comment": "유월"
+  },
+  {
+    "word": "(7) 칠월",
+    "meaning": "July",
+    "comment": null
+  },
+  {
+    "word": "(8) 팔월",
+    "meaning": "August",
+    "comment": null
+  },
+  {
+    "word": "(9) 그월",
+    "meaning": "September",
+    "comment": null
+  },
+  {
+    "word": "(10) 십월",
+    "meaning": "October",
+    "comment": "시월"
+  },
+  {
+    "word": "(11) 십일월",
+    "meaning": "November",
+    "comment": null
+  },
+  {
+    "word": "(12) 십이월",
+    "meaning": "December",
+    "comment": null
+  },
+  {
+    "word": "생신",
+    "meaning": "birthday (hon.)",
+    "comment": null
+  },
+  {
+    "word": "생년월일",
+    "meaning": "date of birth",
+    "comment": null
+  },
+  {
+    "word": "공휴일",
+    "meaning": "legal holiday, national holiday",
+    "comment": "\"I forgot my car keys and now I'm in trouble.\"\n자동차 열쇠를 깜빡했어. 이젠 큰일났다"
+  },
+  {
+    "word": "휴일",
+    "meaning": "holiday (any kind, personal, public, Sunday, etc)",
+    "comment": null
+  },
+  {
+    "word": "명절",
+    "meaning": "(national) holiday (설 and 추석)",
+    "comment": "both days are considered 공휴일\n\nthis used to refer to additional holidays but these are the only two left"
+  },
+  {
+    "word": "연휴",
+    "meaning": "long holiday, consecutive holidays, long weekend",
+    "comment": "consecutive 휴일s\n\n\"Extra trains run during long weekends.\"\n연휴 기간에는 임시 열차를 운행한다\n\"Hotel rates skyrocketed for the holidays.\"\n연휴 기간에 호텔 요금이 크게 올랐다"
+  },
+  {
+    "word": "추석",
+    "meaning": "Korean harvest festival (thanksgiving day)",
+    "comment": "August 15"
+  },
+  {
+    "word": "설날",
+    "meaning": "New Year's Day, the Lunar New Year",
+    "comment": null
+  },
+  {
+    "word": "크리스마스",
+    "meaning": "Christmas",
+    "comment": null
+  },
+  {
+    "word": "동북쪽",
+    "meaning": "northeast",
+    "comment": null
+  },
+  {
+    "word": "북쪽",
+    "meaning": "north",
+    "comment": null
+  },
+  {
+    "word": "남쪽",
+    "meaning": "south",
+    "comment": null
+  },
+  {
+    "word": "서쪽",
+    "meaning": "west",
+    "comment": null
+  },
+  {
+    "word": "서양",
+    "meaning": "the West",
+    "comment": "서양인  westerner"
+  },
+  {
+    "word": "동쪽",
+    "meaning": "East",
+    "comment": null
+  },
+  {
+    "word": "동양",
+    "meaning": "the East",
+    "comment": "asia"
+  },
+  {
+    "word": "유럽",
+    "meaning": "Europe",
+    "comment": null
+  },
+  {
+    "word": "아시아",
+    "meaning": "Asia",
+    "comment": null
+  },
+  {
+    "word": "러시아",
+    "meaning": "Russia",
+    "comment": null
+  },
+  {
+    "word": "영국",
+    "meaning": "United Kingdom",
+    "comment": null
+  },
+  {
+    "word": "독일",
+    "meaning": "Germany",
+    "comment": null
+  },
+  {
+    "word": "태국",
+    "meaning": "Thailand",
+    "comment": null
+  },
+  {
+    "word": "싱가포르",
+    "meaning": "Singapore",
+    "comment": null
+  },
+  {
+    "word": "아프리카",
+    "meaning": "Africa",
+    "comment": null
+  },
+  {
+    "word": "동남아시아",
+    "meaning": "Southeast Asia",
+    "comment": null
+  },
+  {
+    "word": "대한민국",
+    "meaning": "Republic of Korea",
+    "comment": null
+  },
+  {
+    "word": "남해",
+    "meaning": "the South sea",
+    "comment": null
+  },
+  {
+    "word": "년",
+    "meaning": "year",
+    "comment": "1994 년, 1993 년 counting years/specific numbers\n\n"
+  },
+  {
+    "word": "해",
+    "meaning": "year; sun, sunlight, daytime; harm, damage; value",
+    "comment": "in context of dmg  it's the same as \"피해\"\n\nyears for a certain purpose\n\"this year, next year, new year\""
+  },
+  {
+    "word": "반년",
+    "meaning": "half a year, six months",
+    "comment": null
+  },
+  {
+    "word": "올해",
+    "meaning": "this year (common)",
+    "comment": null
+  },
+  {
+    "word": "금년",
+    "meaning": "this year (not common)",
+    "comment": "sino"
+  },
+  {
+    "word": "작년",
+    "meaning": "last year",
+    "comment": "sino-kr\nmore formal"
+  },
+  {
+    "word": "지난 해",
+    "meaning": "last year",
+    "comment": "native kr\ncasual"
+  },
+  {
+    "word": "내년",
+    "meaning": "next year",
+    "comment": null
+  },
+  {
+    "word": "새해",
+    "meaning": "New Year",
+    "comment": "\"A new year has begun.\"\n새해가 밝았다"
+  },
+  {
+    "word": "연말",
+    "meaning": "end of the year",
+    "comment": "\"It is almost the end of the year.\"\n연말이 다가오고 있다"
+  },
+  {
+    "word": "매년",
+    "meaning": "every year, annually",
+    "comment": null
+  },
+  {
+    "word": "위치",
+    "meaning": "position, location; situation",
+    "comment": "seems very specific like on a map"
+  },
+  {
+    "word": "장소",
+    "meaning": "place, spot, location (where something happens)",
+    "comment": "more literary, doesn't have the abstract meaning that 곳 does, its more accurate"
+  },
+  {
+    "word": "곳",
+    "meaning": "place",
+    "comment": "spoken more, usually not used alone (particular location or abstract). can't be used for circumstance or case like 데\n\ncan also be a unit to count locations\n\n\"I know the place well.\"\n나는 그곳을 잘 안다\n"
+  },
+  {
+    "word": "데",
+    "meaning": "spot, place, location; feature, aspect, part",
+    "comment": "usually only used when being described by some verb or adj using 는 것, unlike 곳 it can be used for a circumstance/situation\n\n\"Let's go to a place where there are no adults.\"\n성인이 없는 데로 가자\n\"We went to the place that we met for the first time.\"\n우리가 처음에 만났던 데에 갔어요\n\"He had nowhere to go because he had no money.\"\n돈이 없어서 갈 수 있는 데가 없었어요"
+  },
+  {
+    "word": "군데",
+    "meaning": "(counter for places) place, spot, point",
+    "comment": "\"stay long in the same place.\"\n한 군데 오래 머물다\n\"I checked into several places.\"\n몇 군데 들러서 알아보았다\n\"A newspaper gets news from many sources.\"\n신문은 여러 군데서 새 소식을 취재한다"
+  },
+  {
+    "word": "현장",
+    "meaning": "the actual spot, scene (of action), site; field",
+    "comment": "\"arrive at the scene of the accident\"\n사고 현장에 도착하다\n\"He's a man with a lot of field experience.\"\n그는 현장 경험이 풍부하다\n\"A crowd of people rushed to the scene.\"\n사람들이 현장에 우 몰려갔다"
+  },
+  {
+    "word": "절반",
+    "meaning": "half (dividing something in half)",
+    "comment": "\"I haven't even finished half of the work.\"\n아직 일을 절반도 끝내지 못했다\n\"About half the members attended today's meeting.\"\n오늘 모임에 회원의 절반 정도가 참석했다\n\"That's less than half the price a year ago.\"\n이것은 1년전 가격의 절반 수준도 못되는 것입니다"
+  },
+  {
+    "word": "한편",
+    "meaning": "same side, one side; meanwhile, on the other hand",
+    "comment": null
+  },
+  {
+    "word": "맞은편",
+    "meaning": "opposite side, other side",
+    "comment": "facing each other\n\n\"There's a mcdonalds on the other side of the bank.\"\n은행 맞은편에 맥도날드가 있다"
+  },
+  {
+    "word": "건너편",
+    "meaning": "the other side (across), opposite side",
+    "comment": "across from (might be less strong and I often see it with across the street)\n\n\"There's a mcdonalds across from the bank.\"\n은행 건너편에 맥도날드가 있다"
+  },
+  {
+    "word": "건너",
+    "meaning": "across, opposite side",
+    "comment": "\"He lives across the road.\"\n그는 길 건너에 산다\n\"Cross the road to take the bus.\"\n길 건너편에서 버스를 타세요\n\"I visit my parents every other week.\"\n나는 한 주 건너 한 번씩 부모님을 뵈러 간다\n\"I heard of it by word of mouth.\"\n건너 들은 이야기다"
+  },
+  {
+    "word": "이쪽",
+    "meaning": "this side, our side",
+    "comment": null
+  },
+  {
+    "word": "한쪽",
+    "meaning": "one side, one way, one part",
+    "comment": "\"The picture on the wall is tilting to one side.\"\n벽에 걸린 그림이 한쪽으로 기울어져 있다\n\"His opinion is one-sided.\"\n그의 의견은 한쪽으로 치우쳐 있다"
+  },
+  {
+    "word": "왼쯕",
+    "meaning": "left",
+    "comment": null
+  },
+  {
+    "word": "왼편",
+    "meaning": "the left side",
+    "comment": null
+  },
+  {
+    "word": "우측",
+    "meaning": "right",
+    "comment": null
+  },
+  {
+    "word": "오른쪽",
+    "meaning": "right side",
+    "comment": null
+  },
+  {
+    "word": "옆",
+    "meaning": "beside, next to; side (left or right/more common)",
+    "comment": "more common, usually refers to left or right side of something"
+  },
+  {
+    "word": "여기",
+    "meaning": "here",
+    "comment": null
+  },
+  {
+    "word": "거기",
+    "meaning": "there",
+    "comment": "can reference a place previously mentioned and is known to both speakers.\n\nthere (close to the person you are talking to)"
+  },
+  {
+    "word": "저기",
+    "meaning": "over there",
+    "comment": "there (far from both people in the conversation)"
+  },
+  {
+    "word": "여기저기",
+    "meaning": "here and there; everywhere",
+    "comment": "\"search everywhere\"\n여기저기 찾아다니다\n\"He owes money to several different people.\"\n그는 여기저기에 빚을 지고 있다\n\"I am trying to raise money by going around and asking everyone.\"\n나는 돈을 구하느라 여기저기 뛰어다니고 있다"
+  },
+  {
+    "word": "이리저리",
+    "meaning": "here and there, this way and that",
+    "comment": "\"give one excuse after another.\"\n이리저리 핑계를 대다\n\"Stop changing the subject, and just tell me the truth.\"\n이리저리 말 돌리지 말고 사실대로 말해라\n\"I walked up and down looking for his house.\"\n나는 그의 집을 이리저리 찾아다녔다"
+  },
+  {
+    "word": "이쪽으로",
+    "meaning": "this way, over here",
+    "comment": null
+  },
+  {
+    "word": "이리",
+    "meaning": "here, this way (in the direction that you are); like this, in this way; wolf",
+    "comment": "\"This way, please.\"\n이리 오십시오\n\"My answer to that would be, \"yes\"\"\n그 질문에 대한 나의 대답은 ”그렇다” 이리라\n\"Come this way, sir. Have a look at these.\"\n이리 오십시오. 그리고 마음대로 구경하십시오"
+  },
+  {
+    "word": "저쪽",
+    "meaning": "that side, over there, that place",
+    "comment": null
+  },
+  {
+    "word": "그쪽",
+    "meaning": "there, that, that way; you, their, they, his, her, he, she; (lit) that side",
+    "comment": "spoken form of 당신, might be used when people of the same status first meet and don't know how to address each other\n\nbe careful when using either is neutral or rude (YOU did it... bad thing)"
+  },
+  {
+    "word": "저기까지",
+    "meaning": "to that extent",
+    "comment": null
+  },
+  {
+    "word": "시간표",
+    "meaning": "schedule (hourly)",
+    "comment": "\"For information about course scheduling press 2 now.\"\n강좌 시간표에 관한 정보는 2번\n\"What is the bus schedule to the city center?\"\n시내 중심가로 가는 버스 시간표가 어떻게 되나요?"
+  },
+  {
+    "word": "예정",
+    "meaning": "schedule (day/week/month), be scheduled (for), expected (to do), be due; plan",
+    "comment": "\"arrive on schedule.\"\n예정대로 도착하다\n\"Work is right on schedule.\"\n일이 예정대로 진행되고 있다\n\"The plane arrived 30 minutes ahead of schedule.\"\n비행기는 예정보다 30분 일찍[늦게] 도착했다\n\"When are you planning to return to your home country?\"\n언제 귀국할 예정입니까?"
+  },
+  {
+    "word": "일정",
+    "meaning": "schedule (predetermined); fixed, set, certain; constant, steady, consistent, regular",
+    "comment": "\"change the schedule\"\n일정을 변경하다\n\"My schedule is full.\"\n일정이 꽉 차 있다\n\"All the scheduled programs have been cancelled.\"\n모든 일정이 취소되었다"
+  },
+  {
+    "word": "스케줄",
+    "meaning": "schedule (general, eng)",
+    "comment": "\"reschedule\"\n스케줄을 다시 짜다\n\"I'll arrange my schedule to fit into yours.\"\n제가 당신 스케줄에 맞출게요\n\"The recent project was finished a month behind schedule.\"\n이번 프로젝트는 스케줄보다 한 달 늦게 끝났다\n\"How's your schedule today?\"\n오늘 스케줄이 어떻게 되세요?"
+  },
+  {
+    "word": "달력",
+    "meaning": "calendar",
+    "comment": null
+  },
+  {
+    "word": "동해",
+    "meaning": "the East sea",
+    "comment": null
+  },
+  {
+    "word": "사계절",
+    "meaning": "four seasons",
+    "comment": null
+  },
+  {
+    "word": "계절",
+    "meaning": "season, high season, peak",
+    "comment": null
+  },
+  {
+    "word": "여름",
+    "meaning": "summer",
+    "comment": null
+  },
+  {
+    "word": "봄",
+    "meaning": "spring",
+    "comment": null
+  },
+  {
+    "word": "겨울",
+    "meaning": "winter",
+    "comment": null
+  },
+  {
+    "word": "가을",
+    "meaning": "fall, autumn",
+    "comment": null
+  },
+  {
+    "word": "세배",
+    "meaning": "New Year's bow",
+    "comment": null
+  }
+]

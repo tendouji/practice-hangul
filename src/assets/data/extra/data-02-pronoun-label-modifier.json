@@ -1,0 +1,602 @@
+[
+  {
+    "word": "저",
+    "meaning": "I (humble)",
+    "comment": null
+  },
+  {
+    "word": "나",
+    "meaning": "I",
+    "comment": "my age or younger (less formal than 저)"
+  },
+  {
+    "word": "내",
+    "meaning": "my (informal); the inside, within",
+    "comment": null
+  },
+  {
+    "word": "너",
+    "meaning": "you",
+    "comment": null
+  },
+  {
+    "word": "너희",
+    "meaning": "you (plural), all of you, your, yourselfs",
+    "comment": "\"Both of you are wrong.\"\n너희 둘 다 똑같이 잘못했다\n\"What are you guys doing here?\"\n너희들 여기서 뭐 하고 있니?\n\"Can I come over to your house this weekend?\"\n이번 주말에 너희 집에 놀러 가도 돼?"
+  },
+  {
+    "word": "그대",
+    "meaning": "you, your, yours, yourself; (poetic)",
+    "comment": "*wouldn't use in daily conv.*\n\n\"(may) God bless you\"\n그대에게 축복이 있기를\n\"Shall I compare thee to a summer's day.\"\n그대를 여름날에 비길까"
+  },
+  {
+    "word": "당신",
+    "meaning": "you (formal lang.)",
+    "comment": "this can be used in a very rude way (prob don't use)"
+  },
+  {
+    "word": "우리",
+    "meaning": "we (informal), our",
+    "comment": null
+  },
+  {
+    "word": "저희",
+    "meaning": "we, our; they, their, them",
+    "comment": null
+  },
+  {
+    "word": "남",
+    "meaning": "other people, others, stranger",
+    "comment": "\"attract other people's attention.\"\n남의 이목을 끌다\n\"follow what others do.\"\n남들이 하는 대로 따라 하다\n\"Never mind what people say.\"\n남의 말에 신경 쓰지 마라"
+  },
+  {
+    "word": "상대방",
+    "meaning": "the other party, the opposing team, adversary; he, they, counterpart",
+    "comment": "\"In his campaign speech he really blasted the other party.\"\n그는 선거 연설에서 상대방을 호되게 깠다\n\"The main thing is to assess the other's mood.\"\n상대방의 기분을 파악하는 게 중요하죠"
+  },
+  {
+    "word": "양쪽",
+    "meaning": "both sides, both parties",
+    "comment": "\"Both are to blame.\"\n양쪽 모두 잘못이 있다\n\"It seems that both sides have much to say.\"\n양쪽 모두 할 말이 많은 것 같다\n\"Look both ways before crossing the street.\"\n길 건너기 전에 양쪽을 잘 살펴라"
+  },
+  {
+    "word": "여러분",
+    "meaning": "everyone, everybody, ladies and gentlemen",
+    "comment": null
+  },
+  {
+    "word": "모두",
+    "meaning": "(adv) all (as an ADV it's slightly less formal than 전부); (noun) all, everyone, everybody",
+    "comment": "\"Everyone lowered their heads.\"\n모두가 고개를 숙였다\n\"The whole family left on a trip.\"\n가족 모두가 여행을 떠났다\n\"It's all my fault.\"\n모두 제 잘못입니다\n\"Let's all go together.\"\n우리 모두 함께 가자\n\"How much is it in total?\"\n모두 다 해서 얼마입니까?"
+  },
+  {
+    "word": "숙녀",
+    "meaning": "lady",
+    "comment": "\"The lady showed the way to us.\"\n숙녀는 우리에게 길 안내했다"
+  },
+  {
+    "word": "남성",
+    "meaning": "men, male; masculine gender",
+    "comment": null
+  },
+  {
+    "word": "여성",
+    "meaning": "women, the female sex",
+    "comment": "\"feminine\"\n여성적인\n"
+  },
+  {
+    "word": "여자",
+    "meaning": "woman, female",
+    "comment": null
+  },
+  {
+    "word": "그녀",
+    "meaning": "she, her",
+    "comment": "might be rude again\n\nseems like its not used just avoid it\n\nthis and similar pronouns were created for translations\n\nlook for 그 사람"
+  },
+  {
+    "word": "남자",
+    "meaning": "man, him",
+    "comment": null
+  },
+  {
+    "word": "녀석",
+    "meaning": "(bound noun) guy, fellow",
+    "comment": "\"He's a nice guy.\"\n그는 좋은 녀석이다\n\"That guy curses all the time.\"\n저녀석은 언제나 욕을 하고 다녀"
+  },
+  {
+    "word": "놈",
+    "meaning": "(informal) guy; jerk, punk; (bound noun) can refer to a person or thing in a negative way",
+    "comment": "\"a crazy guy.\"\n미친놈"
+  },
+  {
+    "word": "여보",
+    "meaning": "Honey, Dear",
+    "comment": null
+  },
+  {
+    "word": "바보",
+    "meaning": "fool, stupid person, idiot; retard",
+    "comment": "\"You stupid (idiot/jerk).\"\n이 바보 같은 놈아\n\"It was stupid of me to trust you.\"\n너를 믿은 내가 바보다\n\"He made a fool of me in front of people.\"\n그는 사람들 앞에서 나를 바보로 만들었다\n\"Don't do anything stupid.\"\n바보 같은 짓 하지 마라\n\"Don't be such a moron.\"\n바보 같은 짓 하지 마라"
+  },
+  {
+    "word": "멍청이",
+    "meaning": "stupid person,idiot, fool, moron",
+    "comment": "\"You stupid idiot!\"\n이 바보 멍청아\n\"Don't be such a moron!\"\n그렇게 멍청이같이 굴지 마라\n\"He is a complete dumbass.\"\n그 앤 왕 멍청이라니까\n\"That jackass delivered the wrong box again!\"\n저 멍청이가 상자를 또 잘못 배달했다니까"
+  },
+  {
+    "word": "새끼",
+    "meaning": "young animal; baby, child, kid; (offensive) bastard, creep, son of a bitch; straw, rope",
+    "comment": "most commonly used towards animals or in offensive context\n\n\"Our dog had five puppies.\"\n우리 집 개는 다섯 마리의 새끼를 낳았다\n\"You dumb ass!\"\n이 멍청한 새끼\n\"You stupid son of a bitch\"\n이 멍청한 새끼\n\"Interest yielded, and the debt grew even bigger.\"\n이자가 새끼를 쳐서 빚은 점점 더 불어났다"
+  },
+  {
+    "word": "구두쇠",
+    "meaning": "cheapskate, scrooge, penny pincher",
+    "comment": null
+  },
+  {
+    "word": "무",
+    "meaning": "radish; nothing, zero; tie (win/lose); being military",
+    "comment": null
+  },
+  {
+    "word": "감자",
+    "meaning": "potato; capital reduction",
+    "comment": null
+  },
+  {
+    "word": "죽",
+    "meaning": "porridge, gruel; in a row; throughout, during; far away",
+    "comment": null
+  },
+  {
+    "word": "국",
+    "meaning": "soup, nation, country, state",
+    "comment": null
+  },
+  {
+    "word": "일식",
+    "meaning": "Japanese-style food; solar eclipse",
+    "comment": null
+  },
+  {
+    "word": "파",
+    "meaning": "green onion; group, clique, faction; par",
+    "comment": null
+  },
+  {
+    "word": "김",
+    "meaning": "dried seaweed; steam, fizz, warm breath",
+    "comment": null
+  },
+  {
+    "word": "알",
+    "meaning": "egg (any animal), spawn; lens; grain",
+    "comment": null
+  },
+  {
+    "word": "먹이",
+    "meaning": "food, feed; prey",
+    "comment": "\"Rabbits are prey for a variety of predators.\"\n토끼는 여러 육식동물의 먹잇감이다\n\"feed a dog\"\n개에게 먹이를 주다"
+  },
+  {
+    "word": "아기",
+    "meaning": "baby",
+    "comment": null
+  },
+  {
+    "word": "어린이",
+    "meaning": "young children, kids",
+    "comment": "more general/tangible. you wouldn't use it to refer to your own child, but a literal child (tangible)\n\nused to talk about kindergarten/preschool so it's uses are a little more formal/general"
+  },
+  {
+    "word": "아이",
+    "meaning": "child (personal/abstract)",
+    "comment": "used more for personal situations.\n\"my child\"\n\nalso used to describe more abstract ideas like\n\"you are child like\"\n아이같은 너"
+  },
+  {
+    "word": "애들",
+    "meaning": "kids, children (short form 아이들)",
+    "comment": null
+  },
+  {
+    "word": "어린애",
+    "meaning": "child (abreviated)",
+    "comment": "\"be kind to children.\"\n어린애를 위하다\n\"Don't be a child.\"\n어린애 같이 굴지 마"
+  },
+  {
+    "word": "형제",
+    "meaning": "brothers, siblings",
+    "comment": null
+  },
+  {
+    "word": "여동생",
+    "meaning": "younger sister",
+    "comment": null
+  },
+  {
+    "word": "남동생",
+    "meaning": "younger brother",
+    "comment": null
+  },
+  {
+    "word": "딸",
+    "meaning": "daughter",
+    "comment": null
+  },
+  {
+    "word": "따님",
+    "meaning": "(your) daughter (hon.)",
+    "comment": null
+  },
+  {
+    "word": "아들",
+    "meaning": "son, boy",
+    "comment": null
+  },
+  {
+    "word": "아드님",
+    "meaning": "(your) son (hon.)",
+    "comment": null
+  },
+  {
+    "word": "사내아이",
+    "meaning": "boy (talking about your son to others) (lit. male that is young)",
+    "comment": null
+  },
+  {
+    "word": "큰아들",
+    "meaning": "one's eldest son",
+    "comment": null
+  },
+  {
+    "word": "장남",
+    "meaning": "eldest son",
+    "comment": null
+  },
+  {
+    "word": "막내",
+    "meaning": "youngest child (in a family)",
+    "comment": null
+  },
+  {
+    "word": "사위",
+    "meaning": "son-in-law",
+    "comment": null
+  },
+  {
+    "word": "며느리",
+    "meaning": "daughter-in-law",
+    "comment": null
+  },
+  {
+    "word": "손자",
+    "meaning": "grandson",
+    "comment": null
+  },
+  {
+    "word": "손녀",
+    "meaning": "granddaughter",
+    "comment": null
+  },
+  {
+    "word": "형",
+    "meaning": "older brother, form, type",
+    "comment": null
+  },
+  {
+    "word": "형님",
+    "meaning": "a man's older brother (formal)",
+    "comment": null
+  },
+  {
+    "word": "큰형",
+    "meaning": "boy's eldest brother",
+    "comment": null
+  },
+  {
+    "word": "언니",
+    "meaning": "older sister (of a female)",
+    "comment": null
+  },
+  {
+    "word": "누나",
+    "meaning": "older sister (of a male)",
+    "comment": null
+  },
+  {
+    "word": "자매",
+    "meaning": "sisters",
+    "comment": null
+  },
+  {
+    "word": "남매",
+    "meaning": "brother and sister",
+    "comment": "\"She is now the mother of three children.\"\n그 여자는 이제 3남매의 어머니가 됐다\n\"Once upon a time there was a brother and a sister.\"\n옛날옛적에 한 남매가있었어요\n\"He was one of seven children.\"\n그는 7남매 중 한 명이었다"
+  },
+  {
+    "word": "쌍둥이",
+    "meaning": "twins",
+    "comment": "\"Twins can be totally different from one another.\"\n쌍둥이가 서로 완전히 다를 수도 있다\n\"You can tell they are twin sisters, right?\n여러분은 이 소녀들이 쌍둥이 자매라는 걸 알 수 있겠죠?"
+  },
+  {
+    "word": "사촌",
+    "meaning": "cousin",
+    "comment": null
+  },
+  {
+    "word": "조카",
+    "meaning": "nephew, niece",
+    "comment": null
+  },
+  {
+    "word": "고모",
+    "meaning": "aunt (father's sister)",
+    "comment": null
+  },
+  {
+    "word": "고모부",
+    "meaning": "father's sister's husband",
+    "comment": null
+  },
+  {
+    "word": "이모",
+    "meaning": "aunt (mother's sister)",
+    "comment": null
+  },
+  {
+    "word": "이모부",
+    "meaning": "uncle in law; mother's sister's husband",
+    "comment": null
+  },
+  {
+    "word": "삼촌",
+    "meaning": "uncle",
+    "comment": null
+  },
+  {
+    "word": "외삼촌",
+    "meaning": "uncle (mother's brother)",
+    "comment": null
+  },
+  {
+    "word": "엄마",
+    "meaning": "mom",
+    "comment": null
+  },
+  {
+    "word": "아빠",
+    "meaning": "dad",
+    "comment": null
+  },
+  {
+    "word": "아버지",
+    "meaning": "father",
+    "comment": null
+  },
+  {
+    "word": "어머니",
+    "meaning": "mother",
+    "comment": null
+  },
+  {
+    "word": "모친",
+    "meaning": "mother (most polite)",
+    "comment": null
+  },
+  {
+    "word": "부친",
+    "meaning": "father (most polite)",
+    "comment": null
+  },
+  {
+    "word": "남편",
+    "meaning": "husband",
+    "comment": null
+  },
+  {
+    "word": "서방",
+    "meaning": "husband (disparaging/old); the west",
+    "comment": null
+  },
+  {
+    "word": "아내",
+    "meaning": "wife",
+    "comment": null
+  },
+  {
+    "word": "부인",
+    "meaning": "(your) wife (hon.); woman, lady, ma'am; denial, disapproval",
+    "comment": "\"Your wife is so beautiful.\"\n부인이 참 미인이시네요"
+  },
+  {
+    "word": "사모님",
+    "meaning": "one's teacher's wife, one's superior's wife",
+    "comment": null
+  },
+  {
+    "word": "형수",
+    "meaning": "one's elder brother's wife, sister in law",
+    "comment": null
+  },
+  {
+    "word": "시어머니",
+    "meaning": "mother in law (husband's mom)",
+    "comment": null
+  },
+  {
+    "word": "시집",
+    "meaning": "one's husband's home; collection of poems; marriage",
+    "comment": null
+  },
+  {
+    "word": "집사람",
+    "meaning": "wife (sexist af don't use)",
+    "comment": null
+  },
+  {
+    "word": "할머니",
+    "meaning": "grandmother",
+    "comment": null
+  },
+  {
+    "word": "할아버지",
+    "meaning": "grandfather; old man",
+    "comment": null
+  },
+  {
+    "word": "조상",
+    "meaning": "ancestor, forefather; (carved) statue",
+    "comment": "\"His ancestors are Korean.\"\n그의 조상은 한국인이다\n\"Our family has lived here for generations.\"\n우리 가족은 조상 대대로 이곳에서 살아왔다"
+  },
+  {
+    "word": "친구",
+    "meaning": "friend",
+    "comment": null
+  },
+  {
+    "word": "전 남자친구",
+    "meaning": "ex-boyfriend",
+    "comment": null
+  },
+  {
+    "word": "남친",
+    "meaning": "boyfriend",
+    "comment": null
+  },
+  {
+    "word": "남자친구",
+    "meaning": "a boyfriend",
+    "comment": null
+  },
+  {
+    "word": "여자친구",
+    "meaning": "girlfriend",
+    "comment": null
+  },
+  {
+    "word": "인",
+    "meaning": "person",
+    "comment": null
+  },
+  {
+    "word": "애인",
+    "meaning": "lover, gf/bf",
+    "comment": null
+  },
+  {
+    "word": "신랑",
+    "meaning": "groom",
+    "comment": null
+  },
+  {
+    "word": "어른",
+    "meaning": "adult (handles the resp. of an adult); one's senior",
+    "comment": "native kr\n*someone who is married and handle's their own work*\n"
+  },
+  {
+    "word": "성인",
+    "meaning": "adult, grown-up, someone of legal age (formal); saint",
+    "comment": "sino\n*someone over the age of 19, can't be used to say someone isn't mature, but can be used for he has grown up*\n\n\"Children can be admitted only if they are accompanied by an adult.\"\n어린이들은 성인과 동반하는 경우에만 입장이 가능하다\n\"Admission fee is ten thousand won for adults and three thousand won for children.\"\n입장료는 성인이 만 원이고 어린이가 삼천 원이다"
+  },
+  {
+    "word": "아줌마",
+    "meaning": "ma'am, middle aged woman",
+    "comment": null
+  },
+  {
+    "word": "아주머니",
+    "meaning": "middle aged woman; aunt",
+    "comment": "more polite"
+  },
+  {
+    "word": "아저씨",
+    "meaning": "mister, middle-aged man, uncle",
+    "comment": null
+  },
+  {
+    "word": "아가씨",
+    "meaning": "miss, young lady",
+    "comment": null
+  },
+  {
+    "word": "소녀",
+    "meaning": "young girl (teenage)",
+    "comment": null
+  },
+  {
+    "word": "계집아이",
+    "meaning": "girl (child) (talking about your child to others)",
+    "comment": null
+  },
+  {
+    "word": "소년",
+    "meaning": "boy (teenager)",
+    "comment": "남자아이 is younger than 소년\n\ncan be used in a metaphorical way e.g. looks/acts like a boy"
+  },
+  {
+    "word": "십대",
+    "meaning": "teenage, teens",
+    "comment": null
+  },
+  {
+    "word": "청소년",
+    "meaning": "teenager, youth, adolescent",
+    "comment": "14-19\n\n"
+  },
+  {
+    "word": "선배",
+    "meaning": "senior (often at the same education or workplace)",
+    "comment": "older alumni"
+  },
+  {
+    "word": "후배",
+    "meaning": "one's junior (at school or workplace)",
+    "comment": null
+  },
+  {
+    "word": "연하",
+    "meaning": "younger, junior, younger person",
+    "comment": "\"He is two years my junior./He is two years younger than me.\"\n그는 나보다 두 살 연하다\n\"Yes, eight years younger.\"\n네 여덟살 연하요"
+  },
+  {
+    "word": "청년",
+    "meaning": "young man, young people, youth",
+    "comment": "\"a promising young businessman\"\n전도유망한 청년 사업가\n\"He has grown into a fine young man.\"\n그는 훌륭한 청년으로 성장했다\n\"Unemployment among the young is on the rise.\"\n청년 실업이 증가하고 있다"
+  },
+  {
+    "word": "교포",
+    "meaning": "ethnic Korean living abroad",
+    "comment": null
+  },
+  {
+    "word": "신사",
+    "meaning": "gentleman",
+    "comment": null
+  },
+  {
+    "word": "미인",
+    "meaning": "beautiful woman (face or figure)",
+    "comment": null
+  },
+  {
+    "word": "이",
+    "meaning": "this (close to speaker)",
+    "comment": "add 거 if being used as a pronoun"
+  },
+  {
+    "word": "그",
+    "meaning": "the, that (close to other person)",
+    "comment": "add 거 if being used as a pronoun\n\ncan be used to reference something in the past"
+  },
+  {
+    "word": "저",
+    "meaning": "that over there (far from both)",
+    "comment": "add 거 if being used as a pronoun"
+  },
+  {
+    "word": "씨",
+    "meaning": "mr/mrs; seed, kernal",
+    "comment": null
+  }
+]

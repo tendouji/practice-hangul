@@ -1,0 +1,587 @@
+[
+  {
+    "word": "사과",
+    "meaning": "apple",
+    "comment": "can also be an apology"
+  },
+  {
+    "word": "오렌지",
+    "meaning": "orange",
+    "comment": null
+  },
+  {
+    "word": "귤",
+    "meaning": "tangerine, mandarin orange",
+    "comment": null
+  },
+  {
+    "word": "치즈",
+    "meaning": "cheese",
+    "comment": null
+  },
+  {
+    "word": "요거트",
+    "meaning": "yogurt",
+    "comment": null
+  },
+  {
+    "word": "포도",
+    "meaning": "grape",
+    "comment": null
+  },
+  {
+    "word": "과일",
+    "meaning": "fruit",
+    "comment": null
+  },
+  {
+    "word": "살탕",
+    "meaning": "sugar",
+    "comment": null
+  },
+  {
+    "word": "소금",
+    "meaning": "salt",
+    "comment": null
+  },
+  {
+    "word": "수박",
+    "meaning": "watermelon",
+    "comment": null
+  },
+  {
+    "word": "참외",
+    "meaning": "fruit similar to watermelon",
+    "comment": null
+  },
+  {
+    "word": "달걀",
+    "meaning": "egg (kr)",
+    "comment": "no difference\n\nmight be slightly more formal"
+  },
+  {
+    "word": "계란",
+    "meaning": "egg (sino)",
+    "comment": "might be slightly more common\n\nbut no difference"
+  },
+  {
+    "word": "야채",
+    "meaning": "vegetable (wild)",
+    "comment": null
+  },
+  {
+    "word": "채소",
+    "meaning": "vegetable (farmed by humans)",
+    "comment": "prob more common"
+  },
+  {
+    "word": "딸기",
+    "meaning": "strawberry",
+    "comment": null
+  },
+  {
+    "word": "팥",
+    "meaning": "red-beans",
+    "comment": null
+  },
+  {
+    "word": "복숭아",
+    "meaning": "peach",
+    "comment": null
+  },
+  {
+    "word": "배추",
+    "meaning": "Chinese cabbage",
+    "comment": null
+  },
+  {
+    "word": "버섯",
+    "meaning": "mushroom",
+    "comment": null
+  },
+  {
+    "word": "양파",
+    "meaning": "onion",
+    "comment": null
+  },
+  {
+    "word": "꿀",
+    "meaning": "honey (food)",
+    "comment": null
+  },
+  {
+    "word": "인삼",
+    "meaning": "ginseng (medicinal herb)",
+    "comment": null
+  },
+  {
+    "word": "마늘",
+    "meaning": "garlic",
+    "comment": null
+  },
+  {
+    "word": "후추",
+    "meaning": "black pepper",
+    "comment": null
+  },
+  {
+    "word": "고추",
+    "meaning": "chili pepper, red pepper,; male genitals",
+    "comment": null
+  },
+  {
+    "word": "후춧가루",
+    "meaning": "ground pepper",
+    "comment": null
+  },
+  {
+    "word": "된장",
+    "meaning": "soy bean paste",
+    "comment": null
+  },
+  {
+    "word": "상추",
+    "meaning": "lettuce",
+    "comment": null
+  },
+  {
+    "word": "나물",
+    "meaning": "seasoned vegetables",
+    "comment": null
+  },
+  {
+    "word": "옥수수",
+    "meaning": "corn",
+    "comment": null
+  },
+  {
+    "word": "밀가루",
+    "meaning": "flour",
+    "comment": null
+  },
+  {
+    "word": "레몬",
+    "meaning": "lemon",
+    "comment": null
+  },
+  {
+    "word": "고추장",
+    "meaning": "red-pepper paste",
+    "comment": null
+  },
+  {
+    "word": "파인애플",
+    "meaning": "pineapple",
+    "comment": null
+  },
+  {
+    "word": "소고기",
+    "meaning": "beef (cow meat)",
+    "comment": "more common"
+  },
+  {
+    "word": "쇠고기",
+    "meaning": "beef (cow's meat)",
+    "comment": "contraction\n\n소의고기 cow's meat\n\nslightly less common but same meaning"
+  },
+  {
+    "word": "라면",
+    "meaning": "ramen",
+    "comment": null
+  },
+  {
+    "word": "생선",
+    "meaning": "fish (for eating)",
+    "comment": null
+  },
+  {
+    "word": "참치",
+    "meaning": "tuna",
+    "comment": null
+  },
+  {
+    "word": "햄버거",
+    "meaning": "hamburger",
+    "comment": null
+  },
+  {
+    "word": "샌드위치",
+    "meaning": "sandwich",
+    "comment": null
+  },
+  {
+    "word": "김치",
+    "meaning": "kimchi",
+    "comment": null
+  },
+  {
+    "word": "불고기",
+    "meaning": "bulgogi",
+    "comment": null
+  },
+  {
+    "word": "삼겹살",
+    "meaning": "korean barb.",
+    "comment": null
+  },
+  {
+    "word": "밥",
+    "meaning": "rice/food",
+    "comment": null
+  },
+  {
+    "word": "치킨",
+    "meaning": "chicken",
+    "comment": null
+  },
+  {
+    "word": "피자",
+    "meaning": "pizza",
+    "comment": null
+  },
+  {
+    "word": "간장",
+    "meaning": "soy sauce",
+    "comment": null
+  },
+  {
+    "word": "미역국",
+    "meaning": "seaweed soup",
+    "comment": null
+  },
+  {
+    "word": "떡국",
+    "meaning": "rice-cake soup",
+    "comment": null
+  },
+  {
+    "word": "햄",
+    "meaning": "ham",
+    "comment": null
+  },
+  {
+    "word": "떡볶이",
+    "meaning": "cylinder-shaped rice cake with vegetables",
+    "comment": null
+  },
+  {
+    "word": "설렁탕",
+    "meaning": "beef and noodle soup",
+    "comment": null
+  },
+  {
+    "word": "두부",
+    "meaning": "tofu",
+    "comment": null
+  },
+  {
+    "word": "삼계탕",
+    "meaning": "chicken soup with ginseng",
+    "comment": null
+  },
+  {
+    "word": "된장찌개",
+    "meaning": "soy bean paste stew",
+    "comment": null
+  },
+  {
+    "word": "해산물",
+    "meaning": "seafood, marine products",
+    "comment": null
+  },
+  {
+    "word": "미역",
+    "meaning": "seaweed, sea mustard; bath",
+    "comment": "\"Seaweed has high iron content.\"\n미역은 철분 함량이 높다\n\"They took an early morning bathe in the lake.\"\n그들은 인근 호수에서 이른 아침에 미역을 감고 있었다"
+  },
+  {
+    "word": "육개장",
+    "meaning": "spicy beef soup",
+    "comment": null
+  },
+  {
+    "word": "짬뽕",
+    "meaning": "Chinese spicy noodle soup",
+    "comment": null
+  },
+  {
+    "word": "탕수육",
+    "meaning": "sweet and sour pork",
+    "comment": null
+  },
+  {
+    "word": "매운탕",
+    "meaning": "spicy fish stew",
+    "comment": null
+  },
+  {
+    "word": "빵",
+    "meaning": "bread",
+    "comment": null
+  },
+  {
+    "word": "식빵",
+    "meaning": "bread (toast/white bread)",
+    "comment": null
+  },
+  {
+    "word": "찌개",
+    "meaning": "stew",
+    "comment": null
+  },
+  {
+    "word": "닭고기",
+    "meaning": "chicken (meat)",
+    "comment": null
+  },
+  {
+    "word": "스파게티",
+    "meaning": "spaghetti",
+    "comment": null
+  },
+  {
+    "word": "냉면",
+    "meaning": "cold noodles",
+    "comment": null
+  },
+  {
+    "word": "핫도그",
+    "meaning": "hotdog",
+    "comment": null
+  },
+  {
+    "word": "자장면",
+    "meaning": "Chinese dish of noodles in black soybean paste",
+    "comment": null
+  },
+  {
+    "word": "떡",
+    "meaning": "Rice Cake; broad; all of a sudden; strongly",
+    "comment": "\"That's something beyond my reach.\"\n저런 건 내게 그림의 떡이다"
+  },
+  {
+    "word": "국물",
+    "meaning": "soup, broth; crumbs",
+    "comment": null
+  },
+  {
+    "word": "국수",
+    "meaning": "noodles",
+    "comment": null
+  },
+  {
+    "word": "쌀",
+    "meaning": "uncooked rice",
+    "comment": null
+  },
+  {
+    "word": "만두",
+    "meaning": "dumpling",
+    "comment": null
+  },
+  {
+    "word": "안주",
+    "meaning": "appetizers served with drinks; living in peace; satisfaction, settling for",
+    "comment": null
+  },
+  {
+    "word": "고구마",
+    "meaning": "sweet potato",
+    "comment": null
+  },
+  {
+    "word": "잡채",
+    "meaning": "noodles with sauteed vegetables",
+    "comment": null
+  },
+  {
+    "word": "땅콩",
+    "meaning": "peanut",
+    "comment": null
+  },
+  {
+    "word": "볶음밥",
+    "meaning": "fried rice",
+    "comment": null
+  },
+  {
+    "word": "물냉면",
+    "meaning": "cold noodles served in water",
+    "comment": null
+  },
+  {
+    "word": "빈대떡",
+    "meaning": "green-bean pancake",
+    "comment": null
+  },
+  {
+    "word": "카레",
+    "meaning": "curry",
+    "comment": null
+  },
+  {
+    "word": "아이스크림",
+    "meaning": "ice cream",
+    "comment": null
+  },
+  {
+    "word": "케익",
+    "meaning": "cake",
+    "comment": null
+  },
+  {
+    "word": "사탕",
+    "meaning": "candy",
+    "comment": null
+  },
+  {
+    "word": "초콜릿",
+    "meaning": "chocolate",
+    "comment": null
+  },
+  {
+    "word": "도너츠",
+    "meaning": "donut",
+    "comment": null
+  },
+  {
+    "word": "과자",
+    "meaning": "snacks (cookies, chips, crackers...)",
+    "comment": null
+  },
+  {
+    "word": "간식",
+    "meaning": "all snacks, (formal) refreshments",
+    "comment": null
+  },
+  {
+    "word": "후식",
+    "meaning": "dessert",
+    "comment": "\"eat ice cream for dessert.\"\n후식으로 아이스크림을 먹다"
+  },
+  {
+    "word": "껌",
+    "meaning": "chewing gum",
+    "comment": null
+  },
+  {
+    "word": "음료수",
+    "meaning": "beverage, drink",
+    "comment": null
+  },
+  {
+    "word": "소주",
+    "meaning": "alcoholic beverage",
+    "comment": null
+  },
+  {
+    "word": "맥주",
+    "meaning": "beer",
+    "comment": null
+  },
+  {
+    "word": "우유",
+    "meaning": "milk",
+    "comment": null
+  },
+  {
+    "word": "오렌지 주스",
+    "meaning": "orange juice",
+    "comment": null
+  },
+  {
+    "word": "콜라",
+    "meaning": "cola",
+    "comment": null
+  },
+  {
+    "word": "커피",
+    "meaning": "coffee",
+    "comment": null
+  },
+  {
+    "word": "술",
+    "meaning": "liquor",
+    "comment": null
+  },
+  {
+    "word": "포도주",
+    "meaning": "wine",
+    "comment": null
+  },
+  {
+    "word": "와인",
+    "meaning": "wine (loan/more common)",
+    "comment": null
+  },
+  {
+    "word": "홍차",
+    "meaning": "black tea, red tea",
+    "comment": null
+  },
+  {
+    "word": "녹차",
+    "meaning": "green tea",
+    "comment": null
+  },
+  {
+    "word": "막걸리",
+    "meaning": "raw rice wine",
+    "comment": null
+  },
+  {
+    "word": "식혜",
+    "meaning": "sweet rice drink",
+    "comment": null
+  },
+  {
+    "word": "인삼차",
+    "meaning": "ginseng tea (herbal tea)",
+    "comment": null
+  },
+  {
+    "word": "샴페인",
+    "meaning": "champagne",
+    "comment": null
+  },
+  {
+    "word": "한국 음식",
+    "meaning": "korean food",
+    "comment": null
+  },
+  {
+    "word": "한식",
+    "meaning": "Korean-style food",
+    "comment": null
+  },
+  {
+    "word": "중식",
+    "meaning": "Chinese food; lunch (more formal)",
+    "comment": null
+  },
+  {
+    "word": "식품",
+    "meaning": "food items, groceries, food (formal)",
+    "comment": null
+  },
+  {
+    "word": "매워요",
+    "meaning": "it's spicy",
+    "comment": null
+  },
+  {
+    "word": "매운",
+    "meaning": "spicy",
+    "comment": null
+  },
+  {
+    "word": "단 거",
+    "meaning": "sweet stuff",
+    "comment": null
+  },
+  {
+    "word": "송이",
+    "meaning": "counter for clusters of grapes, bunches of flowers and similar; pine, mushroom",
+    "comment": null
+  }
+]
