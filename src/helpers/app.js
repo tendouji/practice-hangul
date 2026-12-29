@@ -1,62 +1,223 @@
 // romanizeHangul.js
 
-// Choseong (initial) map — basic RR-like mapping
-const INITIAL = [
-  "g","kk","n","d","tt","r","m","b","pp","s","ss","","j","jj","ch","k","t","p","h"
-];
-// Jungseong (vowel) map
-const MEDIAL = [
-  "a","ae","ya","yae","eo","e","yeo","ye","o","wa","wae","oe","yo",
-  "u","wo","we","wi","yu","eu","ui","i"
-];
-// Jongseong (final) map — common RR mapping for final consonants
-const FINAL = [
-  "", "k", "k", "ks", "n", "nj", "nh", "t",
-  "l", "lg", "lm", "lb", "ls", "lt", "lp", "lh",
-  "m", "p", "ps", "t", "t", "ng", "t", "t",
-  "k", "t", "p", "t"
-];
-
-// Unicode Hangul syllable formula constants
-const S_BASE = 0xAC00;
+const S_BASE = 0xac00;
 const L_COUNT = 19;
 const V_COUNT = 21;
 const T_COUNT = 28;
-const N_COUNT = V_COUNT * T_COUNT; // 588
+const N_COUNT = V_COUNT * T_COUNT;
 
-/**
- * romanizeHangul
- * Convert Hangul syllables in a string to a simple romanization.
- * Non-Hangul characters are preserved.
- *
- * @param {string} text - input string (may contain Korean)
- * @returns {string} romanized text
- */
-export function romanizeHangul(text) {
-  let out = "";
+const L_JAMO = [
+  "ㄱ", "ㄲ", "ㄴ", "ㄷ", "ㄸ", "ㄹ", "ㅁ", "ㅂ", "ㅃ", "ㅅ",
+  "ㅆ", "ㅇ", "ㅈ", "ㅉ", "ㅊ", "ㅋ", "ㅌ", "ㅍ", "ㅎ",
+];
 
-  for (const ch of text) {
-    const code = ch.codePointAt(0);
+const T_JAMO = [
+  "", "ㄱ", "ㄲ", "ㄳ", "ㄴ", "ㄵ", "ㄶ", "ㄷ", "ㄹ", "ㄺ",
+  "ㄻ", "ㄼ", "ㄽ", "ㄾ", "ㄿ", "ㅀ", "ㅁ", "ㅂ", "ㅄ", "ㅅ",
+  "ㅆ", "ㅇ", "ㅈ", "ㅊ", "ㅋ", "ㅌ", "ㅍ", "ㅎ",
+];
 
-    // Check if it's a precomposed Hangul syllable
-    if (code >= 0xAC00 && code <= 0xD7A3) {
-      const SIndex = code - S_BASE;
-      const LIndex = Math.floor(SIndex / N_COUNT);            // initial index
-      const VIndex = Math.floor((SIndex % N_COUNT) / T_COUNT); // vowel index
-      const TIndex = SIndex % T_COUNT;                        // final index
+const VOWEL_RR = [
+  "a", "ae", "ya", "yae", "eo", "e", "yeo", "ye", "o", "wa", "wae",
+  "oe", "yo", "u", "wo", "we", "wi", "yu", "eu", "ui", "i",
+];
 
-      const initial = INITIAL[LIndex] ?? "";
-      const medial = MEDIAL[VIndex] ?? "";
-      const fin = FINAL[TIndex] ?? "";
+const ONSET_RR = {
+  "ㄱ": "g", "ㄲ": "kk", "ㄴ": "n", "ㄷ": "d", "ㄸ": "tt", "ㄹ": "r",
+  "ㅁ": "m", "ㅂ": "b", "ㅃ": "pp", "ㅅ": "s", "ㅆ": "ss", "ㅇ": "",
+  "ㅈ": "j", "ㅉ": "jj", "ㅊ": "ch", "ㅋ": "k", "ㅌ": "t", "ㅍ": "p", "ㅎ": "h",
+};
 
-      out += initial + medial + fin;
-    } else {
-      // not a precomposed Hangul syllable -> just append as-is
-      out += ch;
+const CODA_RR = {
+  "": "",
+  "ㄱ": "k", "ㄲ": "k", "ㄳ": "k", "ㅋ": "k", "ㄺ": "k",
+  "ㄴ": "n", "ㄵ": "n", "ㄶ": "n",
+  "ㄷ": "t", "ㅅ": "t", "ㅆ": "t", "ㅈ": "t", "ㅊ": "t", "ㅌ": "t", "ㅎ": "t",
+  "ㄹ": "l", "ㄼ": "l", "ㄽ": "l", "ㄾ": "l", "ㅀ": "l",
+  "ㅁ": "m", "ㄻ": "m",
+  "ㅂ": "p", "ㅄ": "p", "ㄿ": "p",
+  "ㅇ": "ng",
+};
+
+const SPLIT_BATCHIM = {
+  "ㄳ": ["ㄱ", "ㅅ"],
+  "ㄵ": ["ㄴ", "ㅈ"],
+  "ㄶ": ["ㄴ", "ㅎ"],
+  "ㄺ": ["ㄹ", "ㄱ"],
+  "ㄻ": ["ㄹ", "ㅁ"],
+  "ㄼ": ["ㄹ", "ㅂ"],
+  "ㄽ": ["ㄹ", "ㅅ"],
+  "ㄾ": ["ㄹ", "ㅌ"],
+  "ㄿ": ["ㄹ", "ㅍ"],
+  "ㅀ": ["ㄹ", "ㅎ"],
+  "ㅄ": ["ㅂ", "ㅅ"],
+};
+
+const ASPIRATE_FROM_H = {
+  "ㄱ": "ㅋ",
+  "ㄷ": "ㅌ",
+  "ㅈ": "ㅊ",
+  "ㅅ": "ㅆ",
+};
+
+const TENSE_AFTER_CODA = {
+  "ㄱ": "ㄲ",
+  "ㄷ": "ㄸ",
+  "ㅂ": "ㅃ",
+  "ㅅ": "ㅆ",
+  "ㅈ": "ㅉ",
+};
+
+function isHangulSyllable(codePoint) {
+  return codePoint >= 0xac00 && codePoint <= 0xd7a3;
+}
+
+function decomposeSyllable(ch) {
+  const code = ch.codePointAt(0);
+  const sIndex = code - S_BASE;
+  const lIndex = Math.floor(sIndex / N_COUNT);
+  const vIndex = Math.floor((sIndex % N_COUNT) / T_COUNT);
+  const tIndex = sIndex % T_COUNT;
+
+  return {
+    type: "hangul",
+    char: ch,
+    onset: L_JAMO[lIndex],
+    vowelIndex: vIndex,
+    coda: T_JAMO[tIndex],
+  };
+}
+
+function splitCoda(coda) {
+  return SPLIT_BATCHIM[coda] ?? [coda];
+}
+
+function isVelarCoda(coda) {
+  return coda === "ㄱ" || coda === "ㄲ" || coda === "ㅋ" || coda === "ㄳ" || coda === "ㄺ";
+}
+
+function isAlveolarCoda(coda) {
+  return coda === "ㄷ" || coda === "ㅅ" || coda === "ㅆ" || coda === "ㅈ" || coda === "ㅊ" || coda === "ㅌ" || coda === "ㅎ";
+}
+
+function isBilabialCoda(coda) {
+  return coda === "ㅂ" || coda === "ㅄ" || coda === "ㄿ";
+}
+
+function hasObstruentCoda(coda) {
+  return isVelarCoda(coda) || isAlveolarCoda(coda) || isBilabialCoda(coda);
+}
+
+function applyPairRules(curr, next) {
+  if (!curr || !next || curr.type !== "hangul" || next.type !== "hangul") return;
+
+  // Palatalization: ㄷ/ㅌ + 이 -> ji/chi
+  if (next.onset === "ㅇ" && next.vowelIndex === 20) {
+    if (curr.coda === "ㄷ") {
+      curr.coda = "";
+      next.onset = "ㅈ";
+      return;
+    }
+    if (curr.coda === "ㅌ") {
+      curr.coda = "";
+      next.onset = "ㅊ";
+      return;
     }
   }
 
-  return out;
+  // ㅎ-based aspiration
+  if (curr.coda === "ㅎ" && ASPIRATE_FROM_H[next.onset]) {
+    curr.coda = "";
+    next.onset = ASPIRATE_FROM_H[next.onset];
+    return;
+  }
+  if (curr.coda === "ㄶ" && ASPIRATE_FROM_H[next.onset]) {
+    curr.coda = "ㄴ";
+    next.onset = ASPIRATE_FROM_H[next.onset];
+    return;
+  }
+  if (curr.coda === "ㅀ" && ASPIRATE_FROM_H[next.onset]) {
+    curr.coda = "ㄹ";
+    next.onset = ASPIRATE_FROM_H[next.onset];
+    return;
+  }
+
+  // Liaison to vowel-initial syllable (except ㅇ coda)
+  if (next.onset === "ㅇ" && curr.coda && curr.coda !== "ㅇ") {
+    const split = splitCoda(curr.coda);
+    if (split.length === 2) {
+      curr.coda = split[0];
+      next.onset = split[1];
+    } else {
+      curr.coda = "";
+      next.onset = split[0];
+    }
+    return;
+  }
+
+  // Nasal assimilation
+  if (next.onset === "ㄴ" || next.onset === "ㅁ") {
+    if (isVelarCoda(curr.coda)) {
+      curr.coda = "ㅇ";
+    } else if (isAlveolarCoda(curr.coda)) {
+      curr.coda = "ㄴ";
+    } else if (isBilabialCoda(curr.coda)) {
+      curr.coda = "ㅁ";
+    }
+  }
+
+  // Liquid assimilation (ㄴ/ㄹ)
+  if (curr.coda === "ㄴ" && next.onset === "ㄹ") {
+    curr.coda = "ㄹ";
+    next.onset = "ㄹ";
+    return;
+  }
+  if (curr.coda === "ㄹ" && next.onset === "ㄴ") {
+    next.onset = "ㄹ";
+    return;
+  }
+
+  // Tensification after obstruent coda
+  if (hasObstruentCoda(curr.coda) && TENSE_AFTER_CODA[next.onset]) {
+    next.onset = TENSE_AFTER_CODA[next.onset];
+  }
+}
+
+function romanizeToken(token) {
+  if (token.type !== "hangul") return token.char;
+  const onset = ONSET_RR[token.onset] ?? "";
+  const vowel = VOWEL_RR[token.vowelIndex] ?? "";
+  const coda = CODA_RR[token.coda] ?? "";
+  return `${onset}${vowel}${coda}`;
+}
+
+/**
+ * romanizeHangul
+ * Converts Hangul text to a pronunciation-aware romanization.
+ * It applies common cross-syllable sound-change rules used in everyday speech.
+ *
+ * @param {string} text - input string (may contain Korean)
+ * @returns {string}
+ */
+export function romanizeHangul(text) {
+  if (!text) return "";
+
+  const tokens = [];
+
+  for (const ch of text) {
+    const code = ch.codePointAt(0);
+    if (isHangulSyllable(code)) {
+      tokens.push(decomposeSyllable(ch));
+    } else {
+      tokens.push({ type: "other", char: ch });
+    }
+  }
+
+  for (let i = 0; i < tokens.length - 1; i++) {
+    applyPairRules(tokens[i], tokens[i + 1]);
+  }
+
+  return tokens.map(romanizeToken).join("");
 }
 
 export function properLevelName(level) {
