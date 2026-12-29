@@ -1,5 +1,5 @@
 <script setup>
-import { ref, computed, onMounted } from "vue";
+import { ref, computed, onMounted, onUnmounted } from "vue";
 import LevelSelector from './components/LevelSelector.vue';
 import OtherWordsDrawer from './components/OtherWordsDrawer.vue';
 import CharacterSearch from "./components/CharacterSearch.vue";
@@ -376,10 +376,11 @@ function getStoredProgress() {
       selectedLevelList.value = _selectedLevelList;
       levelListChangedHandler({ levelList: selectedLevelList.value });
       const currentItemIndex = fullList.findIndex(
-        (item) => item.no === currentNo && item.level === currentLevel
+        (item) => item.id === currentNo && item.level === currentLevel
       );
-      if (currentItemIndex) {
+      if (currentItemIndex >= 0) {
         currentListIndex.value = currentItemIndex;
+        showItem();
       }
     } else {
       selectedLevelList.value = [defaultLevel];
@@ -399,36 +400,48 @@ function randomiseList() {
   showItem();
 }
 
+function blurButtonOnClick(e) {
+  const targetButton = e.target.closest("button");
+  if (targetButton) {
+    e.target.blur();
+    document.body.focus();
+  }
+}
+
+function keyDownHandler(e) {
+  if (e.code === "ArrowRight") {
+    nextItem();
+  }
+  if (e.code === "ArrowLeft") {
+    previousItem();
+  }
+  if (e.code === "Space") {
+    if (!isDefinition.value) {
+      showDefinition(true);
+    }
+  }
+}
+
+function keyUpHandler(e) {
+  if (e.code === "Space") {
+    if (isDefinition.value) {
+      showDefinition(false);
+    }
+  }
+}
+
 onMounted(() => {
   getStoredProgress();
   showItem();
-  document.addEventListener("click", (e) => {
-    const targetButton = e.target.closest("button");
-    if (targetButton) {
-      e.target.blur();
-      document.body.focus();
-    }
-  });
-  document.addEventListener("keydown", (e) => {
-    if (e.code === "ArrowRight") {
-      nextItem();
-    }
-    if (e.code === "ArrowLeft") {
-      previousItem();
-    }
-    if (e.code === "Space") {
-      if (!isDefinition.value) {
-        showDefinition(true);
-      }
-    }
-  });
-  document.addEventListener("keyup", (e) => {
-    if (e.code === "Space") {
-      if (isDefinition.value) {
-        showDefinition(false);
-      }
-    }
-  });
+  document.addEventListener("click", blurButtonOnClick);
+  document.addEventListener("keydown", keyDownHandler);
+  document.addEventListener("keyup", keyUpHandler);
+});
+
+onUnmounted(() => {
+  document.removeEventListener("click", blurButtonOnClick);
+  document.removeEventListener("keydown", keyDownHandler);
+  document.removeEventListener("keyup", keyUpHandler);
 });
 </script>
 
@@ -454,7 +467,7 @@ onMounted(() => {
       <strong :class="`text-${properLevelName(level)}`">{{ properLevelName(level) }}</strong>
       (No: {{ counter }}) {{ fullList.length - currentListIndex }}/{{ fullList.length }}
     </div>
-    <button class="btn save" @click="storeProgress" title="Save">
+    <button class="btn save" @click="storeProgress" title="Bookmark">
       <svg 
         xmlns="http://www.w3.org/2000/svg" 
         height="24px" 
@@ -465,7 +478,7 @@ onMounted(() => {
         <path d="M200-120v-640q0-33 23.5-56.5T280-840h240v80H280v518l200-86 200 86v-278h80v400L480-240 200-120Zm80-640h240-240Zm400 160v-80h-80v-80h80v-80h80v80h80v80h-80v80h-80Z" />
       </svg>
     </button>
-    <button class="btn unsave" @click="removeProgress" title="Save">
+    <button class="btn unsave" @click="removeProgress" title="Clear Bookmark">
       <svg 
         xmlns="http://www.w3.org/2000/svg" 
         height="24px" 
