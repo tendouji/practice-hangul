@@ -1,447 +1,55 @@
 <script setup>
-import { ref, computed, onMounted, onUnmounted } from "vue";
-import LevelSelector from './components/LevelSelector.vue';
-import OtherWordsDrawer from './components/OtherWordsDrawer.vue';
+import { computed } from "vue";
+import LevelSelector from "./components/LevelSelector.vue";
+import OtherWordsDrawer from "./components/OtherWordsDrawer.vue";
 import CharacterSearch from "./components/CharacterSearch.vue";
+import FamiliarWordsDrawer from "./components/FamiliarWordsDrawer.vue";
+import { defaultLevel, levelBreakDownList } from "./config/levels";
+import { usePracticeSession } from "./composables/usePracticeSession";
 
-/* NOTE: extra data * /
-import * as KoreanDataNounSrc from './assets/data/extra/data-01-noun.json'; // 1560
-import * as KoreanDataPronounLabelModifierSrc from './assets/data/extra/data-02-pronoun-label-modifier.json'; // 120
-import * as KoreanDataVerb1Src from './assets/data/extra/data-03-verb-1.json'; // 643
-import * as KoreanDataVerb2Src from './assets/data/extra/data-04-verb-2.json'; // 411
-import * as KoreanDataDescriptiveSrc from './assets/data/extra/data-05-descriptive.json'; // 272
-import * as KoreanDataNumberDateTimePlaceSrc from './assets/data/extra/data-06-number-date-time-place.json'; // 278
-import * as KoreanDataFoodDrinkSrc from './assets/data/extra/data-07-food-drink.json'; // 117
-import * as KoreanDataLanguageInterrogativeSrc from './assets/data/extra/data-08-language-interrogative.json'; // 85
-*/
-import * as Topik1Src from './assets/data/topik1.json';
-import * as Topik2Src from './assets/data/topik2.json';
-import { romanizeHangul } from "./helpers/app";
-
-const storageKey = "hangulProgress";
-const defaultLevel = "topik1-01";
-const levelBreakDownList = {
-  "topik1-01": {
-    src: Topik1Src,
-    startIndex: 1,
-    endIndex: 154,
-  },
-  "topik1-02": {
-    src: Topik1Src,
-    startIndex: 155,
-    endIndex: 308,
-  },
-  "topik1-03": {
-    src: Topik1Src,
-    startIndex: 309,
-    endIndex: 462,
-  },
-  "topik1-04": {
-    src: Topik1Src,
-    startIndex: 463,
-    endIndex: 616,
-  },
-  "topik1-05": {
-    src: Topik1Src,
-    startIndex: 617,
-    endIndex: 770,
-  },
-  "topik1-06": {
-    src: Topik1Src,
-    startIndex: 771,
-    endIndex: 924,
-  },
-  "topik1-07": {
-    src: Topik1Src,
-    startIndex: 925,
-    endIndex: 1078,
-  },
-  "topik1-08": {
-    src: Topik1Src,
-    startIndex: 1079,
-    endIndex: 1232,
-  },
-  "topik1-09": {
-    src: Topik1Src,
-    startIndex: 1233,
-    endIndex: 1386,
-  },
-  "topik1-10": {
-    src: Topik1Src,
-    startIndex: 1387,
-    endIndex: 1540,
-  },
-  "topik1-11": {
-    src: Topik1Src,
-    startIndex: 1541,
-    endIndex: 1694,
-  },
-  "topik1-12": {
-    src: Topik1Src,
-    startIndex: 1695,
-    endIndex: 1847,
-  },
-  "topik2-01": {
-    src: Topik2Src,
-    startIndex: 1,
-    endIndex: 155
-  },
-  "topik2-02": {
-    src: Topik2Src,
-    startIndex: 156,
-    endIndex: 310
-  },
-  "topik2-03": {
-    src: Topik2Src,
-    startIndex: 311,
-    endIndex: 465
-  },
-  "topik2-04": {
-    src: Topik2Src,
-    startIndex: 466,
-    endIndex: 620
-  },
-  "topik2-05": {
-    src: Topik2Src,
-    startIndex: 621,
-    endIndex: 775
-  },
-  "topik2-06": {
-    src: Topik2Src,
-    startIndex: 776,
-    endIndex: 930
-  },
-  "topik2-07": {
-    src: Topik2Src,
-    startIndex: 931,
-    endIndex: 1085
-  },
-  "topik2-08": {
-    src: Topik2Src,
-    startIndex: 1086,
-    endIndex: 1240
-  },
-  "topik2-09": {
-    src: Topik2Src,
-    startIndex: 1241,
-    endIndex: 1395
-  },
-  "topik2-10": {
-    src: Topik2Src,
-    startIndex: 1396,
-    endIndex: 1550
-  },
-  "topik2-11": {
-    src: Topik2Src,
-    startIndex: 1551,
-    endIndex: 1705
-  },
-  "topik2-12": {
-    src: Topik2Src,
-    startIndex: 1706,
-    endIndex: 1860
-  },
-  "topik2-13": {
-    src: Topik2Src,
-    startIndex: 1861,
-    endIndex: 2015
-  },
-  "topik2-14": {
-    src: Topik2Src,
-    startIndex: 2016,
-    endIndex: 2170
-  },
-  "topik2-15": {
-    src: Topik2Src,
-    startIndex: 2171,
-    endIndex: 2325
-  },
-  "topik2-16": {
-    src: Topik2Src,
-    startIndex: 2326,
-    endIndex: 2480
-  },
-  "topik2-17": {
-    src: Topik2Src,
-    startIndex: 2481,
-    endIndex: 2635
-  },
-  "topik2-18": {
-    src: Topik2Src,
-    startIndex: 2636,
-    endIndex: 2790
-  },
-  "topik2-19": {
-    src: Topik2Src,
-    startIndex: 2791,
-    endIndex: 2945
-  },
-  "topik2-20": {
-    src: Topik2Src,
-    startIndex: 2946,
-    endIndex: 3100
-  },
-  "topik2-21": {
-    src: Topik2Src,
-    startIndex: 3101,
-    endIndex: 3255
-  },
-  "topik2-22": {
-    src: Topik2Src,
-    startIndex: 3256,
-    endIndex: 3410
-  },
-  "topik2-23": {
-    src: Topik2Src,
-    startIndex: 3411,
-    endIndex: 3565
-  },
-  "topik2-24": {
-    src: Topik2Src,
-    startIndex: 3566,
-    endIndex: 3719
-  },
-  "topik2-25": {
-    src: Topik2Src,
-    startIndex: 3720,
-    endIndex: 3873
-  }
-};
-
-let totalFullList = {};
-Object.keys(levelBreakDownList).forEach((key) => {
-  const targetList = levelBreakDownList[key].src.default;
-  const startIndex = targetList.findIndex((item) => `${item.id}` === `${levelBreakDownList[key].startIndex}`);
-  const endIndex = targetList.findIndex((item) => `${item.id}` === `${levelBreakDownList[key].endIndex}`);
-  const arrSlice = targetList.slice(startIndex, endIndex + 1);
-  totalFullList[key] = [...mapList(arrSlice, key)];
+const {
+  level,
+  counter,
+  character,
+  romanization,
+  meaning,
+  example,
+  currentListIndex,
+  isDefinition,
+  showOtherWords,
+  showFamiliarWords,
+  showLevelSelector,
+  searchKey,
+  searchedList,
+  familiarWordsList,
+  selectedLevelList,
+  totalLevelList,
+  listCount,
+  showDefinition,
+  nextItem,
+  previousItem,
+  levelListChangedHandler,
+  searchCharacterHandler,
+  checkOtherWords,
+  closeCheckOtherWords,
+  openFamiliarWords,
+  closeFamiliarWords,
+  openLevelSelector,
+  closeLevelSelector,
+  properLevelName,
+  storeProgress,
+  removeProgress,
+  randomiseList,
+  addRemoveFamiliarWords,
+} = usePracticeSession({
+  levelBreakDownList,
+  defaultLevel,
+  storageKey: "hangulProgress",
+  familiarWordsKey: "familiarWords",
 });
-console.log("Total full list:", totalFullList);
-
-const level = ref("");
-const counter = ref(null);
-const character = ref(null);
-const romanization = ref(null);
-const meaning = ref(null);
-const example = ref(null);
-const currentListIndex = ref(0);
-
-const isDefinition = ref(false);
-const showOtherWords = ref(false);
-const showLevelSelector = ref(false);
-const searchKey = ref("");
-const searchedList = ref({});
-const levelSelectorRef = ref(null);
-const selectedLevelList = ref([]);
 
 const htmlifyExample = computed(() => {
   return example.value?.replace(/\n/g, "<br />");
-});
-
-let tempListData = JSON.parse(JSON.stringify(totalFullList)); // NOTE: duplicate a copy for dynamic use
-let fullList = [];
-
-const totalLevelList = Object.keys(totalFullList);
-
-function mapList(list, level) {
-  return list.map((item) => ({
-    level,
-    ...item,
-  }));
-}
-
-function showDefinition(show = true) {
-  isDefinition.value = show;
-}
-
-function showItem() {
-  if (currentListIndex.value < fullList.length) {
-    const targetItem = fullList[currentListIndex.value];
-    counter.value = targetItem.id;
-    level.value = targetItem.level;
-    character.value = targetItem.word;
-    romanization.value = romanizeHangul(targetItem.word);
-    meaning.value = targetItem.meaning;
-    example.value = targetItem.example;
-  } else {
-    alert("No more hangul");
-  }
-}
-
-function nextItem() {
-  isDefinition.value = false;
-  if (currentListIndex.value !== fullList.length) {
-    currentListIndex.value++;
-  }
-  console.log("Current list:", fullList);
-  showItem();
-}
-
-function previousItem() {
-  isDefinition.value = false;
-  if (currentListIndex.value > 0) {
-    currentListIndex.value--;
-  }
-  console.log("Current list:", fullList);
-  showItem();
-}
-
-function levelListChangedHandler({ levelList }) {
-  selectedLevelList.value = levelList;
-  fullList = [];
-  totalLevelList.forEach((levelName) => {
-    if (levelList.indexOf(levelName) !== -1) {
-      fullList = [
-        ...fullList,
-        ...tempListData[levelName],
-      ]
-    }
-  });
-  currentListIndex.value = 0;
-  showItem();
-}
-
-function searchCharacterHandler(searchString) {
-  checkOtherWords(searchString);
-}
-
-function checkOtherWords(character) {
-  const tempList = {};
-  Object.keys(totalFullList).forEach((key) => {
-    const targetKey = properLevelName(key);
-    const foundList = totalFullList[key].filter(
-      (item) => item.word.includes(character)
-    );
-    if (tempList[targetKey] && tempList[targetKey].length > 0) {
-      tempList[targetKey] = [
-        ...tempList[targetKey],
-        ...foundList,
-      ];
-    } else {
-      tempList[targetKey] = foundList;
-    }
-  });
-  searchKey.value = character;
-  searchedList.value = tempList;
-  showOtherWords.value = true;
-  closeLevelSelector();
-}
-
-function closeCheckOtherWords() {
-  showOtherWords.value = false;
-}
-
-function closeLevelSelector() {
-  showLevelSelector.value = false;
-}
-
-function openLevelSelector() {
-  showLevelSelector.value = true;
-}
-
-function properLevelName(level) {
-  if (level.includes("-")) {
-    return level.substring(0, level.indexOf("-"));
-  }
-  return level;
-}
-
-function storeProgress() {
-  const information = {
-    selectedLevelList: selectedLevelList.value,
-    currentLevel: level.value, 
-    currentNo: counter.value,
-  };
-  localStorage.setItem(storageKey, JSON.stringify(information));
-}
-
-function removeProgress() {
-  localStorage.removeItem(storageKey);
-}
-
-function getStoredProgress() {
-  const tempStorage = localStorage.getItem(storageKey);
-  if (tempStorage) {
-    const {
-      selectedLevelList: _selectedLevelList,
-      currentLevel,
-      currentNo
-    } = JSON.parse(tempStorage);
-    if (
-      _selectedLevelList && 
-      _selectedLevelList.length > 0 && 
-      currentLevel && 
-      currentNo
-    ) {
-      selectedLevelList.value = _selectedLevelList;
-      levelListChangedHandler({ levelList: selectedLevelList.value });
-      const currentItemIndex = fullList.findIndex(
-        (item) => item.id === currentNo && item.level === currentLevel
-      );
-      if (currentItemIndex >= 0) {
-        currentListIndex.value = currentItemIndex;
-        showItem();
-      }
-    } else {
-      selectedLevelList.value = [defaultLevel];
-      levelListChangedHandler({ levelList: selectedLevelList.value });
-    }
-  } else {
-    selectedLevelList.value = [defaultLevel];
-    levelListChangedHandler({ levelList: selectedLevelList.value });
-  }
-}
-
-function randomiseList() {
-  for (let i = fullList.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [fullList[i], fullList[j]] = [fullList[j], fullList[i]];
-  }
-  showItem();
-}
-
-function blurButtonOnClick(e) {
-  const targetButton = e.target.closest("button");
-  if (targetButton) {
-    e.target.blur();
-    document.body.focus();
-  }
-}
-
-function keyDownHandler(e) {
-  if (e.code === "ArrowRight") {
-    nextItem();
-  }
-  if (e.code === "ArrowLeft") {
-    previousItem();
-  }
-  if (e.code === "Space") {
-    if (!isDefinition.value) {
-      showDefinition(true);
-    }
-  }
-}
-
-function keyUpHandler(e) {
-  if (e.code === "Space") {
-    if (isDefinition.value) {
-      showDefinition(false);
-    }
-  }
-}
-
-onMounted(() => {
-  getStoredProgress();
-  showItem();
-  document.addEventListener("click", blurButtonOnClick);
-  document.addEventListener("keydown", keyDownHandler);
-  document.addEventListener("keyup", keyUpHandler);
-});
-
-onUnmounted(() => {
-  document.removeEventListener("click", blurButtonOnClick);
-  document.removeEventListener("keydown", keyDownHandler);
-  document.removeEventListener("keyup", keyUpHandler);
 });
 </script>
 
@@ -450,14 +58,15 @@ onUnmounted(() => {
     <div class="character">
       <div class="text-wrapper" :class="`n-${character?.length || 1}`">
         <button 
-          v-for="c in character"
+          v-for="(c, index) in character"
+          :key="`${counter}-${index}`"
           @click="checkOtherWords(c)"
         >
           {{ c }}
         </button>
       </div>
     </div>
-    <button class="definition" @click="showDefinition()">
+    <button class="definition" @click="showDefinition(false)">
       <div class="word">[{{ character }}]</div>
       <div class="romanization">{{ romanization }}</div>
       <div class="meaning">{{ meaning }}</div>
@@ -465,7 +74,7 @@ onUnmounted(() => {
     </button>
     <div class="level-indicator">
       <strong :class="`text-${properLevelName(level)}`">{{ properLevelName(level) }}</strong>
-      (No: {{ counter }}) {{ fullList.length - currentListIndex }}/{{ fullList.length }}
+      (No: {{ counter }}) {{ listCount - currentListIndex }}/{{ listCount }}
     </div>
     <button class="btn save" @click="storeProgress" title="Bookmark">
       <svg 
@@ -501,6 +110,28 @@ onUnmounted(() => {
       </svg>
     </button>
     <CharacterSearch class="search" @search-triggered="searchCharacterHandler" />
+    <button class="btn familiar" @click="addRemoveFamiliarWords(counter)" title="Mark as Familiar Words">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        height="24px"
+        viewBox="0 -960 960 960"
+        width="24px"
+        fill="#fff"
+      >
+        <path d="M680-360q-17 0-28.5-11.5T640-400v-160q0-17 11.5-28.5T680-600h120q17 0 28.5 11.5T840-560v40h-60v-20h-80v120h80v-20h60v40q0 17-11.5 28.5T800-360H680Zm-300 0v-240h160q17 0 28.5 11.5T580-560v40q0 17-11.5 28.5T540-480q17 0 28.5 11.5T580-440v40q0 17-11.5 28.5T540-360H380Zm60-150h80v-30h-80v30Zm0 90h80v-30h-80v30Zm-320 60v-200q0-17 11.5-28.5T160-600h120q17 0 28.5 11.5T320-560v200h-60v-60h-80v60h-60Zm60-120h80v-60h-80v60Z"/>
+      </svg>
+    </button>
+    <button class="btn familiar-list" @click="openFamiliarWords" title="View Familiar Words">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        height="24px"
+        viewBox="0 -960 960 960"
+        width="24px"
+        fill="#fff"
+      >
+        <path d="M160-391h45l23-66h104l24 66h44l-97-258h-46l-97 258Zm81-103 38-107h2l38 107h-78Zm319-70v-68q33-14 67.5-21t72.5-7q26 0 51 4t49 10v64q-24-9-48.5-13.5T700-600q-38 0-73 9.5T560-564Zm0 220v-68q33-14 67.5-21t72.5-7q26 0 51 4t49 10v64q-24-9-48.5-13.5T700-380q-38 0-73 9t-67 27Zm0-110v-68q33-14 67.5-21t72.5-7q26 0 51 4t49 10v64q-24-9-48.5-13.5T700-490q-38 0-73 9.5T560-454ZM260-320q47 0 91.5 10.5T440-278v-394q-41-24-87-36t-93-12q-36 0-71.5 7T120-692v396q35-12 69.5-18t70.5-6Zm260 42q44-21 88.5-31.5T700-320q36 0 70.5 6t69.5 18v-396q-33-14-68.5-21t-71.5-7q-47 0-93 12t-87 36v394Zm-40 118q-48-38-104-59t-116-21q-42 0-82.5 11T100-198q-21 11-40.5-1T40-234v-482q0-11 5.5-21T62-752q46-24 96-36t102-12q58 0 113.5 15T480-740q51-30 106.5-45T700-800q52 0 102 12t96 36q11 5 16.5 15t5.5 21v482q0 23-19.5 35t-40.5 1q-37-20-77.5-31T700-240q-60 0-116 21t-104 59ZM280-499Z" />
+      </svg>
+    </button>
   </div>
   <button class="btn define" @click="showDefinition(!isDefinition)" title="Define">
     <svg 
@@ -513,7 +144,7 @@ onUnmounted(() => {
       <path d="m298-262-56-56 121-122H80v-80h283L242-642l56-56 218 218-218 218Zm222-18v-80h360v80H520Zm0-320v-80h360v80H520Zm120 160v-80h240v80H640Z" />
     </svg>
   </button>
-  <button class="btn previous" @click="previousItem()" title="Previous">
+  <button class="btn previous" @click="previousItem" title="Previous">
     <svg 
       xmlns="http://www.w3.org/2000/svg" 
       height="48px" 
@@ -524,7 +155,7 @@ onUnmounted(() => {
       <path d="M220-240v-480h80v480h-80Zm520 0L380-480l360-240v480Zm-80-240Zm0 90v-180l-136 90 136 90Z" />
     </svg>
   </button>
-  <button class="btn next" @click="nextItem()" title="Next">
+  <button class="btn next" @click="nextItem" title="Next">
     <svg 
       xmlns="http://www.w3.org/2000/svg" 
       height="48px" 
@@ -536,7 +167,6 @@ onUnmounted(() => {
     </svg>
   </button>
   <LevelSelector 
-    ref="levelSelectorRef" 
     :level-list="totalLevelList"
     :selected-level-list="selectedLevelList"
     :display="showLevelSelector" 
@@ -550,6 +180,12 @@ onUnmounted(() => {
     :data-list="searchedList" 
     @close="closeCheckOtherWords" 
   />
+  <FamiliarWordsDrawer
+    :display="showFamiliarWords"
+    :data-list="familiarWordsList"
+    @close="closeFamiliarWords"
+    @removeWord="(wordId) => addRemoveFamiliarWords(wordId, false)"
+  />
 </template>
 
 <style lang="scss" scoped>
@@ -559,7 +195,9 @@ onUnmounted(() => {
 
   .btn.save,
   .btn.unsave,
-  .btn.randomise {
+  .btn.randomise,
+  .btn.familiar,
+  .btn.familiar-list {
     position: absolute;
     right: 0;
     display: flex;
@@ -588,6 +226,14 @@ onUnmounted(() => {
     position: absolute;
     top: calc(var(--mini-button-height) * 3);
     right: 0;
+  }
+
+  .btn.familiar {
+    top: calc(var(--mini-button-height) * 4);
+  }
+
+  .btn.familiar-list {
+    top: calc(var(--mini-button-height) * 5);
   }
 
   .level-indicator { 
