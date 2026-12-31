@@ -26,9 +26,10 @@ export function usePracticeSession({
   const selectedLevelList = ref([]);
   const fullList = ref([]);
 
-  const totalFullList = buildTotalFullList(levelBreakDownList);
-  const totalLevelList = Object.keys(totalFullList);
+  const loadedLevelList = new Map();
+  const totalLevelList = Object.keys(levelBreakDownList);
   const listCount = computed(() => fullList.value.length);
+  let rebuildVersion = 0;
 
   function mapList(list, levelName) {
     return list.map((item) => ({
@@ -37,22 +38,43 @@ export function usePracticeSession({
     }));
   }
 
-  function buildTotalFullList(breakDownList) {
-    const result = {};
+  async function loadLevel(levelName) {
+    const level = levelBreakDownList[levelName];
+    if (!level) throw new Error(`Unknown vocabulary level: ${levelName}`);
+    if (loadedLevelList.has(levelName)) return loadedLevelList.get(levelName);
 
-    Object.keys(breakDownList).forEach((key) => {
-      const targetList = breakDownList[key].src.default;
+    const loading = level.load().then((module) => {
+      const targetList = module.default;
       const startIndex = targetList.findIndex(
-        (item) => `${item.id}` === `${breakDownList[key].startIndex}`
+        (item) => `${item.id}` === `${level.startIndex}`
       );
       const endIndex = targetList.findIndex(
-        (item) => `${item.id}` === `${breakDownList[key].endIndex}`
+        (item) => `${item.id}` === `${level.endIndex}`
       );
-      const arrSlice = targetList.slice(startIndex, endIndex + 1);
-      result[key] = [...mapList(arrSlice, key)];
+      if (startIndex < 0 || endIndex < 0 || endIndex < startIndex) {
+        throw new Error(`Invalid range for vocabulary level: ${levelName}`);
+      }
+      return mapList(targetList.slice(startIndex, endIndex + 1), levelName);
     });
 
-    return result;
+    loadedLevelList.set(levelName, loading);
+    try {
+      return await loading;
+    } catch (error) {
+      loadedLevelList.delete(levelName);
+      throw error;
+    }
+  }
+
+  async function loadLevels(levelNames) {
+    return Promise.all(levelNames.map(async (levelName) => [
+      levelName,
+      await loadLevel(levelName),
+    ]));
+  }
+
+  async function loadAllLevels() {
+    return loadLevels(totalLevelList);
   }
 
   function properLevelName(levelName) {
@@ -118,16 +140,15 @@ export function usePracticeSession({
     showItem();
   }
 
-  function rebuildFullList(levelList = selectedLevelList.value) {
+  async function rebuildFullList(levelList = selectedLevelList.value) {
+    const version = ++rebuildVersion;
     const familiarWordSet = new Set(getFamiliarWordList());
-    const selectedLevels = new Set(levelList);
+    const loadedLevels = await loadLevels(levelList);
+    if (version !== rebuildVersion) return;
 
     fullList.value = [];
-
-    Object.keys(totalFullList).forEach((levelSegmentName) => {
-      if (!selectedLevels.has(levelSegmentName)) return;
-
-      totalFullList[levelSegmentName].forEach((item) => {
+    loadedLevels.forEach(([, items]) => {
+      items.forEach((item) => {
         if (!familiarWordSet.has(`${item.id}`)) {
           fullList.value.push(item);
         }
@@ -139,19 +160,27 @@ export function usePracticeSession({
     }
   }
 
-  function levelListChangedHandler({ levelList }) {
-    selectedLevelList.value = levelList;
+  async function levelListChangedHandler({ levelList }) {
+    const validLevels = levelList.filter((levelName) => levelName in levelBreakDownList);
+    selectedLevelList.value = validLevels;
     currentListIndex.value = 0;
-    rebuildFullList(levelList);
+    await rebuildFullList(validLevels);
     showItem();
   }
 
-  function checkOtherWords(searchCharacter) {
+  async function checkOtherWords(searchCharacter) {
+    searchKey.value = searchCharacter;
+    searchedList.value = {};
+    showOtherWords.value = true;
+    closeLevelSelector();
+    closeFamiliarWords();
+
+    const loadedLevels = await loadAllLevels();
     const tempList = {};
 
-    Object.keys(totalFullList).forEach((key) => {
+    loadedLevels.forEach(([key, items]) => {
       const targetKey = properLevelName(key);
-      const foundList = totalFullList[key].filter((item) => item.word.includes(searchCharacter));
+      const foundList = items.filter((item) => item.word.includes(searchCharacter));
 
       if (tempList[targetKey] && tempList[targetKey].length > 0) {
         tempList[targetKey] = [...tempList[targetKey], ...foundList];
@@ -160,28 +189,25 @@ export function usePracticeSession({
       }
     });
 
-    searchKey.value = searchCharacter;
     searchedList.value = tempList;
-    showOtherWords.value = true;
-    closeLevelSelector();
-    closeFamiliarWords();
   }
 
-  function searchCharacterHandler(searchString) {
-    checkOtherWords(searchString);
+  async function searchCharacterHandler(searchString) {
+    await checkOtherWords(searchString);
   }
 
   function closeCheckOtherWords() {
     showOtherWords.value = false;
   }
 
-  function openFamiliarWords() {
+  async function openFamiliarWords() {
     const familiarWordSet = new Set(getFamiliarWordList());
     const tempList = {};
+    const loadedLevels = await loadAllLevels();
 
-    Object.keys(totalFullList).forEach((key) => {
+    loadedLevels.forEach(([key, items]) => {
       const targetKey = properLevelName(key);
-      const foundList = totalFullList[key].filter((item) => familiarWordSet.has(`${item.id}`));
+      const foundList = items.filter((item) => familiarWordSet.has(`${item.id}`));
 
       if (!foundList.length) return;
 
@@ -224,12 +250,12 @@ export function usePracticeSession({
     localStorage.removeItem(storageKey);
   }
 
-  function getStoredProgress() {
+  async function getStoredProgress() {
     const tempStorage = readJson(storageKey, null);
 
     if (!tempStorage) {
       selectedLevelList.value = [defaultLevel];
-      levelListChangedHandler({ levelList: selectedLevelList.value });
+      await levelListChangedHandler({ levelList: selectedLevelList.value });
       return;
     }
 
@@ -247,12 +273,12 @@ export function usePracticeSession({
 
     if (!isValidStorage) {
       selectedLevelList.value = [defaultLevel];
-      levelListChangedHandler({ levelList: selectedLevelList.value });
+      await levelListChangedHandler({ levelList: selectedLevelList.value });
       return;
     }
 
     selectedLevelList.value = storedLevelList;
-    levelListChangedHandler({ levelList: selectedLevelList.value });
+    await levelListChangedHandler({ levelList: selectedLevelList.value });
 
     const currentItemIndex = fullList.value.findIndex(
       (item) => item.id === currentNo && item.level === currentLevel
@@ -273,7 +299,7 @@ export function usePracticeSession({
     showItem();
   }
 
-  function addRemoveFamiliarWords(wordId, isAdd = true) {
+  async function addRemoveFamiliarWords(wordId, isAdd = true) {
     if (!wordId) return;
 
     let wordList = getFamiliarWordList();
@@ -288,11 +314,11 @@ export function usePracticeSession({
     }
 
     saveFamiliarWordList(wordList);
-    rebuildFullList();
+    await rebuildFullList();
     showItem();
 
     if (!isAdd) {
-      openFamiliarWords();
+      await openFamiliarWords();
     }
   }
 
@@ -342,8 +368,7 @@ export function usePracticeSession({
   }
 
   onMounted(() => {
-    getStoredProgress();
-    showItem();
+    void getStoredProgress();
     document.addEventListener("click", blurButtonOnClick);
     document.addEventListener("keydown", keyDownHandler);
     document.addEventListener("keyup", keyUpHandler);

@@ -355,20 +355,16 @@ for (let levelIndex = 0; levelIndex < levelCount; levelIndex += 1) {
   );
 }
 
-const imports = Array.from({ length: levelCount }, (_, index) => {
-  const levelNumber = String(index + 1).padStart(2, "0");
-  return `import * as Common${levelNumber}Src from "../assets/data/common-${levelNumber}.json";`;
-}).join("\n");
 const levelEntries = Array.from({ length: levelCount }, (_, index) => {
   const levelNumber = String(index + 1).padStart(2, "0");
   const start = index * wordsPerLevel + 1;
   const end = start + wordsPerLevel - 1;
-  return `  "common-${levelNumber}": {\n    src: Common${levelNumber}Src,\n    startIndex: ${start},\n    endIndex: ${end},\n  },`;
+  return `  "common-${levelNumber}": {\n    load: () => import("../assets/data/common-${levelNumber}.json"),\n    startIndex: ${start},\n    endIndex: ${end},\n  },`;
 }).join("\n");
 
 await writeFile(
   "src/config/levels.js",
-  `${imports}\n\nexport const defaultLevel = "common-01";\n\nexport const levelBreakDownList = {\n${levelEntries}\n};\n`,
+  `export const defaultLevel = "common-01";\n\nexport const levelBreakDownList = {\n${levelEntries}\n};\n`,
 );
 
 const readme = await ensureFile(
