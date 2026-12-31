@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 2751,
+    "word": "장난치다",
+    "meaning": "play games",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2751,
+    "perMillion": 39.877
+  },
+  {
+    "id": 2752,
+    "word": "임기",
+    "meaning": "tenure",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2752,
+    "perMillion": 39.875
+  },
+  {
+    "id": 2753,
+    "word": "장애인",
+    "meaning": "the disabled",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2753,
+    "perMillion": 39.868
+  },
+  {
+    "id": 2754,
+    "word": "꿇다",
+    "meaning": "to kneel",
+    "example": "\"무릎을 꿇다\"\nto bend one's knees; to surrender",
+    "category": "verbs",
+    "frequencyRank": 2754,
+    "perMillion": 39.867
+  },
+  {
+    "id": 2755,
+    "word": "건너다",
+    "meaning": "to cross (a street, river, ridge, etc.)",
+    "example": "\"여기는 조심해서 건너 가세요.\"\nPlease cross carefully here.",
+    "category": "verbs",
+    "frequencyRank": 2755,
+    "perMillion": 39.836
+  },
+  {
+    "id": 2756,
+    "word": "애초",
+    "meaning": "beginning, start",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2756,
+    "perMillion": 39.831
+  },
+  {
+    "id": 2757,
+    "word": "경",
+    "meaning": "In the Joseon Dynasty (14th-19th centuries), the term used by the king to refer to any official above the second rank.",
+    "example": null,
+    "category": "essentials",
+    "frequencyRank": 2757,
+    "perMillion": 39.793
+  },
+  {
+    "id": 2758,
+    "word": "실리다",
+    "meaning": "To be planted",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2758,
+    "perMillion": 39.782
+  },
+  {
+    "id": 2759,
+    "word": "협박",
+    "meaning": "threat, menace",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2759,
+    "perMillion": 39.726
+  },
+  {
+    "id": 2760,
+    "word": "안내하다",
+    "meaning": "to guide, to lead, to usher",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2760,
+    "perMillion": 39.72
+  },
+  {
+    "id": 2761,
+    "word": "글자",
+    "meaning": "letter, character (of a writing system)",
+    "example": "\"확대된 글자들 사진에 '大' '息' '食' 세 글자의 윤곽이 뚜렷이 보인다.\"\nThe outline of the three characters 大, 息, and 食 are clearly visible in the zoomed-in photograph of the characters.",
+    "category": "nouns",
+    "frequencyRank": 2761,
+    "perMillion": 39.715
+  },
+  {
+    "id": 2762,
+    "word": "집회",
+    "meaning": "assembly, rally",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2762,
+    "perMillion": 39.703
+  },
+  {
+    "id": 2763,
+    "word": "이명박",
+    "meaning": "Lee Myung-bak (South Korean politician)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2763,
+    "perMillion": 39.698
+  },
+  {
+    "id": 2764,
+    "word": "완성되다",
+    "meaning": "be completed",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2764,
+    "perMillion": 39.687
+  },
+  {
+    "id": 2765,
+    "word": "타이틀",
+    "meaning": "title",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2765,
+    "perMillion": 39.682
+  },
+  {
+    "id": 2766,
+    "word": "그리스",
+    "meaning": "Greece (a country in Southeastern Europe)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2766,
+    "perMillion": 39.676
+  },
+  {
+    "id": 2767,
+    "word": "존경하다",
+    "meaning": "to respect",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2767,
+    "perMillion": 39.674
+  },
+  {
+    "id": 2768,
+    "word": "울리다",
+    "meaning": "to sound or ring, or make a sound",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2768,
+    "perMillion": 39.666
+  },
+  {
+    "id": 2769,
+    "word": "저번",
+    "meaning": "last time",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2769,
+    "perMillion": 39.608
+  },
+  {
+    "id": 2770,
+    "word": "티",
+    "meaning": "dirt",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2770,
+    "perMillion": 39.594
+  },
+  {
+    "id": 2771,
+    "word": "폰",
+    "meaning": "a phone, most commonly a cell phone",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2771,
+    "perMillion": 39.577
+  },
+  {
+    "id": 2772,
+    "word": "혀",
+    "meaning": "tongue",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2772,
+    "perMillion": 39.577
+  },
+  {
+    "id": 2773,
+    "word": "하드웨어",
+    "meaning": "hardware (the part of a computer that is fixed and cannot be altered without replacement or physical modification)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2773,
+    "perMillion": 39.55
+  },
+  {
+    "id": 2774,
+    "word": "대학원",
+    "meaning": "graduate school, postgraduate school",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2774,
+    "perMillion": 39.517
+  },
+  {
+    "id": 2775,
+    "word": "공약",
+    "meaning": "pledge, promise",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2775,
+    "perMillion": 39.514
+  },
+  {
+    "id": 2776,
+    "word": "떠올리다",
+    "meaning": "To make someone think of something; to bring to mind.",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2776,
+    "perMillion": 39.506
+  },
+  {
+    "id": 2777,
+    "word": "연주",
+    "meaning": "performance; recital",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2777,
+    "perMillion": 39.5
+  },
+  {
+    "id": 2778,
+    "word": "감방",
+    "meaning": "prison cell",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2778,
+    "perMillion": 39.489
+  },
+  {
+    "id": 2779,
+    "word": "향상",
+    "meaning": "improvement, progress",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2779,
+    "perMillion": 39.437
+  },
+  {
+    "id": 2780,
+    "word": "나뉘다",
+    "meaning": "be divided; be split",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2780,
+    "perMillion": 39.419
+  },
+  {
+    "id": 2781,
+    "word": "천천히",
+    "meaning": "slowly",
+    "example": "\"좀만 천천히 해줄래?\"\nCould you slow down a bit?",
+    "category": "adverbs-connectors",
+    "frequencyRank": 2781,
+    "perMillion": 39.414
+  },
+  {
+    "id": 2782,
+    "word": "귀신",
+    "meaning": "ghost, spirit",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2782,
+    "perMillion": 39.396
+  },
+  {
+    "id": 2783,
+    "word": "피곤하다",
+    "meaning": "tired",
+    "example": "\"나는 피곤하다.\"\nI am tired.",
+    "category": "adjectives",
+    "frequencyRank": 2783,
+    "perMillion": 39.381
+  },
+  {
+    "id": 2784,
+    "word": "취향",
+    "meaning": "taste, liking, fondness",
+    "example": "\"서부극 보는 게 어때? ― 글쎄, 사실 내 취향이 아닌데.\"\nWhy don't we watch a western? ― Well, actually, it's not my cup of tea.",
+    "category": "nouns",
+    "frequencyRank": 2784,
+    "perMillion": 39.367
+  },
+  {
+    "id": 2785,
+    "word": "독립",
+    "meaning": "independence (state or quality of being independent)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2785,
+    "perMillion": 39.349
+  },
+  {
+    "id": 2786,
+    "word": "주의",
+    "meaning": "attention; caution",
+    "example": "\"발빠짐 주의!\"\nmind the gap!",
+    "category": "nouns",
+    "frequencyRank": 2786,
+    "perMillion": 39.344
+  },
+  {
+    "id": 2787,
+    "word": "본질",
+    "meaning": "essence, nature (intrinsic quality)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2787,
+    "perMillion": 39.335
+  },
+  {
+    "id": 2788,
+    "word": "고민하다",
+    "meaning": "to worry, to be concerned",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2788,
+    "perMillion": 39.31
+  },
+  {
+    "id": 2789,
+    "word": "불교",
+    "meaning": "Buddhism",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2789,
+    "perMillion": 39.299
+  },
+  {
+    "id": 2790,
+    "word": "진정",
+    "meaning": "relaxation; tranquility",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2790,
+    "perMillion": 39.298
+  },
+  {
+    "id": 2791,
+    "word": "그나마",
+    "meaning": "at least; still",
+    "example": null,
+    "category": "adverbs-connectors",
+    "frequencyRank": 2791,
+    "perMillion": 39.289
+  },
+  {
+    "id": 2792,
+    "word": "공급하다",
+    "meaning": "to supply",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2792,
+    "perMillion": 39.287
+  },
+  {
+    "id": 2793,
+    "word": "손실",
+    "meaning": "loss",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2793,
+    "perMillion": 39.287
+  },
+  {
+    "id": 2794,
+    "word": "캠프",
+    "meaning": "camp",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2794,
+    "perMillion": 39.277
+  },
+  {
+    "id": 2795,
+    "word": "으",
+    "meaning": "eu",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2795,
+    "perMillion": 39.251
+  },
+  {
+    "id": 2796,
+    "word": "열매",
+    "meaning": "fruit",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2796,
+    "perMillion": 39.235
+  },
+  {
+    "id": 2797,
+    "word": "포트",
+    "meaning": "pot (usually refers to teapot or coffeepot)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2797,
+    "perMillion": 39.224
+  },
+  {
+    "id": 2798,
+    "word": "대답",
+    "meaning": "answer; response",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2798,
+    "perMillion": 39.151
+  },
+  {
+    "id": 2799,
+    "word": "해석하다",
+    "meaning": "to interpret, to translate, to construe",
+    "example": "\"선생님께서 어려운 문장을 쉽게 해석해 주셨어요.\"\nThe teacher interpreted the difficult sentence easily for us.",
+    "category": "verbs",
+    "frequencyRank": 2799,
+    "perMillion": 39.12
+  },
+  {
+    "id": 2800,
+    "word": "동작",
+    "meaning": "movement (of the body); action",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2800,
+    "perMillion": 39.119
+  },
+  {
+    "id": 2801,
+    "word": "벌레",
+    "meaning": "bug, insect (any small arthropod such as insects, spiders, etc.)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2801,
+    "perMillion": 39.106
+  },
+  {
+    "id": 2802,
+    "word": "용서",
+    "meaning": "forgiveness, mercy",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2802,
+    "perMillion": 39.077
+  },
+  {
+    "id": 2803,
+    "word": "데이트",
+    "meaning": "date (pre-arranged social meeting, meeting with a lover or a potential lover)",
+    "example": "\"성훈이는 아킬의 여자친구가 데이트를 하는 것을 보았다.\"\nSeong-hoon saw Aqil's girlfriend on a date.",
+    "category": "nouns",
+    "frequencyRank": 2803,
+    "perMillion": 39.072
+  },
+  {
+    "id": 2804,
+    "word": "검색",
+    "meaning": "searching; browsing; surfing; looking up",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2804,
+    "perMillion": 39.062
+  },
+  {
+    "id": 2805,
+    "word": "부담",
+    "meaning": "burden",
+    "example": "\"경제적 부담\"\neconomic burden",
+    "category": "nouns",
+    "frequencyRank": 2805,
+    "perMillion": 39.059
+  },
+  {
+    "id": 2806,
+    "word": "데뷔",
+    "meaning": "debut",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2806,
+    "perMillion": 39.055
+  },
+  {
+    "id": 2807,
+    "word": "온갖",
+    "meaning": "all; every; all kinds of",
+    "example": "\"그는 온갖 음해에 시달렸다.\"\nHe suffered all kinds of slanders.",
+    "category": "essentials",
+    "frequencyRank": 2807,
+    "perMillion": 39.036
+  },
+  {
+    "id": 2808,
+    "word": "분쟁",
+    "meaning": "dispute; conflict",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2808,
+    "perMillion": 39.009
+  },
+  {
+    "id": 2809,
+    "word": "전남",
+    "meaning": "South Jeolla Province",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2809,
+    "perMillion": 38.999
+  },
+  {
+    "id": 2810,
+    "word": "홍보",
+    "meaning": "promotion; publicization; publicity",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2810,
+    "perMillion": 38.978
+  },
+  {
+    "id": 2811,
+    "word": "들키다",
+    "meaning": "to get caught, to be found out, to be discovered",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2811,
+    "perMillion": 38.957
+  },
+  {
+    "id": 2812,
+    "word": "좀비",
+    "meaning": "zombie",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2812,
+    "perMillion": 38.944
+  },
+  {
+    "id": 2813,
+    "word": "토대",
+    "meaning": "foundation",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2813,
+    "perMillion": 38.941
+  },
+  {
+    "id": 2814,
+    "word": "대다수",
+    "meaning": "the great majority, the bulk",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2814,
+    "perMillion": 38.931
+  },
+  {
+    "id": 2815,
+    "word": "땐",
+    "meaning": "at the time; then",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2815,
+    "perMillion": 38.902
+  },
+  {
+    "id": 2816,
+    "word": "강제",
+    "meaning": "compulsion, coercion",
+    "example": "\"강제로\"\nforcibly, by force",
+    "category": "nouns",
+    "frequencyRank": 2816,
+    "perMillion": 38.9
+  },
+  {
+    "id": 2817,
+    "word": "미소",
+    "meaning": "a (bright) smile",
+    "example": "\"미소를 짓다／띠다\"\nto smile",
+    "category": "nouns",
+    "frequencyRank": 2817,
+    "perMillion": 38.891
+  },
+  {
+    "id": 2818,
+    "word": "결합하다",
+    "meaning": "to unite; to combine",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2818,
+    "perMillion": 38.862
+  },
+  {
+    "id": 2819,
+    "word": "적용",
+    "meaning": "application",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2819,
+    "perMillion": 38.856
+  },
+  {
+    "id": 2820,
+    "word": "구입하다",
+    "meaning": "to purchase, to buy",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2820,
+    "perMillion": 38.847
+  },
+  {
+    "id": 2821,
+    "word": "디스크",
+    "meaning": "disk, disc",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2821,
+    "perMillion": 38.836
+  },
+  {
+    "id": 2822,
+    "word": "투쟁",
+    "meaning": "fight; struggle",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2822,
+    "perMillion": 38.831
+  },
+  {
+    "id": 2823,
+    "word": "대신하다",
+    "meaning": "to replace, to substitute",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2823,
+    "perMillion": 38.804
+  },
+  {
+    "id": 2824,
+    "word": "희다",
+    "meaning": "to be white",
+    "example": null,
+    "category": "adjectives",
+    "frequencyRank": 2824,
+    "perMillion": 38.728
+  },
+  {
+    "id": 2825,
+    "word": "편의점",
+    "meaning": "convenience store",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2825,
+    "perMillion": 38.687
+  },
+  {
+    "id": 2826,
+    "word": "둘러보다",
+    "meaning": "to look around, to take a glance around",
+    "example": "\"그래, 우리가 찾을 만한 게 있는지 둘러보자.\"\nYeah. Let's look around to see if we can find something.",
+    "category": "verbs",
+    "frequencyRank": 2826,
+    "perMillion": 38.659
+  },
+  {
+    "id": 2827,
+    "word": "전역",
+    "meaning": "discharge (from active service)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2827,
+    "perMillion": 38.657
+  },
+  {
+    "id": 2828,
+    "word": "부품",
+    "meaning": "part, component",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2828,
+    "perMillion": 38.65
+  },
+  {
+    "id": 2829,
+    "word": "계산",
+    "meaning": "calculation, reckoning",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2829,
+    "perMillion": 38.641
+  },
+  {
+    "id": 2830,
+    "word": "우유",
+    "meaning": "cow's milk",
+    "example": "\"우유 한 잔\"\na glass of milk",
+    "category": "nouns",
+    "frequencyRank": 2830,
+    "perMillion": 38.631
+  },
+  {
+    "id": 2831,
+    "word": "파워",
+    "meaning": "power",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2831,
+    "perMillion": 38.585
+  },
+  {
+    "id": 2832,
+    "word": "호수",
+    "meaning": "lake",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2832,
+    "perMillion": 38.557
+  },
+  {
+    "id": 2833,
+    "word": "저렴하다",
+    "meaning": "cheap",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2833,
+    "perMillion": 38.556
+  },
+  {
+    "id": 2834,
+    "word": "한마디",
+    "meaning": "a brief statement; a few words",
+    "example": "\"우리의 대답은 평범하여도\n충성의 맹세가 담겨있다네\n우리는 이 한마디 대답을 지켜\n청춘도 생명도 바칠수 있네\"\nThough our answer seems simple and plain,\nIt carries a pledge of allegiance unwavering.\nWe will uphold these few words,\nReady to sacrifice our youth and life at any moment.",
+    "category": "nouns",
+    "frequencyRank": 2834,
+    "perMillion": 38.555
+  },
+  {
+    "id": 2835,
+    "word": "색깔",
+    "meaning": "color",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2835,
+    "perMillion": 38.547
+  },
+  {
+    "id": 2836,
+    "word": "혼란",
+    "meaning": "confusion; disorder; chaos",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2836,
+    "perMillion": 38.533
+  },
+  {
+    "id": 2837,
+    "word": "이혼하다",
+    "meaning": "to get a divorce",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2837,
+    "perMillion": 38.533
+  },
+  {
+    "id": 2838,
+    "word": "주머니",
+    "meaning": "pouch, sack, bag",
+    "example": "\"주머니에 넣다\"\nto put into a bag",
+    "category": "nouns",
+    "frequencyRank": 2838,
+    "perMillion": 38.525
+  },
+  {
+    "id": 2839,
+    "word": "감각",
+    "meaning": "sensation",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2839,
+    "perMillion": 38.514
+  },
+  {
+    "id": 2840,
+    "word": "정신적",
+    "meaning": "psychological, mental, emotional",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2840,
+    "perMillion": 38.509
+  },
+  {
+    "id": 2841,
+    "word": "마케팅",
+    "meaning": "marketing",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2841,
+    "perMillion": 38.5
+  },
+  {
+    "id": 2842,
+    "word": "구매하다",
+    "meaning": "to purchase",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2842,
+    "perMillion": 38.494
+  },
+  {
+    "id": 2843,
+    "word": "허가",
+    "meaning": "permission",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2843,
+    "perMillion": 38.481
+  },
+  {
+    "id": 2844,
+    "word": "괴물",
+    "meaning": "monster; freak",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2844,
+    "perMillion": 38.47
+  },
+  {
+    "id": 2845,
+    "word": "소비",
+    "meaning": "consumption, spending",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2845,
+    "perMillion": 38.47
+  },
+  {
+    "id": 2846,
+    "word": "특별히",
+    "meaning": "especially, in particular, special, specially",
+    "example": null,
+    "category": "adverbs-connectors",
+    "frequencyRank": 2846,
+    "perMillion": 38.425
+  },
+  {
+    "id": 2847,
+    "word": "매니저",
+    "meaning": "manager",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2847,
+    "perMillion": 38.357
+  },
+  {
+    "id": 2848,
+    "word": "새기다",
+    "meaning": "to carve; to etch; to engrave",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2848,
+    "perMillion": 38.329
+  },
+  {
+    "id": 2849,
+    "word": "뼈",
+    "meaning": "bone",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2849,
+    "perMillion": 38.322
+  },
+  {
+    "id": 2850,
+    "word": "토론",
+    "meaning": "debate, controversy",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2850,
+    "perMillion": 38.313
+  },
+  {
+    "id": 2851,
+    "word": "기후",
+    "meaning": "climate (long-term atmospheric conditions)",
+    "example": "\"그리고, 기후 변화로 인한 효과는 이미 극심하다.\"\nAnd the effects from climate change are already extreme.",
+    "category": "nouns",
+    "frequencyRank": 2851,
+    "perMillion": 38.302
+  },
+  {
+    "id": 2852,
+    "word": "총회",
+    "meaning": "general assembly, general meeting, plenum",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2852,
+    "perMillion": 38.285
+  },
+  {
+    "id": 2853,
+    "word": "책임자",
+    "meaning": "person in charge, person responsible",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2853,
+    "perMillion": 38.277
+  },
+  {
+    "id": 2854,
+    "word": "범인",
+    "meaning": "criminal, offender, culprit, convict",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2854,
+    "perMillion": 38.274
+  },
+  {
+    "id": 2855,
+    "word": "워싱턴",
+    "meaning": "[~주(州)] Washington, Washington State (a state in the Pacific Northwest region of the United States)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2855,
+    "perMillion": 38.252
+  },
+  {
+    "id": 2856,
+    "word": "애플리케이션",
+    "meaning": "application",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2856,
+    "perMillion": 38.247
+  },
+  {
+    "id": 2857,
+    "word": "접다",
+    "meaning": "to fold",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2857,
+    "perMillion": 38.236
+  },
+  {
+    "id": 2858,
+    "word": "아니면",
+    "meaning": "or; if not",
+    "example": "\"맥주 먹을래, 아니면 위스키 먹을래?\"\nDo you want to drink beer, or whisky?",
+    "category": "adverbs-connectors",
+    "frequencyRank": 2858,
+    "perMillion": 38.211
+  },
+  {
+    "id": 2859,
+    "word": "뒤집다",
+    "meaning": "to invert, to flip (an object, such as a pancake on a hot skillet)",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2859,
+    "perMillion": 38.196
+  },
+  {
+    "id": 2860,
+    "word": "그러므로",
+    "meaning": "accordingly, consequently",
+    "example": null,
+    "category": "adverbs-connectors",
+    "frequencyRank": 2860,
+    "perMillion": 38.191
+  },
+  {
+    "id": 2861,
+    "word": "탄생하다",
+    "meaning": "be born",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2861,
+    "perMillion": 38.179
+  },
+  {
+    "id": 2862,
+    "word": "기다",
+    "meaning": "to crawl, to creep, to grovel",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2862,
+    "perMillion": 38.178
+  },
+  {
+    "id": 2863,
+    "word": "낮",
+    "meaning": "daytime",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2863,
+    "perMillion": 38.144
+  },
+  {
+    "id": 2864,
+    "word": "남녀",
+    "meaning": "man and woman",
+    "example": "\"지금 남녀가 무엇을 하고 있습니까?\"\nWhat are a man and a woman doing now?",
+    "category": "nouns",
+    "frequencyRank": 2864,
+    "perMillion": 38.143
+  },
+  {
+    "id": 2865,
+    "word": "혁신",
+    "meaning": "innovation; reform",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2865,
+    "perMillion": 38.133
+  },
+  {
+    "id": 2866,
+    "word": "생성",
+    "meaning": "creation; formation",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2866,
+    "perMillion": 38.097
+  },
+  {
+    "id": 2867,
+    "word": "고려",
+    "meaning": "Goryeo",
+    "example": "\"고려대학교\"\nKorea University",
+    "category": "nouns",
+    "frequencyRank": 2867,
+    "perMillion": 38.075
+  },
+  {
+    "id": 2868,
+    "word": "애비",
+    "meaning": "father (parent)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2868,
+    "perMillion": 38.068
+  },
+  {
+    "id": 2869,
+    "word": "폭탄",
+    "meaning": "bomb (device filled with explosives)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2869,
+    "perMillion": 38.054
+  },
+  {
+    "id": 2870,
+    "word": "우려",
+    "meaning": "concern; worry",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2870,
+    "perMillion": 38.032
+  },
+  {
+    "id": 2871,
+    "word": "도중",
+    "meaning": "on the way; along the way; en route",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2871,
+    "perMillion": 38.032
+  },
+  {
+    "id": 2872,
+    "word": "차별",
+    "meaning": "discrimination",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2872,
+    "perMillion": 37.984
+  },
+  {
+    "id": 2873,
+    "word": "노조",
+    "meaning": "raging tide",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2873,
+    "perMillion": 37.947
+  },
+  {
+    "id": 2874,
+    "word": "추천",
+    "meaning": "recommendation",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2874,
+    "perMillion": 37.936
+  },
+  {
+    "id": 2875,
+    "word": "매다",
+    "meaning": "to tie, to gird, to bind, to fasten",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2875,
+    "perMillion": 37.913
+  },
+  {
+    "id": 2876,
+    "word": "기부",
+    "meaning": "contribution, donation",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2876,
+    "perMillion": 37.894
+  },
+  {
+    "id": 2877,
+    "word": "확",
+    "meaning": "wind, gas, fire, or some kind of energy suddenly and strongly affecting or rising",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2877,
+    "perMillion": 37.888
+  },
+  {
+    "id": 2878,
+    "word": "매력",
+    "meaning": "charm, attractiveness, (sex) appeal",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2878,
+    "perMillion": 37.825
+  },
+  {
+    "id": 2879,
+    "word": "배치",
+    "meaning": "placement",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2879,
+    "perMillion": 37.8
+  },
+  {
+    "id": 2880,
+    "word": "때로",
+    "meaning": "on occasion; occasionally",
+    "example": null,
+    "category": "adverbs-connectors",
+    "frequencyRank": 2880,
+    "perMillion": 37.797
+  },
+  {
+    "id": 2881,
+    "word": "권",
+    "meaning": "volumes",
+    "example": "\"한 권; 두 권; 세 권; 네 권\"\none volume; two volumes; three volumes; four volumes",
+    "category": "nouns",
+    "frequencyRank": 2881,
+    "perMillion": 37.76
+  },
+  {
+    "id": 2882,
+    "word": "붙잡다",
+    "meaning": "to seize, to grab",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2882,
+    "perMillion": 37.756
+  },
+  {
+    "id": 2883,
+    "word": "아니하다",
+    "meaning": "anihada",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2883,
+    "perMillion": 37.751
+  },
+  {
+    "id": 2884,
+    "word": "문제없다",
+    "meaning": "easy; simple",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2884,
+    "perMillion": 37.748
+  },
+  {
+    "id": 2885,
+    "word": "텐",
+    "meaning": "ten",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2885,
+    "perMillion": 37.717
+  },
+  {
+    "id": 2886,
+    "word": "형성",
+    "meaning": "shaping, formation",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2886,
+    "perMillion": 37.658
+  },
+  {
+    "id": 2887,
+    "word": "댁",
+    "meaning": "house, home, residence",
+    "example": "\"댁이 어디시죠?\"\nWhere do you live?",
+    "category": "nouns",
+    "frequencyRank": 2887,
+    "perMillion": 37.654
+  },
+  {
+    "id": 2888,
+    "word": "신다",
+    "meaning": "to wear on one's feet",
+    "example": "\"신발을 신다\"\nto wear or put on shoes",
+    "category": "verbs",
+    "frequencyRank": 2888,
+    "perMillion": 37.652
+  },
+  {
+    "id": 2889,
+    "word": "며칠",
+    "meaning": "how many days?",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2889,
+    "perMillion": 37.648
+  },
+  {
+    "id": 2890,
+    "word": "아무튼",
+    "meaning": "in any case, anyway, anyhow, at any rate",
+    "example": null,
+    "category": "adverbs-connectors",
+    "frequencyRank": 2890,
+    "perMillion": 37.622
+  },
+  {
+    "id": 2891,
+    "word": "민간",
+    "meaning": "private; non-governmental",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2891,
+    "perMillion": 37.621
+  },
+  {
+    "id": 2892,
+    "word": "과학자",
+    "meaning": "scientist",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2892,
+    "perMillion": 37.606
+  },
+  {
+    "id": 2893,
+    "word": "토",
+    "meaning": "morphological marker(s) to Chinese text — e.g. gugyeol",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2893,
+    "perMillion": 37.599
+  },
+  {
+    "id": 2894,
+    "word": "거칠다",
+    "meaning": "to be rough or coarse in texture",
+    "example": null,
+    "category": "adjectives",
+    "frequencyRank": 2894,
+    "perMillion": 37.567
+  },
+  {
+    "id": 2895,
+    "word": "효율적",
+    "meaning": "being efficient; being effective",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2895,
+    "perMillion": 37.563
+  },
+  {
+    "id": 2896,
+    "word": "완성하다",
+    "meaning": "to complete, to finish",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2896,
+    "perMillion": 37.554
+  },
+  {
+    "id": 2897,
+    "word": "찢다",
+    "meaning": "to tear, to rip",
+    "example": "\"책을 찢다\"\nto rip a book",
+    "category": "verbs",
+    "frequencyRank": 2897,
+    "perMillion": 37.54
+  },
+  {
+    "id": 2898,
+    "word": "소유",
+    "meaning": "possession (ownership of something)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2898,
+    "perMillion": 37.538
+  },
+  {
+    "id": 2899,
+    "word": "매력적",
+    "meaning": "charming; attractive",
+    "example": "\"어느 날, 백설 공주는 매력적인 왕자를 만났어요.\"\nOne day, Snow White met a charming prince.",
+    "category": "nouns",
+    "frequencyRank": 2899,
+    "perMillion": 37.535
+  },
+  {
+    "id": 2900,
+    "word": "사양",
+    "meaning": "technical specifications",
+    "example": "\"다양한 첨단사양\"\nVarious high-tech specifications",
+    "category": "nouns",
+    "frequencyRank": 2900,
+    "perMillion": 37.532
+  },
+  {
+    "id": 2901,
+    "word": "강도",
+    "meaning": "robber",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2901,
+    "perMillion": 37.526
+  },
+  {
+    "id": 2902,
+    "word": "신부",
+    "meaning": "father, priest",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2902,
+    "perMillion": 37.495
+  },
+  {
+    "id": 2903,
+    "word": "전환하다",
+    "meaning": "to change, to switch, to transform",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2903,
+    "perMillion": 37.49
+  },
+  {
+    "id": 2904,
+    "word": "진술",
+    "meaning": "statement, declaration",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2904,
+    "perMillion": 37.482
+  },
+  {
+    "id": 2905,
+    "word": "서",
+    "meaning": "west",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2905,
+    "perMillion": 37.47
+  },
+  {
+    "id": 2906,
+    "word": "날짜",
+    "meaning": "date, days",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2906,
+    "perMillion": 37.459
+  },
+  {
+    "id": 2907,
+    "word": "진단",
+    "meaning": "diagnosis",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2907,
+    "perMillion": 37.441
+  },
+  {
+    "id": 2908,
+    "word": "공감하다",
+    "meaning": "sympathize with; empathize with",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2908,
+    "perMillion": 37.416
+  },
+  {
+    "id": 2909,
+    "word": "마침내",
+    "meaning": "finally; in the end.",
+    "example": null,
+    "category": "adverbs-connectors",
+    "frequencyRank": 2909,
+    "perMillion": 37.403
+  },
+  {
+    "id": 2910,
+    "word": "아깝다",
+    "meaning": "to be a pity",
+    "example": null,
+    "category": "adjectives",
+    "frequencyRank": 2910,
+    "perMillion": 37.355
+  },
+  {
+    "id": 2911,
+    "word": "남쪽",
+    "meaning": "The South.",
+    "example": null,
+    "category": "time-date-place",
+    "frequencyRank": 2911,
+    "perMillion": 37.332
+  },
+  {
+    "id": 2912,
+    "word": "부서",
+    "meaning": "department; division",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2912,
+    "perMillion": 37.306
+  },
+  {
+    "id": 2913,
+    "word": "드물다",
+    "meaning": "to be rare",
+    "example": null,
+    "category": "adjectives",
+    "frequencyRank": 2913,
+    "perMillion": 37.285
+  },
+  {
+    "id": 2914,
+    "word": "판매되다",
+    "meaning": "be sold",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2914,
+    "perMillion": 37.274
+  },
+  {
+    "id": 2915,
+    "word": "도메인",
+    "meaning": "domain (DNS domain name)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2915,
+    "perMillion": 37.254
+  },
+  {
+    "id": 2916,
+    "word": "커플",
+    "meaning": "couple",
+    "example": "\"잘 어울리는 커플이에요.\"\nYou two are a perfect match.",
+    "category": "nouns",
+    "frequencyRank": 2916,
+    "perMillion": 37.253
+  },
+  {
+    "id": 2917,
+    "word": "커다랗다",
+    "meaning": "extremely huge",
+    "example": null,
+    "category": "adjectives",
+    "frequencyRank": 2917,
+    "perMillion": 37.245
+  },
+  {
+    "id": 2918,
+    "word": "부정하다",
+    "meaning": "to deny",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2918,
+    "perMillion": 37.238
+  },
+  {
+    "id": 2919,
+    "word": "신청하다",
+    "meaning": "to apply for",
+    "example": "\"허가를 신청하다\"\nto apply for a permit/license",
+    "category": "verbs",
+    "frequencyRank": 2919,
+    "perMillion": 37.23
+  },
+  {
+    "id": 2920,
+    "word": "국방부",
+    "meaning": "Ministry of Defense",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2920,
+    "perMillion": 37.115
+  },
+  {
+    "id": 2921,
+    "word": "관객",
+    "meaning": "member(s) of an audience",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2921,
+    "perMillion": 37.095
+  },
+  {
+    "id": 2922,
+    "word": "테",
+    "meaning": "something that goes around the outside of something else: frame, brim, rim",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2922,
+    "perMillion": 37.09
+  },
+  {
+    "id": 2923,
+    "word": "보고하다",
+    "meaning": "to report",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2923,
+    "perMillion": 37.066
+  },
+  {
+    "id": 2924,
+    "word": "동의",
+    "meaning": "agreement, consent",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2924,
+    "perMillion": 37.057
+  },
+  {
+    "id": 2925,
+    "word": "국제적",
+    "meaning": "international",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2925,
+    "perMillion": 37.057
+  },
+  {
+    "id": 2926,
+    "word": "스위스",
+    "meaning": "Switzerland (a country in Western Europe and Central Europe)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2926,
+    "perMillion": 37.057
+  },
+  {
+    "id": 2927,
+    "word": "지위",
+    "meaning": "position (social or geographic)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2927,
+    "perMillion": 37.038
+  },
+  {
+    "id": 2928,
+    "word": "일환",
+    "meaning": "part",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2928,
+    "perMillion": 37.033
+  },
+  {
+    "id": 2929,
+    "word": "방문",
+    "meaning": "visit; visiting",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2929,
+    "perMillion": 36.982
+  },
+  {
+    "id": 2930,
+    "word": "체결",
+    "meaning": "conclusion (of a treaty)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2930,
+    "perMillion": 36.96
+  },
+  {
+    "id": 2931,
+    "word": "흠",
+    "meaning": "crack, scratch, scar, blemish",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2931,
+    "perMillion": 36.955
+  },
+  {
+    "id": 2932,
+    "word": "검증",
+    "meaning": "verification",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2932,
+    "perMillion": 36.924
+  },
+  {
+    "id": 2933,
+    "word": "안내",
+    "meaning": "guidance",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2933,
+    "perMillion": 36.889
+  },
+  {
+    "id": 2934,
+    "word": "미루다",
+    "meaning": "to postpone",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2934,
+    "perMillion": 36.885
+  },
+  {
+    "id": 2935,
+    "word": "두려움",
+    "meaning": "fear, terror",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2935,
+    "perMillion": 36.885
+  },
+  {
+    "id": 2936,
+    "word": "혈액",
+    "meaning": "blood",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2936,
+    "perMillion": 36.879
+  },
+  {
+    "id": 2937,
+    "word": "양성",
+    "meaning": "positivity",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2937,
+    "perMillion": 36.859
+  },
+  {
+    "id": 2938,
+    "word": "눕다",
+    "meaning": "to lie down (on the back)",
+    "example": "\"침대에 눕다\"\nto lie down in bed",
+    "category": "verbs",
+    "frequencyRank": 2938,
+    "perMillion": 36.838
+  },
+  {
+    "id": 2939,
+    "word": "아이템",
+    "meaning": "item (product)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2939,
+    "perMillion": 36.832
+  },
+  {
+    "id": 2940,
+    "word": "균형",
+    "meaning": "balance; equilibrium",
+    "example": "\"균형을 잡다\"\nto be well balanced",
+    "category": "nouns",
+    "frequencyRank": 2940,
+    "perMillion": 36.795
+  },
+  {
+    "id": 2941,
+    "word": "개발되다",
+    "meaning": "to be developed",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2941,
+    "perMillion": 36.77
+  },
+  {
+    "id": 2942,
+    "word": "공식적",
+    "meaning": "official, formal",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2942,
+    "perMillion": 36.735
+  },
+  {
+    "id": 2943,
+    "word": "다음날",
+    "meaning": "the next day",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2943,
+    "perMillion": 36.717
+  },
+  {
+    "id": 2944,
+    "word": "배달",
+    "meaning": "delivery; distribution",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2944,
+    "perMillion": 36.701
+  },
+  {
+    "id": 2945,
+    "word": "날아가다",
+    "meaning": "to fly (away, off), to be blown away",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2945,
+    "perMillion": 36.696
+  },
+  {
+    "id": 2946,
+    "word": "장학금",
+    "meaning": "scholarship",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2946,
+    "perMillion": 36.687
+  },
+  {
+    "id": 2947,
+    "word": "금속",
+    "meaning": "metal",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2947,
+    "perMillion": 36.677
+  },
+  {
+    "id": 2948,
+    "word": "노무현",
+    "meaning": "Roh Moo-hyun (South Korean president)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2948,
+    "perMillion": 36.664
+  },
+  {
+    "id": 2949,
+    "word": "교환",
+    "meaning": "exchange, swap",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2949,
+    "perMillion": 36.664
+  },
+  {
+    "id": 2950,
+    "word": "물고기",
+    "meaning": "fish (as living animals)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2950,
+    "perMillion": 36.643
+  },
+  {
+    "id": 2951,
+    "word": "태풍",
+    "meaning": "typhoon",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2951,
+    "perMillion": 36.628
+  },
+  {
+    "id": 2952,
+    "word": "아휴",
+    "meaning": "oh my!",
+    "example": null,
+    "category": "essentials",
+    "frequencyRank": 2952,
+    "perMillion": 36.618
+  },
+  {
+    "id": 2953,
+    "word": "더이상",
+    "meaning": "any longer; any more",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2953,
+    "perMillion": 36.572
+  },
+  {
+    "id": 2954,
+    "word": "대기",
+    "meaning": "air; atmosphere",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2954,
+    "perMillion": 36.561
+  },
+  {
+    "id": 2955,
+    "word": "소통",
+    "meaning": "communication",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2955,
+    "perMillion": 36.539
+  },
+  {
+    "id": 2956,
+    "word": "세월",
+    "meaning": "time",
+    "example": "\"세월은 사람을 기다리지 않는다.\"\nTime [and tide] wait for no man.",
+    "category": "nouns",
+    "frequencyRank": 2956,
+    "perMillion": 36.523
+  },
+  {
+    "id": 2957,
+    "word": "생",
+    "meaning": "life",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2957,
+    "perMillion": 36.504
+  },
+  {
+    "id": 2958,
+    "word": "닭",
+    "meaning": "chicken",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2958,
+    "perMillion": 36.462
+  },
+  {
+    "id": 2959,
+    "word": "프로세스",
+    "meaning": "process",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2959,
+    "perMillion": 36.458
+  },
+  {
+    "id": 2960,
+    "word": "속성",
+    "meaning": "attribute, property, quality",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2960,
+    "perMillion": 36.458
+  },
+  {
+    "id": 2961,
+    "word": "전달",
+    "meaning": "last month; the month before",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2961,
+    "perMillion": 36.429
+  },
+  {
+    "id": 2962,
+    "word": "싹",
+    "meaning": "bud; shoot; sprout",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2962,
+    "perMillion": 36.404
+  },
+  {
+    "id": 2963,
+    "word": "수익",
+    "meaning": "benefit; advantage",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2963,
+    "perMillion": 36.392
+  },
+  {
+    "id": 2964,
+    "word": "신화",
+    "meaning": "A myth or legend.",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2964,
+    "perMillion": 36.389
+  },
+  {
+    "id": 2965,
+    "word": "법안",
+    "meaning": "bill, a draft of a law",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2965,
+    "perMillion": 36.364
+  },
+  {
+    "id": 2966,
+    "word": "원숭이",
+    "meaning": "monkey, ape",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2966,
+    "perMillion": 36.335
+  },
+  {
+    "id": 2967,
+    "word": "답답하다",
+    "meaning": "frustrated",
+    "example": null,
+    "category": "adjectives",
+    "frequencyRank": 2967,
+    "perMillion": 36.318
+  },
+  {
+    "id": 2968,
+    "word": "곁",
+    "meaning": "the vicinity or side of something",
+    "example": "\"두려워하지마 혼자가 아니야 언제나 곁에서 희망이 되어줄게\"\nDon't worry, you are not alone. I will always by your side, and give you hope.",
+    "category": "nouns",
+    "frequencyRank": 2968,
+    "perMillion": 36.3
+  },
+  {
+    "id": 2969,
+    "word": "줍다",
+    "meaning": "to gather up; to pick up",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2969,
+    "perMillion": 36.282
+  },
+  {
+    "id": 2970,
+    "word": "사악하다",
+    "meaning": "vicious; evil; malicious; vile; wicked",
+    "example": null,
+    "category": "adjectives",
+    "frequencyRank": 2970,
+    "perMillion": 36.277
+  },
+  {
+    "id": 2971,
+    "word": "순수하다",
+    "meaning": "pure, unmixed, genuine",
+    "example": null,
+    "category": "adjectives",
+    "frequencyRank": 2971,
+    "perMillion": 36.275
+  },
+  {
+    "id": 2972,
+    "word": "프로그래밍",
+    "meaning": "programming",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2972,
+    "perMillion": 36.251
+  },
+  {
+    "id": 2973,
+    "word": "비즈니스",
+    "meaning": "business",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2973,
+    "perMillion": 36.242
+  },
+  {
+    "id": 2974,
+    "word": "척하다",
+    "meaning": "to pretend",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2974,
+    "perMillion": 36.209
+  },
+  {
+    "id": 2975,
+    "word": "빠져나가다",
+    "meaning": "to go out",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2975,
+    "perMillion": 36.194
+  },
+  {
+    "id": 2976,
+    "word": "하우스",
+    "meaning": "house",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2976,
+    "perMillion": 36.191
+  },
+  {
+    "id": 2977,
+    "word": "비난",
+    "meaning": "criticism, reproach, condemnation, denunciation, blame",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2977,
+    "perMillion": 36.188
+  },
+  {
+    "id": 2978,
+    "word": "웬",
+    "meaning": "A determiner which is used to express doubt or wonder: why~ what~",
+    "example": "\"웬 술을 이렇게 마셨어?\"\nWhy did you drink so much?",
+    "category": "essentials",
+    "frequencyRank": 2978,
+    "perMillion": 36.178
+  },
+  {
+    "id": 2979,
+    "word": "예의",
+    "meaning": "manners; etiquette; politeness",
+    "example": "\"걔는 예의가 없어.\"\nHe has no manners.",
+    "category": "nouns",
+    "frequencyRank": 2979,
+    "perMillion": 36.166
+  },
+  {
+    "id": 2980,
+    "word": "키보드",
+    "meaning": "keyboard (set of keys used to operate a typewriter, computer etc.)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2980,
+    "perMillion": 36.158
+  },
+  {
+    "id": 2981,
+    "word": "도달하다",
+    "meaning": "to reach, to arrive",
+    "example": "\"목적지에 도달하다\"\nto reach one's destination",
+    "category": "verbs",
+    "frequencyRank": 2981,
+    "perMillion": 36.149
+  },
+  {
+    "id": 2982,
+    "word": "관광객",
+    "meaning": "tourist, sightseer, traveler",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2982,
+    "perMillion": 36.147
+  },
+  {
+    "id": 2983,
+    "word": "개발자",
+    "meaning": "developer",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2983,
+    "perMillion": 36.139
+  },
+  {
+    "id": 2984,
+    "word": "연기하다",
+    "meaning": "to postpone; to put off",
+    "example": "\"급한 일이 생겨 약속을 내일로 연기했다.\"\nI postponed the appointment to tomorrow due to something urgent.",
+    "category": "verbs",
+    "frequencyRank": 2984,
+    "perMillion": 36.126
+  },
+  {
+    "id": 2985,
+    "word": "방지하다",
+    "meaning": "prevent; block",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2985,
+    "perMillion": 36.12
+  },
+  {
+    "id": 2986,
+    "word": "기름",
+    "meaning": "oil",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2986,
+    "perMillion": 36.074
+  },
+  {
+    "id": 2987,
+    "word": "등록되다",
+    "meaning": "to be registered, enrolled",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2987,
+    "perMillion": 36.064
+  },
+  {
+    "id": 2988,
+    "word": "의원님",
+    "meaning": "honorable member; assembly member (honorific)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2988,
+    "perMillion": 36.06
+  },
+  {
+    "id": 2989,
+    "word": "삼성전자",
+    "meaning": "Samsung Electronics",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2989,
+    "perMillion": 36.045
+  },
+  {
+    "id": 2990,
+    "word": "법인",
+    "meaning": "corporate person; legal entity; legal person",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2990,
+    "perMillion": 36.045
+  },
+  {
+    "id": 2991,
+    "word": "예능",
+    "meaning": "entertainment, performing arts",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2991,
+    "perMillion": 36.034
+  },
+  {
+    "id": 2992,
+    "word": "선언",
+    "meaning": "declaration, proclamation",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2992,
+    "perMillion": 36.031
+  },
+  {
+    "id": 2993,
+    "word": "강의",
+    "meaning": "lecture",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2993,
+    "perMillion": 36.027
+  },
+  {
+    "id": 2994,
+    "word": "의회",
+    "meaning": "parliament; congress",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2994,
+    "perMillion": 36.018
+  },
+  {
+    "id": 2995,
+    "word": "일본인",
+    "meaning": "Japanese (person)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2995,
+    "perMillion": 36.007
+  },
+  {
+    "id": 2996,
+    "word": "마스크",
+    "meaning": "a mask (cover to mouth and nose), especially a gauze mask",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2996,
+    "perMillion": 36.002
+  },
+  {
+    "id": 2997,
+    "word": "실내",
+    "meaning": "indoor, within a room",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2997,
+    "perMillion": 35.998
+  },
+  {
+    "id": 2998,
+    "word": "품질",
+    "meaning": "quality (of a product)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 2998,
+    "perMillion": 35.997
+  },
+  {
+    "id": 2999,
+    "word": "끌리다",
+    "meaning": "to be pulled out, to be led",
+    "example": null,
+    "category": "verbs",
+    "frequencyRank": 2999,
+    "perMillion": 35.929
+  },
+  {
+    "id": 3000,
+    "word": "이란",
+    "meaning": "Iran (a country in West Asia)",
+    "example": null,
+    "category": "nouns",
+    "frequencyRank": 3000,
+    "perMillion": 35.907
+  }
+]

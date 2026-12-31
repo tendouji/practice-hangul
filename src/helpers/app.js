@@ -221,44 +221,9 @@ export function romanizeHangul(text) {
 }
 
 export function properLevelName(level) {
-  const classMap = {
-    "topik1-01": "topik1-1",
-    "topik1-02": "topik1-1",
-    "topik1-03": "topik1-1",
-    "topik1-04": "topik1-1",
-    "topik1-05": "topik1-1",
-    "topik1-06": "topik1-1",
-    "topik1-07": "topik1-2",
-    "topik1-08": "topik1-2",
-    "topik1-09": "topik1-2",
-    "topik1-10": "topik1-2",
-    "topik1-11": "topik1-2",
-    "topik1-12": "topik1-2",
-    "topik2-01": "topik2-1",
-    "topik2-02": "topik2-1",
-    "topik2-03": "topik2-1",
-    "topik2-04": "topik2-1",
-    "topik2-05": "topik2-1",
-    "topik2-06": "topik2-1",
-    "topik2-07": "topik2-2",
-    "topik2-08": "topik2-2",
-    "topik2-09": "topik2-2",
-    "topik2-10": "topik2-2",
-    "topik2-11": "topik2-2",
-    "topik2-12": "topik2-2",
-    "topik2-13": "topik2-2",
-    "topik2-14": "topik2-3",
-    "topik2-15": "topik2-3",
-    "topik2-16": "topik2-3",
-    "topik2-17": "topik2-3",
-    "topik2-18": "topik2-3",
-    "topik2-19": "topik2-3",
-    "topik2-20": "topik2-4",
-    "topik2-21": "topik2-4",
-    "topik2-22": "topik2-4",
-    "topik2-23": "topik2-4",
-    "topik2-24": "topik2-4",
-    "topik2-25": "topik2-4",
-  };
-  return classMap[level];
+  const commonLevel = level?.match(/^common-(\d{2})$/);
+  if (commonLevel) {
+    return `common-${Math.ceil(Number(commonLevel[1]) / 15)}`;
+  }
+  return level?.split("-")[0];
 }

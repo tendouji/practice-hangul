@@ -4,12 +4,10 @@
   --primary-color: #8284a2;
   --primary-color-light: #a3a6dc;
   
-  --topik1-1-color: #646cff;
-  --topik1-2-color: #4ce844;
-  --topik2-1-color: #f44b91;
-  --topik2-2-color: #ffef64;
-  --topik2-3-color: #3f9cff;
-  --topik2-4-color: #f5773c;
+  --common-1-color: #646cff;
+  --common-2-color: #4ce844;
+  --common-3-color: #3f9cff;
+  --common-4-color: #f5773c;
 
   --bg-color: #242424;
   --light-bg-color: rgba(255, 255, 255, 0.1);
@@ -52,52 +50,34 @@ body {
 }
 
 .bg{
-  &-topik1-1 {
-    background-color: var(--topik1-1-color);
+  &-common-1 {
+    background-color: var(--common-1-color);
   }
-  &-topik1-2 {
-    background-color: var(--topik1-2-color);
+  &-common-2 {
+    background-color: var(--common-2-color);
     color: var(--bg-color);
   }
-  &-topik2-1 {
-    background-color: var(--topik2-1-color);
+  &-common-3 {
+    background-color: var(--common-3-color);
   }
-  &-topik2-2 {
-    background-color: var(--topik2-2-color);
-    color: var(--bg-color);
-  }
-  &-topik2-3 {
-    background-color: var(--topik2-3-color);
-  }
-  &-topik2-4 {
-    background-color: var(--topik2-4-color);
+  &-common-4 {
+    background-color: var(--common-4-color);
     color: var(--bg-color);
   }
 }
 
 .text {
-  &-topik1-1 {
-    color: var(--topik1-1-color);
+  &-common-1 {
+    color: var(--common-1-color);
   }
-
-  &-topik1-2 {
-    color: var(--topik1-2-color);
+  &-common-2 {
+    color: var(--common-2-color);
   }
-  
-  &-topik2-1 {
-    color: var(--topik2-1-color);
+  &-common-3 {
+    color: var(--common-3-color);
   }
-  
-  &-topik2-2 {
-    color: var(--topik2-2-color);
-  }
-  
-  &-topik2-3 {
-    color: var(--topik2-3-color);
-  }
-  
-  &-topik2-4 {
-    color: var(--topik2-4-color);
+  &-common-4 {
+    color: var(--common-4-color);
   }
 }
 

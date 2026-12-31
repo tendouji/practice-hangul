@@ -82,7 +82,8 @@ function openDrawer() {
         <li>
           Build by <a href="https://www.instagram.com/tendouji" target="_blank">Tendouji</a> ⟋
           <a href="https://www.instagram.com/tendouji.art" target="_blank">art</a> • 2025<br />          
-          Vocabulary words by <a href="http://niied.go.kr/eng/main.do" target="_blank">NIIED</a><br />taken from <a href="https://www.koreantopik.com" target="_blank">Self Study Korean</a>
+          Frequency data by <a href="https://shiberu.app/korean-frequency-list" target="_blank">Shiberu</a><br />
+          Definitions adapted from <a href="https://en.wiktionary.org" target="_blank">Wiktionary</a>
         </li>
       </ul>
     </div>    
